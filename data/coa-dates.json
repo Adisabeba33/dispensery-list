@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -23420,6 +23420,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/32368.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/32402.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-06-05",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "58d848c9e900b9d319ccb97d8f5ae76a3187c069c121805d92d595ae48a4537e",
+   "docType": "lab-coa",
+   "sampleId": "2606RLI0640-3139",
+   "batchTag": "MPR01",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Magic Pop Rocks",
+    "matrix": "flower",
+    "licence": "OCM-MICR-24-000101",
+    "thc": 27.57,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.1,
+     "PINENE_BETA": 0.09,
+     "BISABOLOL": 0.04,
+     "CARYOPHYLLENE": 0.53,
+     "FARNESENE": 0.09,
+     "HUMULENE": 0.13,
+     "LIMONENE": 0.38,
+     "LINALOOL": 0.43,
+     "MYRCENE": 0.09,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/32402.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/32431.pdf": {
@@ -49323,6 +49361,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/40577.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/40578.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-06-19",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "21e928b124edad4e8e6bee86ea2b938059748c683a6f81318fba29ce93303a9d",
+   "docType": "lab-coa",
+   "sampleId": "20260619-1OFF-005",
+   "batchTag": "1A41203000003F6000000909",
+   "lotNumber": "1A41203000003F6000000909",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "R - 7G MINIZ - PLUTO",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000062",
+    "thc": 29.08,
+    "totalTerpenes": 1.89,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.07,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.25,
+     "FARNESENE": 0.1,
+     "HUMULENE": 0.08,
+     "LIMONENE": 0.37,
+     "LINALOOL": 0.56,
+     "MYRCENE": 0.2,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/40578.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/40595.pdf": {
    "lab": "Kaycha",
    "sampled": "2026-10-07",
@@ -51734,6 +51810,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41118.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/41119.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-10-14",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "ee8d9a70b85463c8e451af6f57aa28af1361115f236be998b8bd86048aa57fd3",
+   "docType": "lab-coa",
+   "sampleId": "20261014-HMOF-001",
+   "batchTag": "MM0272",
+   "lotNumber": "MM0272",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Blue Dream | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 24.54,
+    "totalTerpenes": 1.41,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.25,
+     "CARYOPHYLLENE": 0.68,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.2,
+     "LIMONENE": 0.18,
+     "LINALOOL": 0.1,
+     "MYRCENE": 0.0,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41119.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/41122.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-10-14",
@@ -52150,6 +52264,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41149.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/41150.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-10-08",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "80f7595a39597a33166c82d06e288ebbd00b4d1264e4f4f2a53644a2431313c8",
+   "docType": "lab-coa",
+   "sampleId": "20261008-HMOF-001",
+   "batchTag": "MM0270",
+   "lotNumber": "MM0270",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Ghost Train Haze | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 27.78,
+    "totalTerpenes": 0.68,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.16,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.0,
+     "LIMONENE": 0.17,
+     "LINALOOL": 0.17,
+     "MYRCENE": 0.18,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41150.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/41159.pdf": {
@@ -87076,7 +87228,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -199386,7 +199538,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
