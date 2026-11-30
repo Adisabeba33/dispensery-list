@@ -1,8 +1,8 @@
 # Current OCM Licenses — source columns
 
-Snapshot: `2026-11-23T22:16:15.078Z`
+Snapshot: `2026-11-30T23:45:00.136Z`
 Dataset: `https://data.ny.gov/Economic-Development/Current-OCM-Licenses/jskf-tt3q`
-Raw rows: **3063**
+Raw rows: **3065**
 
 ## Actual columns
 

@@ -1,14 +1,14 @@
 # Research report — NYC + Westchester dispensaries
 
-Snapshot time: **2026-11-23T22:16:15.078Z**
+Snapshot time: **2026-11-30T23:45:00.136Z**
 
 ## Result
 
-Published current-license records: **470**.
+Published current-license records: **469**.
 - OPEN: **344**
-- APPROVED_NOT_OPEN: **109**
-- UNKNOWN: **17**
-- VERIFIED_OFFICIAL: **470 / 470 (100%)**
+- APPROVED_NOT_OPEN: **107**
+- UNKNOWN: **18**
+- VERIFIED_OFFICIAL: **469 / 469 (100%)**
 
 ### By county
 
@@ -16,16 +16,16 @@ Published current-license records: **470**.
 |---|---:|---:|---:|---:|
 | New York | 125 | 102 | 19 | 4 |
 | Kings | 116 | 89 | 25 | 2 |
-| Queens | 118 | 85 | 29 | 4 |
+| Queens | 118 | 85 | 28 | 5 |
 | Bronx | 36 | 23 | 12 | 1 |
 | Richmond | 24 | 18 | 4 | 2 |
-| Westchester | 51 | 27 | 20 | 4 |
+| Westchester | 50 | 27 | 19 | 4 |
 
 ## Source integrity findings
 
 The official OCM public-open page text advertises 717 adult-use dispensaries statewide, while the HTML table snapshot parsed into **761 data rows**. This mismatch is preserved as a source inconsistency; no synthetic 717th row was created.
 
-The raw Current OCM Licenses snapshot contains **3063** rows. The first-pass six-county retail-ish filter produced **481** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
+The raw Current OCM Licenses snapshot contains **3065** rows. The first-pass six-county retail-ish filter produced **480** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
 
 Two rows are tagged `county=New York` / `region=Manhattan` in the official registry but have clearly upstate addresses and ZIPs; they are excluded from the NYC/Westchester deliverable and kept in the raw evidence:
 - `OCM-MICR-24-000199` — Copperhead Grow, LLC — 10242 State Route 12, Remsen NY 13438.
@@ -68,6 +68,7 @@ These licenses are `Active` and the registry operating-address status is `Active
 - `OCM-RETL-25-000369` — M & M Neighborhood Convenience Inc. — 246-01 Jamaica Ave, Bellerose 11426
 - `OCM-CAURD-25-000231` — Token Retail Inc — 9229 Queens Blvd, Rego Park 11374
 - `OCM-CAURD-26-000326` — Gaia Operations LLC — 10412 Lefferts Blvd, South Richmond Hill 11419
+- `OCM-RETL-24-000125` — Wee4justice 3 — 48 35 41 street, sunnyside 11104
 - `OCM-RETL-24-000046` — KiKi Buddz Corp. — 50-12 72nd Street, Woodside 11377
 - `OCM-CAURD-25-000273` — A Cannaful Life LLC — 1547 Arthur Kill Road, Staten Island 10312
 - `OCM-RETL-25-000443` — Quality Control Dispensary Staten Island — 1172 Victory Blvd # 4, Staten Island 10301
