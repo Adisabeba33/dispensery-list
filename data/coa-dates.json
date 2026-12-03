@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -36587,6 +36587,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/36829.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/36830.pdf": {
+   "lab": "MCR",
+   "sampled": "2026-07-28",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "eb6b4e5bda8e28e1db39042ee432353d2e88b791d1efa9c1c8b658e792bd7248",
+   "docType": "lab-coa",
+   "sampleId": null,
+   "batchTag": null,
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "MCR",
+    "name": "Cap Junky 3.5g",
+    "matrix": "flower",
+    "licence": "OCM-MICR-24-000011",
+    "thc": 28.0,
+    "totalTerpenes": 2.317,
+    "terpenes": {
+     "PINENE_ALPHA": 0.05,
+     "PINENE_BETA": 0.097,
+     "BISABOLOL": 0.122,
+     "CARYOPHYLLENE": 0.426,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.157,
+     "LIMONENE": 0.662,
+     "LINALOOL": 0.365,
+     "MYRCENE": 0.168,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/36830.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/36921.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-03-03",
@@ -59260,6 +59298,82 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42520.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/42569.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-09-10",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "19cbab1e4bc3300728e73e5e63c7f604ea6366c239e14dc0219cbb3fb8036065",
+   "docType": "lab-coa",
+   "sampleId": "2609RLI0977-4997",
+   "batchTag": "J-MA-P-4100",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Magic Apple",
+    "matrix": "other",
+    "licence": "OCM-PROC-25-000253",
+    "thc": 28.56,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.01,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.59,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.26,
+     "LIMONENE": 0.21,
+     "LINALOOL": 0.1,
+     "MYRCENE": 0.02,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42569.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/42571.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-09-10",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "5014c92a6c6c233cbd236cee52d18ffe9e1f1e3e390d8d73757d9406d2b6db9f",
+   "docType": "lab-coa",
+   "sampleId": "2609RLI0977-5000",
+   "batchTag": "J-DP-F-1250",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Durban Poison",
+    "matrix": "flower",
+    "licence": "OCM-PROC-25-000253",
+    "thc": 21.06,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.07,
+     "PINENE_BETA": 0.05,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.24,
+     "FARNESENE": 0.02,
+     "HUMULENE": 0.09,
+     "LIMONENE": 0.29,
+     "LINALOOL": 0.1,
+     "MYRCENE": 0.06,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42571.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/42596.pdf": {
@@ -89184,7 +89298,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -201523,6 +201637,26 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/44f5aa_15b723f0170d4c83b415a6e1bdd8b851.pdf/18479.1%20(2).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://v1/ugd/44f5aa_171245edc5834861853f430109be38ae.pdf/18460.1%20(1).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/44f5aa_1a2bc8a7fc634cde9876bc58062bf031.pdf/18366.1.pdf": {
    "lab": null,
    "sampled": null,
@@ -201583,6 +201717,16 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/44f5aa_68cc9b8df5d141c0969b2cb05acffdfa.pdf/18478.1%20(1).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/44f5aa_6b161bddd0f5451b84b16e4aa91c21d3.pdf/18158.1%20(1).pdf": {
    "lab": null,
    "sampled": null,
@@ -201604,6 +201748,16 @@
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
   "https://v1/ugd/44f5aa_710f8544efc24f2cbb2df1c6a1272cc2.pdf/COA-SNYMDS1109PEIP0033120-1GMOONROCKPREROLLGUAVASHERB-MDSMRP110926GSB1G-002.pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://v1/ugd/44f5aa_74b18602872e4de6b40017f794111c5e.pdf/18461.1%20(1).pdf": {
    "lab": null,
    "sampled": null,
    "sampledFrom": null,
@@ -201653,6 +201807,16 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/44f5aa_9e0ff27e8c2c4976b1a822426bcc3b75.pdf/18459.1%20(1).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/44f5aa_9f439ed9f5af42adb8182461e3180966.pdf/18407.2.pdf": {
    "lab": null,
    "sampled": null,
@@ -201689,7 +201853,17 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://v1/ugd/44f5aa_b5e55f57aaca4fdbb31e805b23b64a32.pdf/18477.1%20(1).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
@@ -225251,6 +225425,45 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.heyflamer.com/coas"
   },
+  "https://www.heyflamer.com/s/CR-HF-IP-5CK-5PK-1-26.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-11-20",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "20419c2a1d0924441135ccfc3349f719d479dc3c64a6069159835549b3b4b80d",
+   "docType": "lab-coa",
+   "sampleId": "20261120-CAPI-024",
+   "batchTag": "CR-HF-IP-5CK-5PK-1-26",
+   "lotNumber": "CR-HF-IP-5CK-5PK-1-26",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Hey Flamer Pre Roll 5 Pack SCK 2.5g",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000095",
+    "thc": 44.2,
+    "totalTerpenes": 0.18,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.18,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.0,
+     "LIMONENE": 0.0,
+     "LINALOOL": 0.0,
+     "MYRCENE": 0.0,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://static1.squarespace.com/static/637ce6754d96ef6560b1fd36/t/6b10a33b80df1229cf50ba10/1796252475795/CR-HF-IP-5CK-5PK-1-26.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.heyflamer.com/coas"
+  },
   "https://www.heyflamer.com/s/FPR24001-Lobotomy-Single.pdf": {
    "lab": "DRS",
    "sampled": "2024-09-06",
@@ -234415,6 +234628,44 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_15b723f0170d4c83b415a6e1bdd8b851.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-18",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "024139c6faa699513c324773749e878c6eaf8cccab070e081f51ad12cb032801",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1139.4472",
+   "batchTag": null,
+   "lotNumber": "PAX-DM-111726-SBF-1G",
+   "metrcTag": "1A41203000012C8000004685",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_15b723f0170d4c83b415a6e1bdd8b851.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_171245edc5834861853f430109be38ae.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "b8ac0154de0470237a36204989eb5715d2b111d140f3d5f48eba63745786b329",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1134.4453",
+   "batchTag": null,
+   "lotNumber": "PAX-LRD-111726-BD-1G",
+   "metrcTag": "1A41203000012C8000004647",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_171245edc5834861853f430109be38ae.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://www.urbanxtracts.com/_files/ugd/44f5aa_1a2bc8a7fc634cde9876bc58062bf031.pdf": {
    "lab": "Metrc",
    "sampled": "2026-11-09",
@@ -234569,6 +234820,25 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_68cc9b8df5d141c0969b2cb05acffdfa.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-18",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "cc9be08ece32e024b0e9cb2580eca022da0a37b720122698ac09d24eb4c99c91",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1139.4471",
+   "batchTag": null,
+   "lotNumber": "PAX-LRD-111726-PE-1G-AIO",
+   "metrcTag": "1A41203000012C8000004687",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_68cc9b8df5d141c0969b2cb05acffdfa.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://www.urbanxtracts.com/_files/ugd/44f5aa_6b161bddd0f5451b84b16e4aa91c21d3.pdf": {
    "lab": "Metrc",
    "sampled": "2026-10-20",
@@ -234643,6 +234913,25 @@
     }
    },
    "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_710f8544efc24f2cbb2df1c6a1272cc2.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_74b18602872e4de6b40017f794111c5e.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "25e773611757f5eb1775deb0362d1414de5223c08043bfc5411b273147944e46",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1134.4454",
+   "batchTag": null,
+   "lotNumber": "PAX-LRD-111726-NL-1G",
+   "metrcTag": "1A41203000012C8000004652",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_74b18602872e4de6b40017f794111c5e.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
@@ -234779,6 +235068,25 @@
     }
    },
    "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_981350b6360842fcbea2a6bed3aba0de.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_9e0ff27e8c2c4976b1a822426bcc3b75.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "6b1fa87e4a386ee14d59739e2160d3d7fed1aa6d6e86bc9fc64b868148706462",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1134.4452",
+   "batchTag": null,
+   "lotNumber": "PAX-LRD-111726-NL-1G-AIO",
+   "metrcTag": "1A41203000012C8000004649",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_9e0ff27e8c2c4976b1a822426bcc3b75.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
@@ -234934,6 +235242,25 @@
     }
    },
    "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_acb60ee136a04e0388cf30065a7e5461.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/44f5aa_b5e55f57aaca4fdbb31e805b23b64a32.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-18",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "37b67f8215e1b86bb87ee634b67ef2e18b2e1201b011c24e6ef1dcd7c80f6764",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1139.4470",
+   "batchTag": null,
+   "lotNumber": "PAX-DM-111726-DPO-1G-AIO",
+   "metrcTag": "1A41203000012C8000004683",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/44f5aa_b5e55f57aaca4fdbb31e805b23b64a32.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
