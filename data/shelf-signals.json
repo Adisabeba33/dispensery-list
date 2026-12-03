@@ -12112,7 +12112,50 @@
     "OCM-CAURD-25-000265",
     "OCM-RETL-24-000003",
     "OCM-RETL-25-000269",
+    "OCM-RETL-25-000416",
+    "OCM-RETL-26-000499",
     "OCM-RETL-26-000507"
+   ]
+  },
+  {
+   "brand": "Alien Labs",
+   "strain": "Bk Satellite",
+   "thc": 33.15,
+   "before": [
+    27.7,
+    28.75
+   ],
+   "first": "2026-11-27",
+   "shops": [
+    "OCM-CAURD-23-000041",
+    "OCM-CAURD-24-000080",
+    "OCM-CAURD-24-000203",
+    "OCM-RETL-24-000003",
+    "OCM-RETL-24-000051",
+    "OCM-RETL-24-000159",
+    "OCM-RETL-25-000269",
+    "OCM-RETL-25-000416"
+   ]
+  },
+  {
+   "brand": "Connected",
+   "strain": "AMBROZIA",
+   "thc": 28.2,
+   "before": [
+    27.06,
+    30.97,
+    31.8,
+    31.87
+   ],
+   "first": "2026-11-26",
+   "shops": [
+    "OCM-CAURD-24-000203",
+    "OCM-CAURD-24-000222",
+    "OCM-CAURD-26-000335",
+    "OCM-RETL-24-000003",
+    "OCM-RETL-24-000051",
+    "OCM-RETL-25-000416",
+    "OCM-RETL-25-000456"
    ]
   },
   {
@@ -12136,39 +12179,21 @@
    ]
   },
   {
-   "brand": "Connected",
-   "strain": "AMBROZIA",
-   "thc": 28.2,
+   "brand": "LION ORDER",
+   "strain": "YOUNG GONG",
+   "thc": 28.76,
    "before": [
-    27.06,
-    30.97,
-    31.8,
-    31.87
+    29.9,
+    29.93,
+    31.04
    ],
    "first": "2026-11-26",
    "shops": [
-    "OCM-CAURD-24-000203",
-    "OCM-CAURD-24-000222",
-    "OCM-CAURD-26-000335",
-    "OCM-RETL-24-000003",
-    "OCM-RETL-25-000456"
-   ]
-  },
-  {
-   "brand": "Alien Labs",
-   "strain": "Bk Satellite",
-   "thc": 33.15,
-   "before": [
-    27.7,
-    28.75
-   ],
-   "first": "2026-11-27",
-   "shops": [
-    "OCM-CAURD-24-000080",
-    "OCM-CAURD-24-000203",
-    "OCM-CAURD-26-000330",
-    "OCM-RETL-24-000003",
-    "OCM-RETL-24-000159"
+    "OCM-CAURD-25-000311",
+    "OCM-CAURD-26-000332",
+    "OCM-RETL-25-000269",
+    "OCM-RETL-25-000416",
+    "OCM-RETL-26-000477"
    ]
   },
   {
@@ -12179,6 +12204,22 @@
     27.06,
     30.97,
     31.87
+   ],
+   "first": "2026-11-26",
+   "shops": [
+    "OCM-CAURD-25-000281",
+    "OCM-CAURD-26-000334",
+    "OCM-RETL-24-000041",
+    "OCM-RETL-25-000379"
+   ]
+  },
+  {
+   "brand": "Connected Cannabis Co",
+   "strain": "Bad Apple",
+   "thc": 26.8,
+   "before": [
+    30.27,
+    36.2
    ],
    "first": "2026-11-26",
    "shops": [
@@ -12208,23 +12249,6 @@
    ]
   },
   {
-   "brand": "LION ORDER",
-   "strain": "YOUNG GONG",
-   "thc": 28.76,
-   "before": [
-    29.9,
-    29.93,
-    31.04
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-CAURD-25-000311",
-    "OCM-CAURD-26-000332",
-    "OCM-RETL-25-000269",
-    "OCM-RETL-26-000477"
-   ]
-  },
-  {
    "brand": "Bouket",
    "strain": "Gorilla Glue #4",
    "thc": 30.02,
@@ -12246,21 +12270,6 @@
     "OCM-RETL-24-000003",
     "OCM-RETL-25-000269",
     "OCM-RETL-26-000507"
-   ]
-  },
-  {
-   "brand": "Connected Cannabis Co",
-   "strain": "Bad Apple",
-   "thc": 26.8,
-   "before": [
-    30.27,
-    36.2
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-CAURD-25-000281",
-    "OCM-CAURD-26-000334",
-    "OCM-RETL-24-000041"
    ]
   },
   {
@@ -12293,6 +12302,34 @@
     "OCM-CAURD-24-000082",
     "OCM-CAURD-25-000245",
     "OCM-RETL-24-000075"
+   ]
+  },
+  {
+   "brand": "Bouket",
+   "strain": "Banana Kush",
+   "thc": 32.02,
+   "before": [
+    26.05,
+    26.1,
+    27.46,
+    27.58,
+    27.8,
+    28.5,
+    28.53,
+    28.64,
+    28.8,
+    28.83,
+    29.4,
+    29.53,
+    32.5,
+    32.54,
+    32.74
+   ],
+   "first": "2026-11-28",
+   "shops": [
+    "OCM-CAURD-24-000080",
+    "OCM-RETL-25-000269",
+    "OCM-RETL-25-000416"
    ]
   },
   {
@@ -12454,33 +12491,6 @@
    ]
   },
   {
-   "brand": "Bouket",
-   "strain": "Banana Kush",
-   "thc": 32.02,
-   "before": [
-    26.05,
-    26.1,
-    27.46,
-    27.58,
-    27.8,
-    28.5,
-    28.53,
-    28.64,
-    28.8,
-    28.83,
-    29.4,
-    29.53,
-    32.5,
-    32.54,
-    32.74
-   ],
-   "first": "2026-11-28",
-   "shops": [
-    "OCM-CAURD-24-000080",
-    "OCM-RETL-25-000269"
-   ]
-  },
-  {
    "brand": "GROCERY",
    "strain": "CREAMSICLE",
    "thc": 29.2,
@@ -12524,6 +12534,21 @@
    "shops": [
     "OCM-CAURD-24-000079",
     "OCM-CAURD-25-000297"
+   ]
+  },
+  {
+   "brand": "Mini Mart",
+   "strain": "WEDDING CAKE",
+   "thc": 28.14,
+   "before": [
+    23.57,
+    23.6,
+    27.2
+   ],
+   "first": "2026-11-28",
+   "shops": [
+    "OCM-RETL-24-000075",
+    "OCM-RETL-24-000186"
    ]
   },
   {
@@ -12607,22 +12632,6 @@
    "shops": [
     "OCM-CAURD-25-000310",
     "OCM-RETL-26-000488"
-   ]
-  },
-  {
-   "brand": "Ruby Farms",
-   "strain": "Pink Guava",
-   "thc": 30.69,
-   "before": [
-    30.3,
-    31.04,
-    33.69,
-    33.73
-   ],
-   "first": "2026-11-30",
-   "shops": [
-    "OCM-CAURD-24-000104",
-    "OCM-CAURD-24-000162"
    ]
   },
   {
@@ -12755,19 +12764,6 @@
    "first": "2026-11-26",
    "shops": [
     "OCM-RETL-24-000064"
-   ]
-  },
-  {
-   "brand": "Major",
-   "strain": "Dumpster",
-   "thc": 34.2,
-   "before": [
-    24.22,
-    24.23
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-RETL-24-000103"
    ]
   },
   {
@@ -13002,31 +12998,6 @@
    ]
   },
   {
-   "brand": "Major",
-   "strain": "Sherbacio Gelato",
-   "thc": 34.2,
-   "before": [
-    26.83
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-RETL-24-000103"
-   ]
-  },
-  {
-   "brand": "ZIPS",
-   "strain": "Skywalker OG",
-   "thc": 28.92,
-   "before": [
-    29.92,
-    30.78
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-CAURD-23-000030"
-   ]
-  },
-  {
    "brand": "Wizard Trees (Micro)",
    "strain": "Smoothie",
    "thc": 27.32,
@@ -13057,16 +13028,15 @@
    ]
   },
   {
-   "brand": "Major",
-   "strain": "Teflon Don",
-   "thc": 34.2,
+   "brand": "ZIPS OG",
+   "strain": "Strawnana",
+   "thc": 30.79,
    "before": [
-    25.5,
-    25.52
+    29.59
    ],
    "first": "2026-11-26",
    "shops": [
-    "OCM-RETL-24-000103"
+    "OCM-CAURD-24-000169"
    ]
   },
   {
@@ -13128,19 +13098,6 @@
    ]
   },
   {
-   "brand": "Major",
-   "strain": "Zlushie",
-   "thc": 34.2,
-   "before": [
-    33.5,
-    33.52
-   ],
-   "first": "2026-11-26",
-   "shops": [
-    "OCM-RETL-24-000103"
-   ]
-  },
-  {
    "brand": "PUFF Pre-Rolls",
    "strain": "Animal Mints",
    "thc": 24.74,
@@ -13187,24 +13144,6 @@
    "first": "2026-11-27",
    "shops": [
     "OCM-RETL-24-000197"
-   ]
-  },
-  {
-   "brand": "mini MART",
-   "strain": "Blue Dream",
-   "thc": 35.29,
-   "before": [
-    24.54,
-    24.64,
-    27.78,
-    28.14,
-    28.7,
-    29.54,
-    30.22
-   ],
-   "first": "2026-11-27",
-   "shops": [
-    "OCM-RETL-24-000020"
    ]
   },
   {
@@ -13517,20 +13456,6 @@
    ]
   },
   {
-   "brand": "Mini Mart",
-   "strain": "WEDDING CAKE",
-   "thc": 28.14,
-   "before": [
-    23.57,
-    23.6,
-    27.2
-   ],
-   "first": "2026-11-28",
-   "shops": [
-    "OCM-RETL-24-000075"
-   ]
-  },
-  {
    "brand": "TO THE MOON",
    "strain": "CHEM DAWG",
    "thc": 25.52,
@@ -13597,31 +13522,6 @@
    ]
   },
   {
-   "brand": "Rythm",
-   "strain": "Afternoon Delight #4",
-   "thc": 33.32,
-   "before": [
-    30.68,
-    31.5,
-    32.02,
-    32.05,
-    32.77,
-    32.78,
-    32.86,
-    34.04,
-    34.85,
-    34.87,
-    35.76,
-    36.36,
-    38.34,
-    38.36
-   ],
-   "first": "2026-11-30",
-   "shops": [
-    "OCM-CAURD-24-000091"
-   ]
-  },
-  {
    "brand": null,
    "strain": "Bottomless Mints",
    "thc": 34.39,
@@ -13672,21 +13572,6 @@
    "first": "2026-11-30",
    "shops": [
     "OCM-CAURD-23-000041"
-   ]
-  },
-  {
-   "brand": "Preferred Gardens",
-   "strain": "Crunch Berries",
-   "thc": 28.11,
-   "before": [
-    26.88,
-    27.54,
-    30.39,
-    31.01
-   ],
-   "first": "2026-11-30",
-   "shops": [
-    "OCM-CAURD-24-000169"
    ]
   },
   {
@@ -13850,6 +13735,21 @@
    ]
   },
   {
+   "brand": "Ruby Farms",
+   "strain": "Pink Guava",
+   "thc": 30.69,
+   "before": [
+    30.3,
+    31.04,
+    33.69,
+    33.73
+   ],
+   "first": "2026-11-30",
+   "shops": [
+    "OCM-CAURD-24-000104"
+   ]
+  },
+  {
    "brand": "Aster Farms",
    "strain": "Rainbow Guava",
    "thc": 23.53,
@@ -13885,36 +13785,6 @@
    "first": "2026-11-30",
    "shops": [
     "OCM-RETL-26-000499"
-   ]
-  },
-  {
-   "brand": "RYTHM",
-   "strain": "Sour Diesel",
-   "thc": 30.53,
-   "before": [
-    16.46,
-    17.97,
-    20.78,
-    22.81,
-    23.78,
-    27.86
-   ],
-   "first": "2026-11-30",
-   "shops": [
-    "OCM-CAURD-24-000169"
-   ]
-  },
-  {
-   "brand": "Tall Trees Farm",
-   "strain": "Strawberry Runtz",
-   "thc": 23.11,
-   "before": [
-    23.89,
-    23.97
-   ],
-   "first": "2026-11-30",
-   "shops": [
-    "OCM-CAURD-24-000102"
    ]
   },
   {
@@ -14057,11 +13927,33 @@
    "shops": []
   },
   {
-   "brand": "ZIPS OG",
-   "strain": "Strawnana",
-   "thc": 30.79,
+   "brand": "Major",
+   "strain": "Dumpster",
+   "thc": 34.2,
    "before": [
-    29.59
+    24.22,
+    24.23
+   ],
+   "first": "2026-11-26",
+   "shops": []
+  },
+  {
+   "brand": "Major",
+   "strain": "Sherbacio Gelato",
+   "thc": 34.2,
+   "before": [
+    26.83
+   ],
+   "first": "2026-11-26",
+   "shops": []
+  },
+  {
+   "brand": "ZIPS",
+   "strain": "Skywalker OG",
+   "thc": 28.92,
+   "before": [
+    29.92,
+    30.78
    ],
    "first": "2026-11-26",
    "shops": []
@@ -14074,6 +13966,44 @@
     29.59
    ],
    "first": "2026-11-26",
+   "shops": []
+  },
+  {
+   "brand": "Major",
+   "strain": "Teflon Don",
+   "thc": 34.2,
+   "before": [
+    25.5,
+    25.52
+   ],
+   "first": "2026-11-26",
+   "shops": []
+  },
+  {
+   "brand": "Major",
+   "strain": "Zlushie",
+   "thc": 34.2,
+   "before": [
+    33.5,
+    33.52
+   ],
+   "first": "2026-11-26",
+   "shops": []
+  },
+  {
+   "brand": "mini MART",
+   "strain": "Blue Dream",
+   "thc": 35.29,
+   "before": [
+    24.54,
+    24.64,
+    27.78,
+    28.14,
+    28.7,
+    29.54,
+    30.22
+   ],
+   "first": "2026-11-27",
    "shops": []
   },
   {
@@ -14126,6 +14056,68 @@
     35.27
    ],
    "first": "2026-11-29",
+   "shops": []
+  },
+  {
+   "brand": "Rythm",
+   "strain": "Afternoon Delight #4",
+   "thc": 33.32,
+   "before": [
+    30.68,
+    31.5,
+    32.02,
+    32.05,
+    32.77,
+    32.78,
+    32.86,
+    34.04,
+    34.85,
+    34.87,
+    35.76,
+    36.36,
+    38.34,
+    38.36
+   ],
+   "first": "2026-11-30",
+   "shops": []
+  },
+  {
+   "brand": "Preferred Gardens",
+   "strain": "Crunch Berries",
+   "thc": 28.11,
+   "before": [
+    26.88,
+    27.54,
+    30.39,
+    31.01
+   ],
+   "first": "2026-11-30",
+   "shops": []
+  },
+  {
+   "brand": "RYTHM",
+   "strain": "Sour Diesel",
+   "thc": 30.53,
+   "before": [
+    16.46,
+    17.97,
+    20.78,
+    22.81,
+    23.78,
+    27.86
+   ],
+   "first": "2026-11-30",
+   "shops": []
+  },
+  {
+   "brand": "Tall Trees Farm",
+   "strain": "Strawberry Runtz",
+   "thc": 23.11,
+   "before": [
+    23.89,
+    23.97
+   ],
+   "first": "2026-11-30",
    "shops": []
   }
  ],
