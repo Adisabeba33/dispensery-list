@@ -35,7 +35,7 @@
 |---|---|---|---|
 | Proud New York Cannabis LLC | ASTORIA | https://proudnewyork.com | страница вернула ноль товаров |
 | Weed Mart By New Metro | Bayside | https://newmetro.club | стена на странице меню (cloudflare-challenge) — **не трогать** |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | товары есть (144), цветка нет |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
@@ -56,9 +56,9 @@
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Nirvana Springs, LLC | 277 | 1854 | https://nirvana-springs-prod-theta.treezecomm.app |
-| HIGH CLASS CONVENIENCE CORPORATION | 124 | 970 | https://www.kingsofbud.com |
-| JUST A LITTLE HIGHER MURRAY HILL | 4 | 114 | https://justalittlehigher.com |
+| JUST A LITTLE HIGHER MURRAY HILL | 4 | 112 | https://justalittlehigher.com |
+| OZ Dispensary | 87 | 141 | https://ozdispensary.com/ |
+| Puro vita enterprises inc. | 90 | 101 | https://purovita.com |
 
 ## Сюда не ходим
 
@@ -66,9 +66,9 @@
 - **0** магазинов держат меню на Leafly или Weedmaps. Это чужая витрина, а не витрина магазина, и читать её мы не будем — адрес такого меню в файл добавлять не нужно.
 - **9** магазинов не имеют сайта в реестре; см. `docs/MISSING_WEBSITES.md`. Найдётся сайт — магазин сам попадёт в обход.
 - **7** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
+  - High Tidez CI — Brooklyn, https://hightidezci.com
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
-  - Kushie — Forest Hills, https://kushieny.com
   - CannaBees — Maspeth, https://cannabeesdispensary.com
   - Good Company — New York, https://goodcompanyshop.com
   - 581 Realty CRD LLC — Springfield Gardens, https://cannabisonconduit.com
