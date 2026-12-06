@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -16525,6 +16525,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/28563.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/28578.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-05-02",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "cf219144f5b57bb45fa23a01f72ec14cac3d4b00cd0bbf2934852d718a3322ad",
+   "docType": "lab-coa",
+   "sampleId": "20260502-1OFF-008",
+   "batchTag": "0471",
+   "lotNumber": "0471",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "DOOBIE LABS-3.5g Flower-Candy Fumes2",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000062",
+    "thc": 31.59,
+    "totalTerpenes": 1.71,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.07,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.31,
+     "FARNESENE": 0.1,
+     "HUMULENE": 0.09,
+     "LIMONENE": 0.28,
+     "LINALOOL": 0.46,
+     "MYRCENE": 0.18,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/28578.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/28589.pdf": {
@@ -90816,7 +90854,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -203961,7 +203999,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },

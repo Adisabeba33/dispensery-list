@@ -3894,14 +3894,10 @@
    "shops": [
     "OCM-CAURD-24-000154",
     "OCM-RETL-24-000133",
-    "OCM-RETL-24-000175",
     "OCM-RETL-26-000507",
     "OCM-RETL-26-000526"
    ],
    "certificates": [],
-   "retailId": [
-    "1A4120300000C1F000033062"
-   ],
    "lineageStated": [
     "HYBRID"
    ],
@@ -5982,12 +5978,12 @@
    ],
    "read": "2026-12-06",
    "lastSeen": "2026-12-06",
-   "testedOn": "2026-11-03",
-   "testedFrom": "retail-id",
+   "firstOnShelf": "2026-12-05",
    "packagedOn": "2026-11-23",
    "packagedFrom": "retail-id",
    "harvestedOn": "2026-10-19",
-   "firstOnShelf": "2026-12-05"
+   "testedOn": "2026-11-03",
+   "testedFrom": "retail-id"
   },
   {
    "brand": "518 Hollow",
@@ -7149,7 +7145,7 @@
     "INDICA_DOMINANT"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-06-10",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-04",
@@ -7223,7 +7219,7 @@
     "INDICA_DOMINANT"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-06-10",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-04",
@@ -7393,7 +7389,7 @@
     "HYBRID"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-07-29",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-04",
@@ -7431,7 +7427,7 @@
     "HYBRID"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-07-08",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-04",
@@ -8769,8 +8765,8 @@
    "firstOnShelf": "2026-11-15"
   },
   {
-   "brand": "A 1 DUCKSAUCE",
-   "strain": "DUCKSAUCE",
+   "brand": "A1 Ducksauce",
+   "strain": "Ducksauce",
    "key": "a1ducksauce|ducksauce",
    "thcPercent": 34.68,
    "terpenes": {
@@ -8785,7 +8781,7 @@
    },
    "totalPercent": 1.44,
    "shops": [
-    "OCM-CAURD-24-000203"
+    "OCM-CAURD-24-000222"
    ],
    "certificates": [],
    "lineageStated": [
@@ -13677,8 +13673,8 @@
     "HUMULENE": 0.18,
     "MYRCENE": 0.17,
     "BISABOLOL": 0.08,
-    "FENCHOL": 0.06,
-    "TERPINEOL": 0.06
+    "TERPINEOL": 0.06,
+    "FENCHOL": 0.06
    },
    "totalPercent": null,
    "shops": [
@@ -14322,9 +14318,9 @@
    ],
    "read": "2026-10-24",
    "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-06-10",
    "firstOnShelf": "2026-09-06",
-   "onShelfSinceStart": true
+   "onShelfSinceStart": true,
+   "packagedAfter": "2026-06-10"
   },
   {
    "brand": "Alien Labs",
@@ -15074,13 +15070,13 @@
     "PINENE_BETA": 0.14,
     "PINENE_ALPHA": 0.12,
     "FARNESENE": 0.07,
-    "TERPINEOL": 0.06,
     "FENCHOL": 0.06,
+    "TERPINEOL": 0.06,
     "BISABOLOL": 0.05,
     "CARYOPHYLLENE_OXIDE": 0.03,
     "CAMPHENE": 0.02,
-    "TERPINOLENE": 0.01,
-    "BORNEOL": 0.01
+    "BORNEOL": 0.01,
+    "TERPINOLENE": 0.01
    },
    "totalPercent": 2.58,
    "shops": [
@@ -15322,11 +15318,11 @@
    ],
    "read": "2026-10-07",
    "lastSeen": "2026-12-06",
-   "testedOn": "2026-05-11",
-   "testedFrom": "retail-id",
+   "firstOnShelf": "2026-09-14",
    "packagedOn": "2026-05-01",
    "packagedFrom": "retail-id",
-   "firstOnShelf": "2026-09-14"
+   "testedOn": "2026-05-11",
+   "testedFrom": "retail-id"
   },
   {
    "brand": "Angry Bears",
@@ -15883,10 +15879,11 @@
     "BISABOLOL": 0.109,
     "HUMULENE": 0.095
    },
-   "totalPercent": null,
+   "totalPercent": 1.13,
    "shops": [
     "OCM-CAURD-24-000080",
-    "OCM-CAURD-24-000120"
+    "OCM-CAURD-24-000120",
+    "OCM-CAURD-24-000203"
    ],
    "certificates": [],
    "retailId": [
@@ -19681,7 +19678,7 @@
    "firstOnShelf": "2026-10-16"
   },
   {
-   "brand": "Back Home Cannabis",
+   "brand": "Back Home Cannabis Co.",
    "strain": "Maui Wowie",
    "key": "backhome|maui wowie",
    "thcPercent": 24.35,
@@ -19690,14 +19687,17 @@
     "LIMONENE": 0.18,
     "LINALOOL": 0.13,
     "MYRCENE": 0.09,
+    "TERPINEOL": 0.05,
     "HUMULENE": 0.04,
     "PINENE_BETA": 0.04,
-    "BISABOLOL": 0.02,
+    "VALENCENE": 0.03,
     "CARYOPHYLLENE_OXIDE": 0.02,
+    "BISABOLOL": 0.02,
     "PINENE_ALPHA": 0.01
    },
-   "totalPercent": null,
+   "totalPercent": 0.78,
    "shops": [
+    "OCM-CAURD-24-000151",
     "OCM-CAURD-25-000316",
     "OCM-RETL-24-000151"
    ],
@@ -19729,7 +19729,6 @@
     "OCM-CAURD-24-000063",
     "OCM-CAURD-24-000087",
     "OCM-CAURD-24-000129",
-    "OCM-CAURD-24-000151",
     "OCM-CAURD-24-000185",
     "OCM-CAURD-25-000238",
     "OCM-CAURD-25-000282"
@@ -24470,6 +24469,7 @@
    "totalPercent": 2.23,
    "shops": [
     "OCM-CAURD-24-000087",
+    "OCM-CAURD-24-000121",
     "OCM-CAURD-26-000332"
    ],
    "certificates": [],
@@ -30799,7 +30799,34 @@
    "brand": "BOUKET",
    "strain": "CREME BOUKET",
    "key": "bouket|creme bouket",
-   "thcPercent": 30.88,
+   "thcPercent": 30.78,
+   "terpenes": {
+    "LIMONENE": 0.76,
+    "CARYOPHYLLENE": 0.58,
+    "MYRCENE": 0.58,
+    "HUMULENE": 0.27,
+    "LINALOOL": 0.13,
+    "PINENE_BETA": 0.08,
+    "PINENE_ALPHA": 0.04
+   },
+   "totalPercent": null,
+   "shops": [
+    "OCM-RETL-24-000055"
+   ],
+   "certificates": [],
+   "lineageStated": [
+    "HYBRID"
+   ],
+   "read": "2026-09-27",
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-06-10",
+   "firstOnShelf": "2026-09-10"
+  },
+  {
+   "brand": "BOUKET",
+   "strain": "CREME BOUKET",
+   "key": "bouket|creme bouket",
+   "thcPercent": 28.63,
    "terpenes": {
     "LIMONENE": 0.89,
     "CARYOPHYLLENE": 0.79,
@@ -30828,34 +30855,7 @@
    ],
    "read": "2026-10-24",
    "lastSeen": "2026-12-06",
-   "firstOnShelf": "2026-09-10"
-  },
-  {
-   "brand": "BOUKET",
-   "strain": "CREME BOUKET",
-   "key": "bouket|creme bouket",
-   "thcPercent": 30.78,
-   "terpenes": {
-    "LIMONENE": 0.76,
-    "CARYOPHYLLENE": 0.58,
-    "MYRCENE": 0.58,
-    "HUMULENE": 0.27,
-    "LINALOOL": 0.13,
-    "PINENE_BETA": 0.08,
-    "PINENE_ALPHA": 0.04
-   },
-   "totalPercent": null,
-   "shops": [
-    "OCM-RETL-24-000055"
-   ],
-   "certificates": [],
-   "lineageStated": [
-    "HYBRID"
-   ],
-   "read": "2026-09-27",
-   "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-06-10",
-   "firstOnShelf": "2026-09-10"
+   "firstOnShelf": "2026-10-17"
   },
   {
    "brand": "BOUKET",
@@ -31325,15 +31325,17 @@
     "PINENE_BETA": 0.05,
     "FENCHOL": 0.04,
     "TERPINEOL": 0.03,
-    "CARYOPHYLLENE_OXIDE": 0.02,
     "PINENE_ALPHA": 0.02,
+    "CARYOPHYLLENE_OXIDE": 0.02,
+    "VALENCENE": 0.01,
     "CAMPHENE": 0.01,
-    "TERPINOLENE": 0.01,
-    "VALENCENE": 0.01
+    "TERPINOLENE": 0.01
    },
    "totalPercent": 2.19,
    "shops": [
+    "OCM-CAURD-23-000029",
     "OCM-CAURD-23-000041",
+    "OCM-CAURD-25-000296",
     "OCM-RETL-24-000003",
     "OCM-RETL-24-000114",
     "OCM-RETL-26-000510"
@@ -35353,12 +35355,12 @@
     "TERPINEOL": 0.15,
     "FARNESENE": 0.14,
     "HUMULENE": 0.1,
-    "OCIMENE": 0.03,
     "CAMPHENE": 0.03,
+    "OCIMENE": 0.03,
     "BISABOLOL": 0.02,
+    "CARYOPHYLLENE_OXIDE": 0.01,
     "TERPINOLENE": 0.01,
-    "VALENCENE": 0.01,
-    "CARYOPHYLLENE_OXIDE": 0.01
+    "VALENCENE": 0.01
    },
    "totalPercent": 3.05,
    "shops": [
@@ -36138,7 +36140,7 @@
    "lineageStated": [
     "SATIVA"
    ],
-   "read": "2026-12-05",
+   "read": "2026-12-06",
    "lastSeen": "2026-12-06",
    "testedOn": "2026-05-12",
    "testedFrom": "retail-id",
@@ -36561,7 +36563,7 @@
    "certificates": [],
    "lineageStated": [],
    "read": "2026-09-29",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-22"
   },
   {
@@ -43317,6 +43319,7 @@
    },
    "totalPercent": 1.82,
    "shops": [
+    "OCM-RETL-26-000477",
     "OCM-RETL-26-000507"
    ],
    "certificates": [],
@@ -48950,6 +48953,7 @@
     "OCM-CAURD-24-000129",
     "OCM-CAURD-24-000173",
     "OCM-CAURD-26-000332",
+    "OCM-RETL-26-000477",
     "OCM-RETL-26-000507"
    ],
    "certificates": [
@@ -50278,9 +50282,9 @@
    "certificates": [],
    "lineageStated": [],
    "read": "2026-10-27",
-   "lastSeen": "2026-12-05",
-   "firstOnShelf": "2026-10-27",
-   "packagedAfter": "2026-06-10"
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-06-10",
+   "firstOnShelf": "2026-10-27"
   },
   {
    "brand": "Claybourne Co.",
@@ -50978,9 +50982,9 @@
     "HUMULENE": 0.16,
     "MYRCENE": 0.15,
     "FENCHOL": 0.09,
+    "PINENE_BETA": 0.08,
     "OCIMENE": 0.08,
-    "TERPINEOL": 0.08,
-    "PINENE_BETA": 0.08
+    "TERPINEOL": 0.08
    },
    "totalPercent": null,
    "shops": [
@@ -52431,21 +52435,16 @@
     "PINENE_BETA": 0.07,
     "BISABOLOL": 0.06,
     "PINENE_ALPHA": 0.03,
-    "FENCHOL": 0.03,
-    "VALENCENE": 0.03,
-    "TERPINEOL": 0.02,
     "CARYOPHYLLENE_OXIDE": 0.01
    },
-   "totalPercent": 2.4,
+   "totalPercent": null,
    "shops": [
     "OCM-CAURD-24-000154",
-    "OCM-CAURD-24-000203",
     "OCM-RETL-24-000055",
     "OCM-RETL-24-000159"
    ],
    "certificates": [],
    "lineageStated": [
-    "HYBRID",
     "SATIVA",
     "SATIVA_DOMINANT"
    ],
@@ -59858,7 +59857,6 @@
     "OCM-CAURD-23-000029",
     "OCM-CAURD-23-000041",
     "OCM-CAURD-24-000169",
-    "OCM-CAURD-25-000296",
     "OCM-RETL-24-000055",
     "OCM-RETL-26-000510"
    ],
@@ -60442,6 +60440,7 @@
    ],
    "read": "2026-11-20",
    "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-11-23",
    "firstOnShelf": "2026-11-20"
   },
   {
@@ -61454,11 +61453,11 @@
     "LIMONENE": 0.09,
     "BISABOLOL": 0.04,
     "CARYOPHYLLENE_OXIDE": 0.02,
-    "TERPINEOL": 0.01,
-    "VALENCENE": 0.01,
     "PINENE_ALPHA": 0.01,
     "PINENE_BETA": 0.01,
-    "FENCHOL": 0.01
+    "FENCHOL": 0.01,
+    "TERPINEOL": 0.01,
+    "VALENCENE": 0.01
    },
    "totalPercent": null,
    "shops": [
@@ -61947,19 +61946,14 @@
     "HUMULENE": 0.09,
     "GUAIOL": 0.06,
     "PINENE_BETA": 0.04,
-    "FARNESENE": 0.04,
-    "FENCHOL": 0.04,
-    "TERPINEOL": 0.04,
     "PINENE_ALPHA": 0.03,
     "BISABOLOL": 0.02,
     "CARYOPHYLLENE_OXIDE": 0.01,
-    "CAMPHENE": 0.01,
-    "VALENCENE": 0.01
+    "CAMPHENE": 0.01
    },
    "totalPercent": 1.27,
    "shops": [
     "OCM-CAURD-24-000063",
-    "OCM-CAURD-24-000203",
     "OCM-CAURD-25-000292"
    ],
    "certificates": [],
@@ -63386,14 +63380,14 @@
     "PINENE_BETA": 0.08,
     "BISABOLOL": 0.05,
     "PINENE_ALPHA": 0.05,
-    "TERPINEOL": 0.04,
     "FENCHOL": 0.04,
-    "VALENCENE": 0.02,
+    "TERPINEOL": 0.04,
     "CARYOPHYLLENE_OXIDE": 0.02,
     "GUAIOL": 0.02,
+    "VALENCENE": 0.02,
+    "CAMPHENE": 0.01,
     "OCIMENE": 0.01,
-    "TERPINOLENE": 0.01,
-    "CAMPHENE": 0.01
+    "TERPINOLENE": 0.01
    },
    "totalPercent": 1.89,
    "shops": [
@@ -66127,10 +66121,10 @@
    "firstOnShelf": "2026-11-19"
   },
   {
-   "brand": "DOOBIE LABS",
-   "strain": "CANDY FUMES",
+   "brand": "Doobie Labs",
+   "strain": "Candy Fumes",
    "key": "doobie|candy fumes",
-   "thcPercent": 31.59,
+   "thcPercent": 31.24,
    "terpenes": {
     "LINALOOL": 0.46,
     "CARYOPHYLLENE": 0.31,
@@ -66144,15 +66138,20 @@
    },
    "totalPercent": 1.71,
    "shops": [
+    "OCM-CAURD-24-000046",
     "OCM-RETL-24-000133"
    ],
-   "certificates": [],
+   "certificates": [
+    "https://app.alleaves.com/api/inventory/batch/buddega/coa/28578.pdf"
+   ],
    "lineageStated": [
     "INDICA"
    ],
    "read": "2026-09-28",
    "lastSeen": "2026-12-06",
-   "firstOnShelf": "2026-09-08"
+   "testedOn": "2026-05-02",
+   "testedFrom": "sampled",
+   "firstOnShelf": "2026-09-28"
   },
   {
    "brand": "Doobie Labs",
@@ -66177,10 +66176,10 @@
    ],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
-   "testedOn": "2026-01-24",
-   "testedFrom": "sampled",
    "firstOnShelf": "2026-09-06",
-   "onShelfSinceStart": true
+   "onShelfSinceStart": true,
+   "testedOn": "2026-01-24",
+   "testedFrom": "sampled"
   },
   {
    "brand": "Doobie Labs",
@@ -66781,21 +66780,19 @@
    "onShelfSinceStart": true
   },
   {
-   "brand": "Doobie Labs",
-   "strain": "Maraschino Runtz",
+   "brand": "DOOBIE LABS",
+   "strain": "MARASCHINO RUNTZ",
    "key": "doobie|maraschino runtz",
    "thcPercent": 27.1,
    "terpenes": {
-    "LIMONENE": 0.04,
-    "CARYOPHYLLENE": 0.023,
-    "MYRCENE": 0.018,
-    "LINALOOL": 0.018
+    "LIMONENE": 0.4,
+    "CARYOPHYLLENE": 0.23,
+    "MYRCENE": 0.18,
+    "LINALOOL": 0.18
    },
    "totalPercent": 0.98,
    "shops": [
-    "OCM-CAURD-24-000219",
-    "OCM-RETL-24-000133",
-    "OCM-RETL-25-000322"
+    "OCM-RETL-24-000133"
    ],
    "certificates": [],
    "lineageStated": [
@@ -68120,10 +68117,12 @@
    },
    "totalPercent": 3.62,
    "shops": [
-    "OCM-CAURD-24-000138"
+    "OCM-CAURD-24-000138",
+    "OCM-CAURD-24-000203"
    ],
    "certificates": [],
    "lineageStated": [
+    "HYBRID",
     "SATIVA"
    ],
    "read": "2026-09-27",
@@ -68358,14 +68357,15 @@
    "key": "dragonfly|grape pie",
    "thcPercent": 27.26,
    "terpenes": {
-    "LIMONENE": 0.23,
-    "CARYOPHYLLENE": 0.12,
-    "HUMULENE": 0.05,
+    "BISABOLOL": 0.1,
+    "LINALOOL": 0.1,
+    "MYRCENE": 0.05,
     "PINENE_ALPHA": 0.02
    },
-   "totalPercent": null,
+   "totalPercent": 1.47,
    "shops": [
-    "OCM-CAURD-24-000063"
+    "OCM-CAURD-24-000063",
+    "OCM-CAURD-25-000292"
    ],
    "certificates": [],
    "lineageStated": [
@@ -68901,11 +68901,11 @@
    ],
    "read": "2026-09-28",
    "lastSeen": "2026-12-06",
-   "testedOn": "2025-12-19",
-   "testedFrom": "retail-id",
+   "firstOnShelf": "2026-09-07",
    "packagedOn": "2025-11-25",
    "packagedFrom": "retail-id",
-   "firstOnShelf": "2026-09-07"
+   "testedOn": "2025-12-19",
+   "testedFrom": "retail-id"
   },
   {
    "brand": "DR. GREEN",
@@ -70433,8 +70433,7 @@
    "terpenes": {
     "CARYOPHYLLENE": 0.83,
     "LIMONENE": 0.28,
-    "HUMULENE": 0.24,
-    "LINALOOL": 0.2
+    "HUMULENE": 0.24
    },
    "totalPercent": null,
    "shops": [
@@ -72848,13 +72847,13 @@
     "LINALOOL": 0.2,
     "MYRCENE": 0.07,
     "TERPINOLENE": 0.06,
+    "TERPINEOL": 0.05,
     "BISABOLOL": 0.05,
     "FENCHOL": 0.05,
-    "TERPINEOL": 0.05,
     "PINENE_BETA": 0.04,
     "FARNESENE": 0.04,
-    "PINENE_ALPHA": 0.03,
     "VALENCENE": 0.03,
+    "PINENE_ALPHA": 0.03,
     "OCIMENE": 0.02,
     "CAMPHENE": 0.01,
     "CARYOPHYLLENE_OXIDE": 0.01
@@ -73149,13 +73148,13 @@
     "MYRCENE": 0.19,
     "BISABOLOL": 0.12,
     "LINALOOL": 0.08,
-    "TERPINEOL": 0.06,
     "PINENE_BETA": 0.06,
     "FENCHOL": 0.06,
+    "TERPINEOL": 0.06,
     "PINENE_ALPHA": 0.03,
+    "CARYOPHYLLENE_OXIDE": 0.01,
     "TERPINOLENE": 0.01,
-    "VALENCENE": 0.01,
-    "CARYOPHYLLENE_OXIDE": 0.01
+    "VALENCENE": 0.01
    },
    "totalPercent": null,
    "shops": [
@@ -73274,6 +73273,7 @@
     "OCM-CAURD-24-000154",
     "OCM-CAURD-24-000185",
     "OCM-CAURD-25-000238",
+    "OCM-CAURD-25-000284",
     "OCM-CAURD-25-000291",
     "OCM-CAURD-25-000324",
     "OCM-RETL-24-000133",
@@ -77091,10 +77091,10 @@
     "HUMULENE": 0.12,
     "PINENE_BETA": 0.1,
     "PINENE_ALPHA": 0.06,
+    "TERPINEOL": 0.06,
     "FARNESENE": 0.06,
     "FENCHOL": 0.06,
     "GUAIOL": 0.06,
-    "TERPINEOL": 0.06,
     "BISABOLOL": 0.04,
     "CAMPHENE": 0.01,
     "CARYOPHYLLENE_OXIDE": 0.01
@@ -80899,11 +80899,13 @@
     "BISABOLOL": 0.08,
     "PINENE_BETA": 0.06,
     "PINENE_ALPHA": 0.04,
-    "TERPINOLENE": 0.01
+    "TERPINOLENE": 0.01,
+    "CAMPHENE": 0.01
    },
-   "totalPercent": null,
+   "totalPercent": 2.32,
    "shops": [
-    "OCM-CAURD-24-000116"
+    "OCM-CAURD-24-000116",
+    "OCM-RETL-24-000068"
    ],
    "certificates": [],
    "lineageStated": [
@@ -80943,8 +80945,8 @@
    "firstOnShelf": "2026-11-14"
   },
   {
-   "brand": "Find.",
-   "strain": "Unruly Cookies",
+   "brand": "FIND",
+   "strain": "UNRULY COOKIES",
    "key": "find|unruly cookies",
    "thcPercent": 29.41,
    "terpenes": {
@@ -80961,16 +80963,16 @@
    },
    "totalPercent": 2.03,
    "shops": [
-    "OCM-CAURD-24-000082"
+    "OCM-CAURD-24-000087"
    ],
    "certificates": [],
    "lineageStated": [
     "HYBRID"
    ],
    "read": "2026-09-27",
-   "lastSeen": "2026-11-05",
-   "firstOnShelf": "2026-09-17",
-   "packagedAfter": "2026-03-16"
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-03-16",
+   "firstOnShelf": "2026-09-17"
   },
   {
    "brand": "Find",
@@ -80986,14 +80988,11 @@
     "PINENE_BETA": 0.17,
     "LINALOOL": 0.13,
     "GUAIOL": 0.09,
-    "TERPINEOL": 0.09,
-    "FENCHOL": 0.08,
     "BISABOLOL": 0.05
    },
-   "totalPercent": 2.63,
+   "totalPercent": null,
    "shops": [
     "OCM-CAURD-24-000046",
-    "OCM-CAURD-24-000087",
     "OCM-CAURD-24-000114",
     "OCM-RETL-24-000244"
    ],
@@ -84416,9 +84415,9 @@
     "HYBRID"
    ],
    "read": "2026-11-23",
-   "lastSeen": "2026-12-05",
-   "firstOnShelf": "2026-10-13",
-   "packagedAfter": "2026-08-19"
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-08-19",
+   "firstOnShelf": "2026-10-13"
   },
   {
    "brand": "Florist Farms",
@@ -85663,8 +85662,8 @@
    ],
    "read": "2026-10-22",
    "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-08-19",
-   "firstOnShelf": "2026-10-16"
+   "firstOnShelf": "2026-10-16",
+   "packagedAfter": "2026-08-19"
   },
   {
    "brand": "Florist Farms",
@@ -86153,23 +86152,27 @@
    "packagedAfter": "2026-08-19"
   },
   {
-   "brand": "Florist Farms",
-   "strain": "Strawberries & Cream",
+   "brand": "FLORIST FARMS",
+   "strain": "STRAWBERRIES & CREAM",
    "key": "florist|strawberries & cream",
    "thcPercent": 26.05,
    "terpenes": {
     "CARYOPHYLLENE": 0.6,
     "LIMONENE": 0.25,
     "HUMULENE": 0.18,
-    "BISABOLOL": 0.11,
-    "MYRCENE": 0.06,
+    "VALENCENE": 0.13,
+    "FARNESENE": 0.08,
     "PINENE_BETA": 0.04,
     "LINALOOL": 0.04,
-    "PINENE_ALPHA": 0.03,
+    "TERPINEOL": 0.03,
+    "CARYOPHYLLENE_OXIDE": 0.02,
+    "FENCHOL": 0.02,
+    "OCIMENE": 0.02,
     "NEROLIDOL": 0.02
    },
-   "totalPercent": null,
+   "totalPercent": 1.61,
    "shops": [
+    "OCM-CAURD-24-000087",
     "OCM-CAURD-24-000173"
    ],
    "certificates": [],
@@ -86177,7 +86180,7 @@
     "HYBRID"
    ],
    "read": "2026-09-27",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-12-06",
    "packagedAfter": "2026-08-19",
    "firstOnShelf": "2026-09-17"
   },
@@ -88365,7 +88368,8 @@
     "OCM-CAURD-24-000138",
     "OCM-CAURD-24-000165",
     "OCM-CAURD-25-000236",
-    "OCM-RETL-25-000321"
+    "OCM-RETL-25-000321",
+    "OCM-RETL-26-000477"
    ],
    "certificates": [],
    "lineageStated": [
@@ -88375,6 +88379,7 @@
    "lastSeen": "2026-12-06",
    "packagedOn": "2026-11-20",
    "packagedFrom": "tag",
+   "packagedUntil": "2026-11-25",
    "firstOnShelf": "2026-11-23"
   },
   {
@@ -88466,6 +88471,8 @@
    ],
    "read": "2026-11-29",
    "lastSeen": "2026-12-06",
+   "packagedOn": "2026-11-25",
+   "packagedFrom": "tag",
    "firstOnShelf": "2026-11-29"
   },
   {
@@ -88577,6 +88584,7 @@
    "lastSeen": "2026-12-06",
    "packagedOn": "2026-11-24",
    "packagedFrom": "tag",
+   "packagedUntil": "2026-11-25",
    "testedOn": "2026-08-05",
    "testedFrom": "retail-id",
    "firstOnShelf": "2026-09-18"
@@ -88592,14 +88600,12 @@
     "LINALOOL": 0.21,
     "MYRCENE": 0.17,
     "HUMULENE": 0.14,
-    "FARNESENE": 0.09,
     "PINENE_BETA": 0.07
    },
-   "totalPercent": 1.58,
+   "totalPercent": null,
    "shops": [
     "OCM-CAURD-24-000173",
-    "OCM-RETL-24-000055",
-    "OCM-RETL-26-000477"
+    "OCM-RETL-24-000055"
    ],
    "certificates": [],
    "lineageStated": [
@@ -88668,6 +88674,7 @@
    "lastSeen": "2026-12-06",
    "packagedOn": "2026-11-20",
    "packagedFrom": "tag",
+   "packagedUntil": "2026-11-25",
    "firstOnShelf": "2026-11-23"
   },
   {
@@ -88695,6 +88702,8 @@
    ],
    "read": "2026-11-23",
    "lastSeen": "2026-12-06",
+   "packagedOn": "2026-11-25",
+   "packagedFrom": "tag",
    "firstOnShelf": "2026-11-19"
   },
   {
@@ -96175,6 +96184,7 @@
    "totalPercent": 3.36,
    "shops": [
     "OCM-CAURD-24-000120",
+    "OCM-CAURD-24-000169",
     "OCM-CAURD-25-000287",
     "OCM-RETL-24-000133"
    ],
@@ -96242,13 +96252,11 @@
    },
    "totalPercent": 2.68,
    "shops": [
-    "OCM-CAURD-23-000041",
-    "OCM-CAURD-24-000169"
+    "OCM-CAURD-23-000041"
    ],
    "certificates": [],
    "lineageStated": [
-    "HYBRID",
-    "SATIVA"
+    "HYBRID"
    ],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
@@ -96473,8 +96481,8 @@
     "OCIMENE": 0.03,
     "CARYOPHYLLENE_OXIDE": 0.02,
     "CAMPHENE": 0.01,
-    "TERPINOLENE": 0.01,
-    "VALENCENE": 0.01
+    "VALENCENE": 0.01,
+    "TERPINOLENE": 0.01
    },
    "totalPercent": 1.71,
    "shops": [
@@ -96610,8 +96618,8 @@
    ],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-03-16",
-   "firstOnShelf": "2026-09-10"
+   "firstOnShelf": "2026-09-10",
+   "packagedAfter": "2026-03-16"
   },
   {
    "brand": "Grassroots",
@@ -96623,9 +96631,9 @@
     "CARYOPHYLLENE": 0.26,
     "MYRCENE": 0.23,
     "LINALOOL": 0.21,
+    "HUMULENE": 0.08,
     "PINENE_ALPHA": 0.08,
     "PINENE_BETA": 0.08,
-    "HUMULENE": 0.08,
     "FENCHOL": 0.05,
     "TERPINEOL": 0.05,
     "BISABOLOL": 0.03,
@@ -96634,8 +96642,9 @@
     "CARYOPHYLLENE_OXIDE": 0.01,
     "VALENCENE": 0.01
    },
-   "totalPercent": null,
+   "totalPercent": 1.52,
    "shops": [
+    "OCM-CAURD-24-000087",
     "OCM-CAURD-24-000173",
     "OCM-RETL-24-000114"
    ],
@@ -101799,7 +101808,7 @@
    "brand": "Grocery",
    "strain": "Jared Cough",
    "key": "grocery|jared cough",
-   "thcPercent": 28.09,
+   "thcPercent": 28.1,
    "terpenes": {
     "CARYOPHYLLENE": 0.47,
     "LIMONENE": 0.28,
@@ -101811,8 +101820,7 @@
    "totalPercent": 1.33,
    "shops": [
     "OCM-CAURD-25-000239",
-    "OCM-CAURD-25-000271",
-    "OCM-RETL-25-000313"
+    "OCM-CAURD-25-000271"
    ],
    "certificates": [],
    "lineageStated": [
@@ -102562,8 +102570,8 @@
    "firstOnShelf": "2026-11-11"
   },
   {
-   "brand": "GROCERY",
-   "strain": "PAPAYA DRIP",
+   "brand": "Grocery",
+   "strain": "Papaya Drip",
    "key": "grocery|papaya drip",
    "thcPercent": 27.28,
    "terpenes": {
@@ -102580,7 +102588,6 @@
    "shops": [
     "OCM-CAURD-24-000063",
     "OCM-CAURD-24-000082",
-    "OCM-CAURD-24-000203",
     "OCM-RETL-26-000477",
     "OCM-RETL-26-000492"
    ],
@@ -111625,7 +111632,7 @@
   },
   {
    "brand": "HIGH FALLS CANNA",
-   "strain": "GARLIC BREATH",
+   "strain": "Garlic Breath",
    "key": "highfallscanna|garlic breath",
    "thcPercent": 30.45,
    "terpenes": {
@@ -115124,7 +115131,7 @@
    "brand": "House of Sacci",
    "strain": "Devil's Drip",
    "key": "housesacci|devil's drip",
-   "thcPercent": 26.03,
+   "thcPercent": 23.89,
    "terpenes": {
     "CARYOPHYLLENE": 0.29,
     "LIMONENE": 0.21,
@@ -115143,45 +115150,10 @@
    "lineageStated": [
     "INDICA"
    ],
-   "read": "2026-10-20",
-   "lastSeen": "2026-12-05",
-   "firstOnShelf": "2026-09-10",
-   "packagedOn": "2026-08-10",
-   "packagedFrom": "retail-id",
-   "harvestedOn": "2026-03-16",
-   "testedOn": "2026-06-15",
-   "testedFrom": "retail-id"
-  },
-  {
-   "brand": "HOUSE OF SACCI",
-   "strain": "DEVIL'S DRIP",
-   "key": "housesacci|devil's drip",
-   "thcPercent": 23.89,
-   "terpenes": {
-    "CARYOPHYLLENE": 0.29,
-    "LIMONENE": 0.21,
-    "FENCHOL": 0.15,
-    "LINALOOL": 0.12,
-    "HUMULENE": 0.06,
-    "MYRCENE": 0.06,
-    "TERPINEOL": 0.06,
-    "PINENE_BETA": 0.05,
-    "PINENE_ALPHA": 0.03,
-    "BISABOLOL": 0.02,
-    "FARNESENE": 0.02
-   },
-   "totalPercent": 1.07,
-   "shops": [
-    "OCM-CAURD-24-000087"
-   ],
-   "certificates": [],
-   "lineageStated": [
-    "INDICA"
-   ],
    "read": "2026-09-28",
-   "lastSeen": "2026-10-30",
-   "firstOnShelf": "2026-09-15",
-   "packagedAfter": "2026-08-31"
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-08-31",
+   "firstOnShelf": "2026-09-15"
   },
   {
    "brand": "HOUSE OF SACCI",
@@ -115287,8 +115259,7 @@
    },
    "totalPercent": null,
    "shops": [
-    "OCM-CAURD-25-000237",
-    "OCM-RETL-24-000159"
+    "OCM-CAURD-25-000237"
    ],
    "certificates": [],
    "lineageStated": [
@@ -115782,7 +115753,7 @@
     "HYBRID"
    ],
    "read": "2026-09-28",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-28"
   },
   {
@@ -116003,10 +115974,10 @@
     "HYBRID"
    ],
    "read": "2026-10-10",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-08-31",
    "firstOnShelf": "2026-09-06",
-   "onShelfSinceStart": true,
-   "packagedAfter": "2026-08-31"
+   "onShelfSinceStart": true
   },
   {
    "brand": "House of Sacci",
@@ -116520,36 +116491,6 @@
    "firstOnShelf": "2026-09-24"
   },
   {
-   "brand": "HOUSE OF TREES",
-   "strain": "Pink Runtz",
-   "key": "housetrees|pink runtz",
-   "thcPercent": 28.59,
-   "terpenes": {
-    "MYRCENE": 0.82,
-    "CARYOPHYLLENE": 0.31,
-    "LINALOOL": 0.27,
-    "OCIMENE": 0.17,
-    "HUMULENE": 0.1
-   },
-   "totalPercent": 1.74,
-   "shops": [
-    "OCM-CAURD-24-000120"
-   ],
-   "certificates": [],
-   "retailId": [
-    "1A4120300001082000000053"
-   ],
-   "lineageStated": [],
-   "read": "2026-09-30",
-   "lastSeen": "2026-12-06",
-   "testedOn": "2026-05-28",
-   "testedFrom": "retail-id",
-   "packagedOn": "2026-05-20",
-   "packagedFrom": "retail-id",
-   "harvestedOn": "2026-04-09",
-   "firstOnShelf": "2026-09-30"
-  },
-  {
    "brand": "House of Trees",
    "strain": "Pink Runtz",
    "key": "housetrees|pink runtz",
@@ -116570,6 +116511,36 @@
    "lineageStated": [
     "HYBRID"
    ],
+   "read": "2026-09-30",
+   "lastSeen": "2026-12-06",
+   "testedOn": "2026-05-28",
+   "testedFrom": "retail-id",
+   "packagedOn": "2026-05-20",
+   "packagedFrom": "retail-id",
+   "harvestedOn": "2026-04-09",
+   "firstOnShelf": "2026-09-30"
+  },
+  {
+   "brand": "HOUSE OF TREES",
+   "strain": "Pink Runtz",
+   "key": "housetrees|pink runtz",
+   "thcPercent": 28.5,
+   "terpenes": {
+    "MYRCENE": 0.82,
+    "CARYOPHYLLENE": 0.31,
+    "LINALOOL": 0.27,
+    "OCIMENE": 0.17,
+    "HUMULENE": 0.1
+   },
+   "totalPercent": 1.74,
+   "shops": [
+    "OCM-CAURD-24-000120"
+   ],
+   "certificates": [],
+   "retailId": [
+    "1A4120300001082000000053"
+   ],
+   "lineageStated": [],
    "read": "2026-12-06",
    "lastSeen": "2026-12-06",
    "testedOn": "2026-05-28",
@@ -116693,22 +116664,25 @@
    "firstOnShelf": "2026-09-24"
   },
   {
-   "brand": "HOUSE OF TREES",
+   "brand": "House of Trees",
    "strain": "Scented Marker",
    "key": "housetrees|scented marker",
-   "thcPercent": 28.21,
+   "thcPercent": 28.2,
    "terpenes": {
-    "LIMONENE": 0.51,
-    "CARYOPHYLLENE": 0.25,
-    "LINALOOL": 0.17,
-    "PINENE_ALPHA": 0.13,
-    "PINENE_BETA": 0.12,
     "OCIMENE": 0.1,
-    "HUMULENE": 0.08
+    "LIMONENE": 0.06,
+    "CARYOPHYLLENE": 0.028,
+    "LINALOOL": 0.017,
+    "PINENE_ALPHA": 0.017,
+    "PINENE_BETA": 0.014,
+    "HUMULENE": 0.008,
+    "MYRCENE": 0.007
    },
    "totalPercent": 1.36,
    "shops": [
-    "OCM-CAURD-24-000120"
+    "OCM-CAURD-24-000120",
+    "OCM-CAURD-24-000219",
+    "OCM-RETL-25-000322"
    ],
    "certificates": [],
    "retailId": [
@@ -116718,38 +116692,6 @@
     "HYBRID"
    ],
    "read": "2026-09-30",
-   "lastSeen": "2026-12-06",
-   "testedOn": "2026-05-23",
-   "testedFrom": "retail-id",
-   "packagedOn": "2026-05-15",
-   "packagedFrom": "retail-id",
-   "harvestedOn": "2026-04-10",
-   "firstOnShelf": "2026-09-14"
-  },
-  {
-   "brand": "House of Trees",
-   "strain": "Scented Marker",
-   "key": "housetrees|scented marker",
-   "thcPercent": 28.2,
-   "terpenes": {
-    "LIMONENE": 0.06,
-    "CARYOPHYLLENE": 0.028,
-    "PINENE_ALPHA": 0.017,
-    "LINALOOL": 0.017,
-    "PINENE_BETA": 0.014,
-    "HUMULENE": 0.008,
-    "MYRCENE": 0.007
-   },
-   "totalPercent": 0.15,
-   "shops": [
-    "OCM-CAURD-24-000219",
-    "OCM-RETL-25-000322"
-   ],
-   "certificates": [],
-   "lineageStated": [
-    "HYBRID"
-   ],
-   "read": "2026-12-06",
    "lastSeen": "2026-12-06",
    "testedOn": "2026-05-23",
    "testedFrom": "retail-id",
@@ -116819,7 +116761,7 @@
    "brand": "HOUSE OF TREES",
    "strain": "Super Buff Cherry",
    "key": "housetrees|super buff cherry",
-   "thcPercent": 22.18,
+   "thcPercent": 22.17,
    "terpenes": {
     "CARYOPHYLLENE": 0.24,
     "LIMONENE": 0.21,
@@ -120099,7 +120041,7 @@
     "HYBRID"
    ],
    "read": "2026-10-21",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-10-21"
   },
   {
@@ -121392,6 +121334,28 @@
    "firstOnShelf": "2026-11-20"
   },
   {
+   "brand": "Ithaca Organics",
+   "strain": "Blueberry Pancakes",
+   "key": "ithacaorganics|blueberry pancakes",
+   "thcPercent": 16.0,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.53,
+    "HUMULENE": 0.24,
+    "BISABOLOL": 0.11
+   },
+   "totalPercent": null,
+   "shops": [
+    "OCM-RETL-24-000186"
+   ],
+   "certificates": [],
+   "lineageStated": [
+    "INDICA_DOMINANT"
+   ],
+   "read": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "firstOnShelf": "2026-12-06"
+  },
+  {
    "brand": "Ithaca Organics Cannabis Co.",
    "strain": "Chem Funk",
    "key": "ithacaorganics|chem funk",
@@ -121629,8 +121593,8 @@
     "CARYOPHYLLENE": 0.32,
     "MYRCENE": 0.12,
     "PINENE_BETA": 0.1034,
+    "HUMULENE": 0.1,
     "BISABOLOL": 0.0997,
-    "HUMULENE": 0.097,
     "PINENE_ALPHA": 0.0847,
     "FENCHOL": 0.072,
     "LINALOOL": 0.0486,
@@ -125448,7 +125412,7 @@
     "INDICA_DOMINANT"
    ],
    "read": "2026-09-28",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-01-27",
    "testedFrom": "retail-id",
    "packagedOn": "2026-03-30",
@@ -126158,6 +126122,7 @@
    "totalPercent": 1.62,
    "shops": [
     "OCM-CAURD-24-000132",
+    "OCM-CAURD-24-000203",
     "OCM-CAURD-25-000236",
     "OCM-RETL-24-000175"
    ],
@@ -126494,7 +126459,7 @@
     "HYBRID"
    ],
    "read": "2026-09-27",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-02-23",
    "testedFrom": "retail-id",
    "packagedOn": "2026-03-30",
@@ -128154,6 +128119,7 @@
    "totalPercent": 1.48,
    "shops": [
     "OCM-CAURD-24-000173",
+    "OCM-CAURD-24-000203",
     "OCM-RETL-24-000175",
     "OCM-RETL-26-000526"
    ],
@@ -128474,7 +128440,7 @@
     "INDICA"
    ],
    "read": "2026-09-28",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-24"
   },
   {
@@ -134945,6 +134911,7 @@
     "OCM-CAURD-23-000041",
     "OCM-CAURD-24-000169",
     "OCM-CAURD-24-000173",
+    "OCM-RETL-24-000068",
     "OCM-RETL-24-000114"
    ],
    "certificates": [],
@@ -137125,9 +137092,9 @@
     "SATIVA"
    ],
    "read": "2026-10-16",
-   "lastSeen": "2026-12-04",
-   "firstOnShelf": "2026-10-13",
-   "packagedAfter": "2026-06-10"
+   "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-06-10",
+   "firstOnShelf": "2026-10-13"
   },
   {
    "brand": "LION ORDER",
@@ -139419,7 +139386,7 @@
     "HYBRID"
    ],
    "read": "2026-10-07",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-04-16",
    "testedFrom": "retail-id",
    "packagedOn": "2026-05-26",
@@ -141214,6 +141181,7 @@
    "shops": [
     "OCM-CAURD-23-000020",
     "OCM-CAURD-24-000082",
+    "OCM-CAURD-24-000203",
     "OCM-RETL-24-000175"
    ],
    "certificates": [],
@@ -141222,6 +141190,7 @@
     "1A41203000022C5000004483"
    ],
    "lineageStated": [
+    "HYBRID",
     "INDICA",
     "INDICA_DOMINANT",
     "SATIVA_DOMINANT"
@@ -143215,7 +143184,6 @@
     "OCM-CAURD-23-000029",
     "OCM-CAURD-25-000238",
     "OCM-CAURD-25-000282",
-    "OCM-CAURD-25-000284",
     "OCM-CAURD-25-000296",
     "OCM-RETL-26-000510"
    ],
@@ -143564,7 +143532,7 @@
   },
   {
    "brand": "Milkweed",
-   "strain": "White Buffalo",
+   "strain": "WHITE BUFFALO",
    "key": "milkweed|white buffalo",
    "thcPercent": 23.45,
    "terpenes": {
@@ -143582,8 +143550,7 @@
     "OCM-CAURD-24-000203",
     "OCM-CAURD-25-000238",
     "OCM-CAURD-25-000282",
-    "OCM-CAURD-25-000296",
-    "OCM-RETL-26-000510"
+    "OCM-CAURD-25-000296"
    ],
    "certificates": [],
    "lineageStated": [
@@ -143614,7 +143581,8 @@
    "shops": [
     "OCM-CAURD-23-000029",
     "OCM-CAURD-25-000296",
-    "OCM-RETL-24-000186"
+    "OCM-RETL-24-000186",
+    "OCM-RETL-26-000510"
    ],
    "certificates": [],
    "lineageStated": [
@@ -144583,16 +144551,12 @@
    "shops": [
     "OCM-RETL-24-000244"
    ],
-   "certificates": [
-    "https://app.alleaves.com/api/inventory/batch/buddega/coa/36646.pdf"
-   ],
+   "certificates": [],
    "lineageStated": [
     "SATIVA"
    ],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
-   "testedOn": "2026-08-03",
-   "testedFrom": "sampled",
    "packagedOn": "2026-09-03",
    "packagedFrom": "retail-id",
    "firstOnShelf": "2026-09-06",
@@ -144642,7 +144606,6 @@
     "OCM-CAURD-24-000087",
     "OCM-CAURD-24-000138",
     "OCM-CAURD-24-000154",
-    "OCM-CAURD-24-000169",
     "OCM-CAURD-24-000185",
     "OCM-RETL-24-000037",
     "OCM-RETL-24-000133"
@@ -148876,7 +148839,7 @@
     "SATIVA"
    ],
    "read": "2026-11-14",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-06",
    "onShelfSinceStart": true
   },
@@ -150483,7 +150446,7 @@
   },
   {
    "brand": "MUNCHKINS",
-   "strain": "GUAVA RUNTZ",
+   "strain": "Guava Runtz",
    "key": "munchkins|guava runtz",
    "thcPercent": 26.32,
    "terpenes": {
@@ -150500,7 +150463,6 @@
     "OCM-CAURD-24-000200",
     "OCM-CAURD-25-000236",
     "OCM-RETL-24-000133",
-    "OCM-RETL-25-000270",
     "OCM-RETL-26-000507"
    ],
    "certificates": [],
@@ -152195,15 +152157,20 @@
     "CARYOPHYLLENE": 0.62,
     "HUMULENE": 0.18,
     "LINALOOL": 0.15,
+    "PINENE_ALPHA": 0.14,
     "MYRCENE": 0.12,
-    "GUAIOL": 0.06
+    "PINENE_BETA": 0.12,
+    "GUAIOL": 0.06,
+    "TERPINEOL": 0.06
    },
    "totalPercent": 2.13,
    "shops": [
-    "OCM-CAURD-24-000165"
+    "OCM-CAURD-24-000165",
+    "OCM-CAURD-24-000203"
    ],
    "certificates": [],
    "lineageStated": [
+    "HYBRID",
     "SATIVA_DOMINANT"
    ],
    "read": "2026-11-11",
@@ -153490,19 +153457,24 @@
    "terpenes": {
     "TERPINOLENE": 0.67,
     "CARYOPHYLLENE": 0.13,
+    "PINENE_BETA": 0.07,
     "MYRCENE": 0.06,
     "LIMONENE": 0.05,
     "HUMULENE": 0.04,
+    "PINENE_ALPHA": 0.04,
     "LINALOOL": 0.03,
     "BISABOLOL": 0.03,
+    "PHELLANDRENE": 0.03,
     "TERPINENE": 0.02
    },
    "totalPercent": 1.15,
    "shops": [
-    "OCM-CAURD-24-000165"
+    "OCM-CAURD-24-000165",
+    "OCM-CAURD-24-000203"
    ],
    "certificates": [],
    "lineageStated": [
+    "HYBRID",
     "SATIVA_DOMINANT"
    ],
    "read": "2026-09-27",
@@ -153690,14 +153662,17 @@
     "HUMULENE": 0.13,
     "CARYOPHYLLENE_OXIDE": 0.06,
     "PINENE_ALPHA": 0.02,
-    "BISABOLOL": 0.02
+    "BISABOLOL": 0.02,
+    "TERPINEOL": 0.02
    },
-   "totalPercent": 0.06,
+   "totalPercent": 0.97,
    "shops": [
-    "OCM-CAURD-24-000165"
+    "OCM-CAURD-24-000165",
+    "OCM-CAURD-24-000203"
    ],
    "certificates": [],
    "lineageStated": [
+    "SATIVA",
     "SATIVA_DOMINANT"
    ],
    "read": "2026-11-11",
@@ -154008,8 +153983,8 @@
    ],
    "read": "2026-11-11",
    "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-04-21",
-   "firstOnShelf": "2026-09-30"
+   "firstOnShelf": "2026-09-30",
+   "packagedAfter": "2026-04-21"
   },
   {
    "brand": "Nanticoke",
@@ -163298,9 +163273,9 @@
     "CARYOPHYLLENE": 0.26,
     "MYRCENE": 0.23,
     "FARNESENE": 0.09,
-    "TERPINEOL": 0.08,
-    "FENCHOL": 0.08,
     "PINENE_BETA": 0.08,
+    "FENCHOL": 0.08,
+    "TERPINEOL": 0.08,
     "HUMULENE": 0.07
    },
    "totalPercent": 1.67,
@@ -166066,7 +166041,7 @@
    "certificates": [],
    "lineageStated": [],
    "read": "2026-09-27",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-24"
   },
   {
@@ -168280,7 +168255,7 @@
   },
   {
    "brand": "REDO",
-   "strain": "D'Evils Sour Diesel",
+   "strain": "D'EVILS SOUR DIESEL",
    "key": "redo|d'evils sour diesel",
    "thcPercent": 23.82,
    "terpenes": {
@@ -168296,13 +168271,10 @@
    },
    "totalPercent": 1.67,
    "shops": [
-    "OCM-CAURD-24-000114",
     "OCM-RETL-24-000133"
    ],
    "certificates": [],
-   "lineageStated": [
-    "SATIVA"
-   ],
+   "lineageStated": [],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
    "packagedAfter": "2026-06-10",
@@ -168681,7 +168653,6 @@
    "shops": [
     "OCM-CAURD-23-000029",
     "OCM-CAURD-23-000030",
-    "OCM-CAURD-24-000060",
     "OCM-CAURD-24-000169",
     "OCM-CAURD-24-000203",
     "OCM-CAURD-25-000282",
@@ -170096,7 +170067,7 @@
     "INDICA"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-04-27",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-10",
@@ -170249,7 +170220,7 @@
     "INDICA_DOMINANT"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-01-22",
    "testedFrom": "retail-id",
    "packagedOn": "2026-03-09",
@@ -170346,7 +170317,7 @@
     "INDICA"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-08-03",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-10",
@@ -170429,7 +170400,7 @@
     "INDICA_DOMINANT"
    ],
    "read": "2026-10-08",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "testedOn": "2026-04-27",
    "testedFrom": "retail-id",
    "packagedOn": "2026-08-10",
@@ -176476,20 +176447,16 @@
     "PINENE_ALPHA": 0.07,
     "PINENE_BETA": 0.07,
     "MYRCENE": 0.06,
-    "OCIMENE": 0.05,
     "TERPINEOL": 0.04,
     "BISABOLOL": 0.04,
     "CARYOPHYLLENE_OXIDE": 0.03,
-    "CAMPHENE": 0.02,
-    "FENCHOL": 0.02,
     "BORNEOL": 0.01
    },
    "totalPercent": 1.12,
    "shops": [
     "OCM-CAURD-24-000082",
     "OCM-CAURD-25-000271",
-    "OCM-CAURD-25-000287",
-    "OCM-RETL-26-000477"
+    "OCM-CAURD-25-000287"
    ],
    "certificates": [],
    "lineageStated": [
@@ -180093,7 +180060,7 @@
    "firstOnShelf": "2026-09-10"
   },
   {
-   "brand": "Runtz",
+   "brand": "RUNTZ",
    "strain": "Pluto",
    "key": "runtz|pluto",
    "thcPercent": 28.43,
@@ -180106,7 +180073,6 @@
    },
    "totalPercent": 1.07,
    "shops": [
-    "OCM-CAURD-24-000082",
     "OCM-CAURD-24-000119",
     "OCM-CAURD-24-000173",
     "OCM-CAURD-24-000203",
@@ -183507,6 +183473,7 @@
    ],
    "read": "2026-11-25",
    "lastSeen": "2026-12-06",
+   "packagedAfter": "2026-03-02",
    "firstOnShelf": "2026-11-25"
   },
   {
@@ -184349,30 +184316,39 @@
     "PINENE_BETA": 0.09,
     "GUAIOL": 0.06,
     "PINENE_ALPHA": 0.05,
-    "FENCHOL": 0.05,
-    "TERPINEOL": 0.05,
+    "TERPINEOL": 0.049,
+    "FENCHOL": 0.0479,
     "BISABOLOL": 0.04,
-    "CAMPHENE": 0.02,
-    "TERPINOLENE": 0.01,
+    "CAMPHENE": 0.0156,
     "CARYOPHYLLENE_OXIDE": 0.01,
+    "TERPINOLENE": 0.01,
     "NEROLIDOL": 0.01,
     "BORNEOL": 0.01,
-    "FARNESENE": 0.01
+    "FARNESENE": 0.0079
    },
    "totalPercent": 2.05,
    "shops": [
+    "OCM-CAURD-24-000080",
     "OCM-CAURD-24-000114",
     "OCM-CAURD-24-000119",
     "OCM-RETL-24-000114"
    ],
    "certificates": [],
+   "retailId": [
+    "1A4120300000205000008229"
+   ],
    "lineageStated": [
     "HYBRID",
-    "INDICA"
+    "INDICA",
+    "INDICA_DOMINANT"
    ],
    "read": "2026-09-27",
    "lastSeen": "2026-12-06",
-   "packagedAfter": "2026-03-02",
+   "testedOn": "2026-06-10",
+   "testedFrom": "retail-id",
+   "packagedOn": "2026-06-05",
+   "packagedFrom": "retail-id",
+   "harvestedOn": "2026-05-11",
    "firstOnShelf": "2026-09-23"
   },
   {
@@ -185796,9 +185772,9 @@
     "PINENE_BETA": 0.08,
     "LIMONENE": 0.08,
     "BISABOLOL": 0.06,
+    "PINENE_ALPHA": 0.04,
     "LINALOOL": 0.04,
     "TERPINEOL": 0.04,
-    "PINENE_ALPHA": 0.04,
     "PHELLANDRENE": 0.03,
     "CARYOPHYLLENE_OXIDE": 0.02,
     "FENCHOL": 0.01
@@ -187819,7 +187795,7 @@
    "firstOnShelf": "2026-09-17"
   },
   {
-   "brand": "Rythm",
+   "brand": "RYTHM",
    "strain": "Yellow Mermaid",
    "key": "rythm|yellow mermaid",
    "thcPercent": 30.28,
@@ -187835,16 +187811,18 @@
     "TERPINEOL": 0.07,
     "FENCHOL": 0.07,
     "PINENE_ALPHA": 0.06,
+    "FARNESENE": 0.03,
     "TERPINOLENE": 0.02,
     "BORNEOL": 0.02,
     "CAMPHENE": 0.02,
     "CARYOPHYLLENE_OXIDE": 0.01,
     "GERANIOL": 0.01
    },
-   "totalPercent": null,
+   "totalPercent": 3.19,
    "shops": [
     "OCM-CAURD-24-000063",
-    "OCM-CAURD-24-000129"
+    "OCM-CAURD-24-000129",
+    "OCM-CAURD-24-000169"
    ],
    "certificates": [],
    "lineageStated": [
@@ -188702,7 +188680,6 @@
    "totalPercent": null,
    "shops": [
     "OCM-CAURD-24-000046",
-    "OCM-CAURD-24-000116",
     "OCM-RETL-25-000292"
    ],
    "certificates": [
@@ -202554,6 +202531,7 @@
    },
    "totalPercent": 1.49,
    "shops": [
+    "OCM-CAURD-24-000222",
     "OCM-CAURD-25-000271",
     "OCM-RETL-24-000133"
    ],
@@ -203670,7 +203648,7 @@
     "SATIVA"
    ],
    "read": "2026-10-31",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-10-31"
   },
   {
@@ -203750,7 +203728,7 @@
     "HYBRID"
    ],
    "read": "2026-09-28",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-28"
   },
   {
@@ -205206,6 +205184,7 @@
    },
    "totalPercent": 1.13,
    "shops": [
+    "OCM-CAURD-24-000222",
     "OCM-CAURD-25-000271",
     "OCM-RETL-24-000133"
    ],
@@ -205929,7 +205908,7 @@
     "SATIVA"
    ],
    "read": "2026-11-08",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-11-08"
   },
   {
@@ -207538,7 +207517,6 @@
    "totalPercent": 1.6,
    "shops": [
     "OCM-RETL-24-000133",
-    "OCM-RETL-26-000477",
     "OCM-RETL-26-000526"
    ],
    "certificates": [],
@@ -209300,7 +209278,7 @@
     "HYBRID"
    ],
    "read": "2026-09-28",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-06",
    "firstOnShelf": "2026-09-24"
   },
   {
@@ -209791,9 +209769,8 @@
    "thcPercent": 22.55,
    "terpenes": {
     "CARYOPHYLLENE": 0.56,
-    "LIMONENE": 0.37,
     "MYRCENE": 0.37,
-    "HUMULENE": 0.18
+    "LIMONENE": 0.37
    },
    "totalPercent": null,
    "shops": [
@@ -211023,11 +211000,11 @@
    ],
    "read": "2026-11-09",
    "lastSeen": "2026-12-06",
+   "firstOnShelf": "2026-11-08",
    "packagedOn": "2026-09-14",
    "packagedFrom": "retail-id",
    "testedOn": "2026-09-18",
-   "testedFrom": "retail-id",
-   "firstOnShelf": "2026-11-08"
+   "testedFrom": "retail-id"
   },
   {
    "brand": "UNTITLED",
@@ -215143,9 +215120,9 @@
     "MYRCENE": 0.04,
     "BISABOLOL": 0.02,
     "CAMPHENE": 0.02,
+    "CARYOPHYLLENE_OXIDE": 0.01,
     "NEROLIDOL": 0.01,
-    "VALENCENE": 0.01,
-    "CARYOPHYLLENE_OXIDE": 0.01
+    "VALENCENE": 0.01
    },
    "totalPercent": null,
    "shops": [
@@ -217565,6 +217542,34 @@
    "firstOnShelf": "2026-11-08"
   },
   {
+   "brand": "VOP",
+   "strain": "Lemon Cherry Sherbert",
+   "key": "voiceplant|lemon cherry sherbert",
+   "thcPercent": 29.42,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.28,
+    "LIMONENE": 0.23,
+    "MYRCENE": 0.21,
+    "LINALOOL": 0.17,
+    "HUMULENE": 0.1,
+    "PINENE_BETA": 0.05,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "OCIMENE": 0.01,
+    "BISABOLOL": 0.01
+   },
+   "totalPercent": 1.07,
+   "shops": [
+    "OCM-CAURD-25-000284"
+   ],
+   "certificates": [],
+   "lineageStated": [
+    "HYBRID"
+   ],
+   "read": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "firstOnShelf": "2026-11-08"
+  },
+  {
    "brand": "Voice of the Plant",
    "strain": "Lemon Cherry Sherbert",
    "key": "voiceplant|lemon cherry sherbert",
@@ -219025,8 +219030,7 @@
     "OCM-CAURD-23-000029",
     "OCM-CAURD-25-000296",
     "OCM-RETL-24-000159",
-    "OCM-RETL-26-000489",
-    "OCM-RETL-26-000510"
+    "OCM-RETL-26-000489"
    ],
    "certificates": [],
    "lineageStated": [
@@ -220877,8 +220881,8 @@
     "LINALOOL": 0.48,
     "MYRCENE": 0.44,
     "HUMULENE": 0.22,
-    "PINENE_BETA": 0.09,
     "BISABOLOL": 0.09,
+    "PINENE_BETA": 0.09,
     "TERPINEOL": 0.07,
     "FARNESENE": 0.06
    },
