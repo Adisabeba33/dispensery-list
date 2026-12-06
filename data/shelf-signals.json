@@ -14924,20 +14924,6 @@
    ]
   },
   {
-   "brand": "518 Hollow",
-   "strain": "Black Maple",
-   "thc": 28.88,
-   "before": [
-    27.85
-   ],
-   "first": "2026-12-05",
-   "shops": [
-    "OCM-CAURD-24-000101",
-    "OCM-CAURD-24-000102",
-    "OCM-CAURD-25-000309"
-   ]
-  },
-  {
    "brand": "Hepworth",
    "strain": "Citrus Slurp",
    "thc": 23.35,
@@ -15268,6 +15254,20 @@
    ]
   },
   {
+   "brand": "RYTHM",
+   "strain": "Graham Cracker",
+   "thc": 35.91,
+   "before": [
+    28.7,
+    28.77
+   ],
+   "first": "2026-12-04",
+   "shops": [
+    "OCM-CAURD-24-000183",
+    "OCM-RETL-24-000170"
+   ]
+  },
+  {
    "brand": "House of Sacci",
    "strain": "HOS - Trop Cherry",
    "thc": 18.51,
@@ -15334,6 +15334,19 @@
    "shops": [
     "OCM-RETL-24-000003",
     "OCM-RETL-25-000416"
+   ]
+  },
+  {
+   "brand": "518 Hollow",
+   "strain": "Black Maple",
+   "thc": 28.88,
+   "before": [
+    27.85
+   ],
+   "first": "2026-12-05",
+   "shops": [
+    "OCM-CAURD-24-000101",
+    "OCM-CAURD-25-000309"
    ]
   },
   {
@@ -16446,19 +16459,6 @@
    "first": "2026-12-04",
    "shops": [
     "OCM-RETL-24-000254"
-   ]
-  },
-  {
-   "brand": "RYTHM",
-   "strain": "Graham Cracker",
-   "thc": 35.91,
-   "before": [
-    28.7,
-    28.77
-   ],
-   "first": "2026-12-04",
-   "shops": [
-    "OCM-CAURD-24-000183"
    ]
   },
   {
