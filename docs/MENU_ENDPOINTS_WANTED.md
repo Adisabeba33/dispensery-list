@@ -56,8 +56,8 @@
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| JUST A LITTLE HIGHER MURRAY HILL | 4 | 112 | https://justalittlehigher.com |
-| OZ Dispensary | 87 | 141 | https://ozdispensary.com/ |
+| JUST A LITTLE HIGHER MURRAY HILL | 4 | 109 | https://justalittlehigher.com |
+| OZ Dispensary | 87 | 140 | https://ozdispensary.com/ |
 | Puro vita enterprises inc. | 90 | 101 | https://purovita.com |
 
 ## Сюда не ходим
