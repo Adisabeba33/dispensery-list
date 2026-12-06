@@ -22,6 +22,7 @@
   "licence": "MM1004D",
   "menuLink": "found",
   "offersDismissed": [
+   "Close",
    "Close"
   ],
   "pagedQueryIsPageable": true,
@@ -54,7 +55,7 @@
   "landedOn": "https://hwcannabis.co/menu/broadway/categories/flower/?order=-inserted_at",
   "licence": "OCM-CAURD-22-000001",
   "menuLink": "found",
-  "payloads": 48,
+  "payloads": 47,
   "productsSeen": 203,
   "rejected": {
    "category-not-flower": 1,
@@ -126,13 +127,13 @@
   "ageGate": true,
   "categories": [
    "accessories (106)",
-   "flower (68)",
+   "flower (78)",
    "edibles (54)",
    "vapes (42)",
    "pre-rolls (22)",
    "concentrates (2)"
   ],
-  "flower": 34,
+  "flower": 39,
   "landedOn": "https://goodgradesnyc.com/category/flower",
   "licence": "OCM-CAURD-23-000007",
   "menuLink": "found",
@@ -140,13 +141,13 @@
    "Dismiss announcement"
   ],
   "pagedQueryIsPageable": false,
-  "pagedQueryProducts": 147,
+  "pagedQueryProducts": 152,
   "pagingStoppedBecause": "no-page-in-request",
   "payloads": 52,
-  "productsSeen": 294,
+  "productsSeen": 304,
   "rejected": {
    "category-not-flower": 188,
-   "sameStrainAnotherSize": 34,
+   "sameStrainAnotherSize": 39,
    "title-not-flower": 38
   },
   "scrollRounds": 1,
@@ -158,7 +159,6 @@
  "OCM-CAURD-23-000008": {
   "categories": [
    "edibles drink edibles (9)",
-   "vaporizers cart vaporizers (6)",
    "flower flower (6)",
    "topicals topical topicals (3)",
    "tinctures tincture tinctures (2)",
@@ -177,11 +177,11 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 9,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 33,
-  "productsSeen": 29,
+  "payloads": 29,
+  "productsSeen": 23,
   "rejected": {
    "category-not-flower": 14,
-   "title-not-flower": 8
+   "title-not-flower": 2
   },
   "scrollRounds": 1,
   "searchHitProducts": 9,
@@ -221,36 +221,31 @@
  "OCM-CAURD-23-000020": {
   "ageGate": true,
   "categories": [
-   "flower (182)",
+   "flower (181)",
    "whole-flower flower (41)",
-   "vaporizers all-in-one vaporizers (18)",
    "pre-ground flower (8)",
-   "vaporizers cartridges vaporizers (2)",
    "infused-bud flower (1)",
-   "vaporizers disposables vaporizers (1)",
    "infused-buds flower (1)"
   ],
-  "declaredTotal": 208,
-  "flower": 199,
+  "declaredTotal": 207,
+  "flower": 198,
   "landedOn": "https://terpbrosnyc.com/stores/terp-bros-astoria/products/flower",
   "licence": "OCM-CAURD-23-000020",
   "menuLink": "found",
   "offersDismissed": [
-   "Not now",
    "Close Login Nudge"
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 208,
-  "pagedTo": 208,
+  "pagedQueryProducts": 207,
+  "pagedTo": 207,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 36,
-  "productsSeen": 254,
+  "payloads": 41,
+  "productsSeen": 232,
   "rejected": {
-   "category-not-flower": 3,
    "sameStrainAnotherSize": 22,
-   "title-not-flower": 30
+   "title-not-flower": 12
   },
   "scrollRounds": 1,
   "settled": true,
@@ -261,15 +256,15 @@
  "OCM-CAURD-23-000021": {
   "ageGate": true,
   "categories": [
-   "flower (230)",
+   "flower (228)",
    "bulk-flower flower (37)",
    "whole-flower flower (35)",
    "pre-ground flower (31)",
    "small-buds flower (20)",
    "premium flower (8)"
   ],
-  "declaredTotal": 136,
-  "flower": 123,
+  "declaredTotal": 134,
+  "flower": 121,
   "landedOn": "https://conbud.com/stores/conbud-les/products/flower?sortby=relevance",
   "licence": "OCM-CAURD-23-000021",
   "menuLink": "found",
@@ -279,12 +274,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 136,
-  "pagedTo": 136,
+  "pagedQueryProducts": 134,
+  "pagedTo": 134,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 47,
-  "productsSeen": 361,
+  "payloads": 48,
+  "productsSeen": 359,
   "rejected": {
    "sameStrainAnotherSize": 207,
    "title-not-flower": 31
@@ -298,14 +293,14 @@
  "OCM-CAURD-23-000026": {
   "ageGate": true,
   "categories": [
-   "flower (300)",
-   "flower flower flower (48)",
-   "edibles (12)",
-   "edibles edibles edibles (8)",
-   "beverage (8)",
-   "pre-roll (6)",
-   "concentrate (6)",
-   "gummies gummies gummies (4)"
+   "flower (291)",
+   "flower flower flower (46)",
+   "edibles (6)",
+   "edibles edibles edibles (4)",
+   "beverage (4)",
+   "concentrate (3)",
+   "pre-roll (3)",
+   "gummies gummies gummies (2)"
   ],
   "declaredTotal": 326,
   "flower": 264,
@@ -318,12 +313,12 @@
   "pagedTo": 326,
   "pagesAsked": 6,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 79,
-  "productsSeen": 404,
+  "payloads": 71,
+  "productsSeen": 365,
   "rejected": {
-   "category-not-flower": 26,
-   "sameStrainAnotherSize": 58,
-   "title-not-flower": 56
+   "category-not-flower": 13,
+   "sameStrainAnotherSize": 47,
+   "title-not-flower": 41
   },
   "scrollRounds": 1,
   "settled": true,
@@ -333,14 +328,14 @@
  },
  "OCM-CAURD-23-000029": {
   "categories": [
-   "flower whole_flower (34)",
-   "flower default (16)",
-   "flower bulk_flower (4)",
-   "flower premium (2)"
+   "flower whole_flower (18)",
+   "flower default (6)",
+   "flower bulk_flower (2)",
+   "flower premium (1)"
   ],
   "choseStore": "412 W Broadway, SoHo, NY 10012",
   "choseStoreBy": "10012",
-  "declaredTotal": 28,
+  "declaredTotal": 27,
   "flower": 27,
   "landedOn": "https://dagmarcannabis.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-23-000029",
@@ -352,15 +347,13 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 27,
   "pagedTo": 27,
-  "pagesAsked": 4,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 16,
-  "productsSeen": 56,
-  "rejected": {
-   "sameStrainAnotherSize": 29
-  },
+  "pagesAsked": 1,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 13,
+  "productsSeen": 27,
+  "rejected": {},
   "scrollRounds": 1,
-  "searchHitProducts": 56,
+  "searchHitProducts": 27,
   "settled": true,
   "shop": "Dagmar Cannabis",
   "status": "ok",
@@ -369,14 +362,14 @@
  "OCM-CAURD-23-000030": {
   "ageGate": true,
   "categories": [
-   "flower (321)",
-   "whole-flower flower (23)",
+   "flower (317)",
+   "whole-flower flower (24)",
    "pre-ground flower (19)",
    "premium flower (9)",
    "small-buds flower (8)"
   ],
-  "declaredTotal": 355,
-  "flower": 271,
+  "declaredTotal": 352,
+  "flower": 268,
   "landedOn": "https://www.elevatecannabisny.com/stores/elivate-ny/products/flower",
   "licence": "OCM-CAURD-23-000030",
   "menuLink": "found",
@@ -385,12 +378,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 355,
-  "pagedTo": 355,
+  "pagedQueryProducts": 352,
+  "pagedTo": 352,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 25,
-  "productsSeen": 380,
+  "productsSeen": 377,
   "rejected": {
    "sameStrainAnotherSize": 39,
    "title-not-flower": 70
@@ -438,7 +431,7 @@
  "OCM-CAURD-23-000038": {
   "ageGate": true,
   "categories": [
-   "flower (830)",
+   "flower (829)",
    "pre-rolls (15)",
    "accessories (9)",
    "blunts (6)"
@@ -455,10 +448,10 @@
   "pagesAsked": 41,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 82,
-  "productsSeen": 860,
+  "productsSeen": 859,
   "rejected": {
    "category-not-flower": 9,
-   "sameStrainAnotherSize": 405,
+   "sameStrainAnotherSize": 404,
    "title-not-flower": 117
   },
   "scrollRounds": 1,
@@ -471,19 +464,19 @@
  "OCM-CAURD-23-000041": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (630)",
-   "flower pre ground (82)",
+   "flower whole flower (627)",
+   "flower pre ground (84)",
    "flower premium (64)",
    "flower infused buds (48)",
    "flower default (46)",
    "flower small buds (45)",
-   "flower bulk flower (36)",
-   "vaporizers disposables (15)"
+   "flower bulk flower (35)",
+   "vaporizers disposables (16)"
   ],
   "choseStore": "The Flowery - Staten Island (Veterans RD), 3022 Veterans Road West",
   "choseStoreBy": "known-endpoint-cookie",
-  "declaredTotal": 294,
-  "flower": 233,
+  "declaredTotal": 293,
+  "flower": 232,
   "landedOn": "https://www.thefloweryny.com/shop/category/flower",
   "licence": "OCM-CAURD-23-000041",
   "menuLink": "found",
@@ -494,11 +487,11 @@
   "pagesAsked": 12,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 162,
-  "productsSeen": 1041,
+  "productsSeen": 1038,
   "rejected": {
    "category-not-flower": 16,
-   "sameStrainAnotherSize": 576,
-   "title-not-flower": 216
+   "sameStrainAnotherSize": 573,
+   "title-not-flower": 217
   },
   "scrollRounds": 1,
   "settled": true,
@@ -517,13 +510,13 @@
   "landedOn": "https://urbanweedsny.com/menu/categories/flowers/",
   "licence": "OCM-CAURD-23-000042",
   "menuLink": "found",
-  "payloads": 35,
+  "payloads": 36,
   "productsSeen": 197,
   "rejected": {
    "sameStrainAnotherSize": 1,
    "title-not-flower": 10
   },
-  "scrollRounds": 12,
+  "scrollRounds": 13,
   "settled": true,
   "shop": "Urban Weeds LLC",
   "status": "ok",
@@ -600,13 +593,13 @@
  "OCM-CAURD-24-000047": {
   "ageGate": true,
   "categories": [
-   "flower (65)",
-   "premium flower (10)",
-   "infused-buds flower (4)"
+   "flower (157)",
+   "premium flower (22)",
+   "infused-buds flower (8)"
   ],
   "declaredTotal": 54,
   "flower": 52,
-  "landedOn": "https://nycce.co/stores/nycce/products/flower",
+  "landedOn": "https://nycce.co/stores/nycce/products/flower/?sortby=relevance",
   "licence": "OCM-CAURD-24-000047",
   "menuLink": "found",
   "offersDismissed": [
@@ -615,13 +608,13 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 54,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 41,
-  "productsSeen": 79,
+  "payloads": 45,
+  "productsSeen": 187,
   "rejected": {
-   "sameStrainAnotherSize": 23,
-   "title-not-flower": 4
+   "sameStrainAnotherSize": 127,
+   "title-not-flower": 8
   },
-  "scrollRounds": 1,
+  "scrollRounds": 2,
   "settled": true,
   "shop": "NYCCE",
   "status": "ok",
@@ -688,21 +681,20 @@
  "OCM-CAURD-24-000060": {
   "ageGate": true,
   "categories": [
-   "flower regular (73)",
+   "flower regular (72)",
    "merch regular (2)",
-   "pre-rolls regular (1)",
    "concentrates regular (1)"
   ],
-  "flower": 64,
-  "jsonApiProducts": 77,
+  "flower": 63,
+  "jsonApiProducts": 75,
   "landedOn": "https://www.nycbud.com/shop/queens/categories/flower/?order=-inserted_at",
   "licence": "OCM-CAURD-24-000060",
   "menuLink": "found",
   "payloads": 43,
-  "productsSeen": 77,
+  "productsSeen": 75,
   "rejected": {
    "category-not-flower": 2,
-   "title-not-flower": 11
+   "title-not-flower": 10
   },
   "scrollRounds": 5,
   "settled": true,
@@ -770,28 +762,28 @@
   "ageGate": true,
   "categories": [
    "1d8fba397b2f1733 flower flower 3.5g flow (76)",
-   "1d8fba397b2f1733 flower flower 28g flowe (15)",
+   "1d8fba397b2f1733 flower flower 28g flowe (14)",
    "1d8fba397b2f1733 flower flower 14g flowe (12)",
-   "1d8fba397b2f1733 flower ground flower 7g (11)",
+   "1d8fba397b2f1733 flower ground flower 7g (10)",
    "1d8fba397b2f1733 flower ground flower 14 (8)",
    "1d8fba397b2f1733 flower flower 7g flower (6)",
-   "1d8fba397b2f1733 flower flower 4g flower (4)"
+   "1d8fba397b2f1733 flower flower 4g flower (5)"
   ],
-  "flower": 97,
+  "flower": 96,
   "landedOn": "https://fanoftheplant.com/menu/categories/flower",
   "licence": "OCM-CAURD-24-000063",
   "menuLink": "found",
   "offersDismissed": [
    "Close"
   ],
-  "pagedFrom": 132,
+  "pagedFrom": 131,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 132,
-  "pagedTo": 132,
+  "pagedQueryProducts": 131,
+  "pagedTo": 131,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 26,
-  "productsSeen": 132,
+  "productsSeen": 131,
   "rejected": {
    "sameStrainAnotherSize": 5,
    "title-not-flower": 30
@@ -808,17 +800,15 @@
  "OCM-CAURD-24-000064": {
   "ageGate": true,
   "categories": [
-   "flower (262)",
-   "vaporizers disposables vaporizers (21)",
+   "flower (270)",
+   "edible live-rosin-gummies edible (16)",
    "infused-bud flower (16)",
    "pre-ground flower (13)",
-   "edible drinks edible (11)",
    "premium flower (7)",
-   "pre-rolls infused pre-rolls (6)",
    "shake-trim flower (4)"
   ],
-  "declaredTotal": 277,
-  "flower": 231,
+  "declaredTotal": 285,
+  "flower": 239,
   "landedOn": "https://thebronxjoint.com/stores/bronx-joint/products/flower",
   "licence": "OCM-CAURD-24-000064",
   "menuLink": "found",
@@ -827,16 +817,15 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 277,
-  "pagedTo": 277,
+  "pagedQueryProducts": 285,
+  "pagedTo": 285,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 40,
-  "productsSeen": 347,
+  "payloads": 39,
+  "productsSeen": 326,
   "rejected": {
-   "category-not-flower": 18,
    "sameStrainAnotherSize": 36,
-   "title-not-flower": 62
+   "title-not-flower": 51
   },
   "scrollRounds": 1,
   "settled": true,
@@ -847,7 +836,7 @@
  "OCM-CAURD-24-000071": {
   "ageGate": true,
   "categories": [
-   "flower sungrown (30)",
+   "flower sungrown (28)",
    "flower indoor (26)",
    "flower (18)",
    "flower large buds indoor (10)",
@@ -856,23 +845,23 @@
    "flower infused flower (4)",
    "flower large buds premium (4)"
   ],
-  "declaredTotal": 59,
-  "flower": 51,
+  "declaredTotal": 58,
+  "flower": 50,
   "landedOn": "https://shop.matawanany.com/brooklyn/menu/flower-6643",
   "licence": "OCM-CAURD-24-000071",
   "menuLink": "found",
   "pagedFrom": 23,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 58,
-  "pagedTo": 58,
+  "pagedQueryProducts": 57,
+  "pagedTo": 57,
   "pagesAsked": 6,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 31,
-  "productsSeen": 118,
+  "payloads": 30,
+  "productsSeen": 116,
   "rejected": {
    "category-not-flower": 4,
    "flower-no-size": 2,
-   "sameStrainAnotherSize": 55,
+   "sameStrainAnotherSize": 54,
    "title-not-flower": 6
   },
   "scrollRounds": 1,
@@ -905,7 +894,7 @@
   "pagedTo": 100,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 26,
+  "payloads": 27,
   "productsSeen": 100,
   "rejected": {
    "title-not-flower": 10
@@ -955,7 +944,7 @@
    "flower small_buds (3)",
    "vaporizers live_resin_cartidge (2)",
    "pre_rolls singles (2)",
-   "edibles gummies (2)"
+   "pre_rolls infused_pre_roll_packs (2)"
   ],
   "flower": 90,
   "landedOn": "https://torches.nyc/flower/",
@@ -1002,11 +991,11 @@
  },
  "OCM-CAURD-24-000080": {
   "categories": [
-   "flower (324)",
-   "points - accessories tier 1 (20)",
-   "merchandise (12)",
-   "points - accessories tier 2 (4)",
-   "beverage (4)"
+   "flower (314)",
+   "points - accessories tier 1 (15)",
+   "merchandise (9)",
+   "points - accessories tier 2 (3)",
+   "beverage (3)"
   ],
   "declaredTotal": 152,
   "flower": 129,
@@ -1022,15 +1011,15 @@
   "pagedTo": 152,
   "pagesAsked": 16,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 53,
-  "productsSeen": 364,
+  "payloads": 49,
+  "productsSeen": 344,
   "rejected": {
-   "category-not-flower": 36,
-   "sameStrainAnotherSize": 159,
-   "title-not-flower": 40
+   "category-not-flower": 27,
+   "sameStrainAnotherSize": 149,
+   "title-not-flower": 39
   },
-  "scrollRounds": 7,
-  "searchHitProducts": 212,
+  "scrollRounds": 6,
+  "searchHitProducts": 192,
   "settled": true,
   "shop": "The Cannabis Place",
   "status": "ok",
@@ -1038,35 +1027,35 @@
  },
  "OCM-CAURD-24-000082": {
   "categories": [
-   "flower whole_flower (89)",
+   "flower whole_flower (88)",
    "flower bulk_flower (17)",
+   "edibles gummies edibles (15)",
    "flower premium (14)",
-   "edibles gummies edibles (9)",
    "flower smalls_popcorn (9)",
-   "edibles live_rosin_gummies edibles (4)",
    "flower infused_shake (4)",
-   "flower default (4)"
+   "flower default (4)",
+   "flower infused_bud (3)"
   ],
-  "declaredTotal": 124,
-  "flower": 116,
+  "declaredTotal": 123,
+  "flower": 115,
   "landedOn": "https://stoopsnyc.com/categories/flower/?category=flower&sort=default",
   "licence": "OCM-CAURD-24-000082",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 124,
-  "pagedTo": 124,
+  "pagedQueryProducts": 123,
+  "pagedTo": 123,
   "pagesAsked": 6,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 53,
-  "productsSeen": 155,
+  "productsSeen": 154,
   "rejected": {
-   "category-not-flower": 12,
+   "category-not-flower": 1,
    "sameStrainAnotherSize": 16,
-   "title-not-flower": 11
+   "title-not-flower": 22
   },
   "scrollRounds": 3,
-  "searchHitProducts": 140,
+  "searchHitProducts": 139,
   "settled": true,
   "shop": "Stoops NYC",
   "status": "ok",
@@ -1104,35 +1093,35 @@
  "OCM-CAURD-24-000087": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack pre-pack hybrid (186)",
-   "flower pre-pack (160)",
-   "flower pre-pack pre-pack indica (132)",
-   "flower pre-pack pre-pack sativa (132)",
-   "edible (84)",
-   "edible gummy gummy hybrid (70)",
-   "edible gummy gummy sativa (65)",
-   "cartridge (64)"
+   "flower pre-pack (127)",
+   "flower pre-pack pre-pack hybrid (97)",
+   "flower pre-pack pre-pack sativa (71)",
+   "flower pre-pack pre-pack indica (68)",
+   "edible (29)",
+   "cartridge (28)",
+   "cartridge all-in-one all-in-one sativa (21)",
+   "flower (19)"
   ],
   "declaredTotal": 212,
-  "flower": 181,
+  "flower": 183,
   "landedOn": "https://blissandlex.com/collection/flower",
   "licence": "OCM-CAURD-24-000087",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 210,
-  "pagedTo": 210,
-  "pagesAsked": 22,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 113,
-  "productsSeen": 1483,
+  "pagedQueryProducts": 212,
+  "pagedTo": 212,
+  "pagesAsked": 10,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 85,
+  "productsSeen": 801,
   "rejected": {
-   "category-not-flower": 589,
-   "sameStrainAnotherSize": 474,
-   "title-not-flower": 239
+   "category-not-flower": 266,
+   "sameStrainAnotherSize": 223,
+   "title-not-flower": 129
   },
   "scrollRounds": 1,
-  "searchHitProducts": 1133,
+  "searchHitProducts": 545,
   "settled": true,
   "shop": "Weedish LLC",
   "status": "ok",
@@ -1142,7 +1131,7 @@
   "ageGate": true,
   "categories": [
    "flower hybrid (78)",
-   "flower sativa (53)",
+   "flower sativa (52)",
    "flower indica (43)",
    "flower indica-hybrid (25)",
    "flower sativa-hybrid (8)"
@@ -1154,9 +1143,9 @@
   "licence": "OCM-CAURD-24-000091",
   "menuLink": "found",
   "payloads": 32,
-  "productsSeen": 207,
+  "productsSeen": 206,
   "rejected": {
-   "sameStrainAnotherSize": 110
+   "sameStrainAnotherSize": 109
   },
   "scrollRounds": 3,
   "settled": true,
@@ -1209,23 +1198,23 @@
  "OCM-CAURD-24-000095": {
   "ageGate": true,
   "categories": [
-   "flower regular (177)"
+   "flower regular (176)"
   ],
   "flower": 163,
-  "jsonApiProducts": 177,
+  "jsonApiProducts": 176,
   "landedOn": "https://shop.bedfordclub.com/menu/categories/flower/",
   "licence": "OCM-CAURD-24-000095",
   "menuLink": "found",
   "offersDismissed": [
    "Close"
   ],
-  "payloads": 33,
-  "productsSeen": 177,
+  "payloads": 32,
+  "productsSeen": 176,
   "rejected": {
-   "sameStrainAnotherSize": 4,
+   "sameStrainAnotherSize": 3,
    "title-not-flower": 10
   },
-  "scrollRounds": 12,
+  "scrollRounds": 10,
   "settled": true,
   "shop": "bzd enterprises llc",
   "status": "ok",
@@ -1306,26 +1295,26 @@
  "OCM-CAURD-24-000102": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (100)",
+   "whole-flower flower (102)",
    "premium flower (66)",
-   "flower (53)",
-   "small-buds flower (11)",
+   "flower (54)",
+   "small-buds flower (12)",
    "pre-ground flower (5)",
    "smalls-popcorn flower (1)"
   ],
-  "declaredTotal": 211,
-  "flower": 199,
+  "declaredTotal": 215,
+  "flower": 203,
   "landedOn": "https://hiinyc.com/stores/hii-williamsburg/products/flower",
   "licence": "OCM-CAURD-24-000102",
   "menuLink": "found",
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 211,
-  "pagedTo": 211,
+  "pagedQueryProducts": 215,
+  "pagedTo": 215,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 59,
-  "productsSeen": 236,
+  "productsSeen": 240,
   "rejected": {
    "sameStrainAnotherSize": 28,
    "title-not-flower": 9
@@ -1338,9 +1327,9 @@
  },
  "OCM-CAURD-24-000104": {
   "categories": [
-   "flower (284)",
-   "premium flower (104)",
-   "pre-ground flower (17)",
+   "flower (303)",
+   "premium flower (108)",
+   "pre-ground flower (19)",
    "infused-bud flower (15)",
    "infused-shake flower (15)",
    "small-buds flower (3)"
@@ -1356,11 +1345,11 @@
   "pagedTo": 313,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 29,
-  "productsSeen": 438,
+  "payloads": 30,
+  "productsSeen": 463,
   "rejected": {
-   "sameStrainAnotherSize": 103,
-   "title-not-flower": 66
+   "sameStrainAnotherSize": 125,
+   "title-not-flower": 69
   },
   "scrollRounds": 1,
   "settled": true,
@@ -1371,10 +1360,10 @@
  "OCM-CAURD-24-000105": {
   "ageGate": true,
   "categories": [
-   "flower (714)",
-   "accessories (20)",
-   "pre-roll (8)",
-   "tablets and drops (4)"
+   "flower (701)",
+   "accessories (15)",
+   "pre-roll (6)",
+   "tablets and drops (3)"
   ],
   "declaredTotal": 343,
   "flower": 276,
@@ -1387,15 +1376,15 @@
   "pagedTo": 343,
   "pagesAsked": 35,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 64,
-  "productsSeen": 746,
+  "payloads": 62,
+  "productsSeen": 725,
   "rejected": {
-   "category-not-flower": 28,
-   "sameStrainAnotherSize": 328,
-   "title-not-flower": 114
+   "category-not-flower": 21,
+   "sameStrainAnotherSize": 315,
+   "title-not-flower": 113
   },
   "scrollRounds": 1,
-  "searchHitProducts": 403,
+  "searchHitProducts": 383,
   "settled": true,
   "shop": "Two Buds Dispensary",
   "status": "ok",
@@ -1404,15 +1393,15 @@
  "OCM-CAURD-24-000112": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (296)",
-   "pre-ground flower (39)",
-   "flower (38)",
-   "infused-buds flower (22)",
-   "premium flower (2)",
-   "small-buds flower (2)"
+   "whole-flower flower (156)",
+   "pre-ground flower (22)",
+   "flower (21)",
+   "infused-buds flower (11)",
+   "premium flower (1)",
+   "small-buds flower (1)"
   ],
-  "declaredTotal": 189,
-  "flower": 158,
+  "declaredTotal": 187,
+  "flower": 157,
   "landedOn": "https://leafologycannabiscompany.com/stores/leafology-ny-white-plains/products/flower",
   "licence": "OCM-CAURD-24-000112",
   "menuLink": "found",
@@ -1423,13 +1412,13 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 187,
   "pagedTo": 187,
-  "pagesAsked": 4,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 31,
-  "productsSeen": 399,
+  "pagesAsked": 1,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 27,
+  "productsSeen": 212,
   "rejected": {
-   "sameStrainAnotherSize": 178,
-   "title-not-flower": 63
+   "sameStrainAnotherSize": 21,
+   "title-not-flower": 34
   },
   "scrollRounds": 1,
   "settled": true,
@@ -1440,11 +1429,11 @@
  "OCM-CAURD-24-000114": {
   "ageGate": true,
   "categories": [
-   "af47559e7bb38d28 flower flowers flowers (106)",
+   "af47559e7bb38d28 flower flowers flowers (104)",
    "8e0df91bc41051a2 edibles edibles edibles (6)",
    "a886ac9804b3fe86 pre rolls prerolls prer (4)"
   ],
-  "flower": 99,
+  "flower": 97,
   "landedOn": "https://cannadreams.nyc/menu/categories/flower",
   "licence": "OCM-CAURD-24-000114",
   "menuLink": "found",
@@ -1453,18 +1442,18 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 106,
-  "pagedTo": 106,
+  "pagedQueryProducts": 104,
+  "pagedTo": 104,
   "pagesAsked": 6,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 48,
-  "productsSeen": 116,
+  "payloads": 47,
+  "productsSeen": 114,
   "rejected": {
    "category-not-flower": 3,
    "sameStrainAnotherSize": 5,
    "title-not-flower": 9
   },
-  "scrollRounds": 1,
+  "scrollRounds": 2,
   "settled": true,
   "shop": "CANNADREAMS INC.",
   "status": "ok",
@@ -1473,20 +1462,20 @@
  "OCM-CAURD-24-000116": {
   "ageGate": true,
   "categories": [
-   "fca688b65442daf3 flower flower flower (260)"
+   "fca688b65442daf3 flower flower flower (259)"
   ],
-  "flower": 213,
+  "flower": 212,
   "landedOn": "https://menu.bleuleafdispensary.com/categories/flower",
   "licence": "OCM-CAURD-24-000116",
   "menuLink": "found",
-  "pagedFrom": 250,
+  "pagedFrom": 249,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 250,
-  "pagedTo": 250,
+  "pagedQueryProducts": 249,
+  "pagedTo": 249,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 27,
-  "productsSeen": 260,
+  "payloads": 28,
+  "productsSeen": 259,
   "rejected": {
    "sameStrainAnotherSize": 20,
    "title-not-flower": 27
@@ -1547,7 +1536,7 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 62,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 22,
+  "payloads": 23,
   "productsSeen": 87,
   "rejected": {
    "sameStrainAnotherSize": 17,
@@ -1561,36 +1550,40 @@
  },
  "OCM-CAURD-24-000121": {
   "categories": [
-   "flower small_buds (51)",
-   "flower premium (36)",
-   "flower bulk_flower (28)",
+   "flower small_buds (30)",
+   "flower premium (17)",
+   "flower bulk_flower (14)",
    "edibles gummies (11)",
-   "flower infused_shake (10)",
-   "accessories papers_rolling_supplies (9)",
+   "accessories papers_rolling_supplies (10)",
    "pre_rolls packs (7)",
-   "vaporizers cartridges (7)"
+   "vaporizers cartridges (7)",
+   "vaporizers disposables vaporizers (6)"
   ],
   "choseFulfilment": "Shop Pickup",
-  "declaredTotal": 63,
+  "declaredTotal": 62,
   "flower": 52,
   "landedOn": "https://urbanleafny.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-24-000121",
   "menuLink": "found",
+  "offersDismissed": [
+   "close"
+  ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 62,
   "pagedTo": 62,
-  "pagesAsked": 8,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 96,
-  "productsSeen": 225,
+  "pagesAsked": 3,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 89,
+  "productsSeen": 153,
   "rejected": {
-   "category-not-flower": 35,
-   "sameStrainAnotherSize": 65,
-   "title-not-flower": 73
+   "category-not-flower": 34,
+   "flower-no-size": 2,
+   "sameStrainAnotherSize": 10,
+   "title-not-flower": 55
   },
   "scrollRounds": 2,
-  "searchHitProducts": 200,
+  "searchHitProducts": 136,
   "settled": true,
   "shop": "G Spot NYC",
   "status": "ok",
@@ -1622,7 +1615,7 @@
   "pagedTo": 75,
   "pagesAsked": 8,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 42,
+  "payloads": 41,
   "productsSeen": 215,
   "rejected": {
    "category-not-flower": 17,
@@ -1707,7 +1700,7 @@
   "landedOn": "https://theweedshoppe.co/menu/categories/flowers/",
   "licence": "OCM-CAURD-24-000126",
   "menuLink": "found",
-  "payloads": 31,
+  "payloads": 29,
   "productsSeen": 79,
   "rejected": {
    "title-not-flower": 16
@@ -1722,7 +1715,7 @@
   "ageGate": true,
   "categories": [
    "flowers regular (74)",
-   "preroll regular (28)",
+   "preroll regular (27)",
    "vape pens regular (19)",
    "wax regular (6)",
    "edibles regular (6)",
@@ -1730,14 +1723,14 @@
    "infused pre-rolls regular (1)"
   ],
   "flower": 74,
-  "jsonApiProducts": 139,
+  "jsonApiProducts": 138,
   "landedOn": "https://altocanna.nyc/menu/categories/flowers/?order=-inserted_at",
   "licence": "OCM-CAURD-24-000129",
   "menuLink": "found",
   "payloads": 45,
-  "productsSeen": 139,
+  "productsSeen": 138,
   "rejected": {
-   "category-not-flower": 34,
+   "category-not-flower": 33,
    "sameStrainAnotherSize": 1,
    "title-not-flower": 30
   },
@@ -1750,32 +1743,32 @@
  },
  "OCM-CAURD-24-000130": {
   "categories": [
-   "flower (72)",
-   "edibles > beverage (24)",
-   "pre-roll > single pre-rolls (8)",
-   "edibles > gummies (4)",
-   "accessories > vaporizer battery (4)"
+   "flower (60)",
+   "edibles > beverage (18)",
+   "pre-roll > single pre-rolls (6)",
+   "edibles > gummies (3)",
+   "accessories > vaporizer battery (3)"
   ],
-  "declaredTotal": 26,
-  "flower": 24,
+  "declaredTotal": 25,
+  "flower": 23,
   "landedOn": "https://brooklynorganicbuds.com/store/brooklyn/category/flower/",
   "licence": "OCM-CAURD-24-000130",
   "menuLink": "found",
   "pagedFrom": 0,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 26,
-  "pagedTo": 26,
+  "pagedQueryProducts": 25,
+  "pagedTo": 25,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 24,
-  "productsSeen": 112,
+  "payloads": 23,
+  "productsSeen": 90,
   "rejected": {
-   "category-not-flower": 4,
-   "sameStrainAnotherSize": 42,
-   "title-not-flower": 42
+   "category-not-flower": 3,
+   "sameStrainAnotherSize": 32,
+   "title-not-flower": 32
   },
   "scrollRounds": 2,
-  "searchHitProducts": 86,
+  "searchHitProducts": 65,
   "settled": true,
   "shop": "Brooklyn Organic Buds LLC",
   "status": "ok",
@@ -1784,19 +1777,20 @@
  "OCM-CAURD-24-000132": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (125)",
-   "flower default (61)",
-   "flower premium (36)",
-   "vaporizers disposables (33)",
-   "flower bulk flower (16)",
-   "flower small buds (13)",
+   "flower whole flower (119)",
+   "flower default (60)",
+   "flower premium (35)",
+   "vaporizers disposables (27)",
+   "flower bulk flower (14)",
    "flower infused buds (12)",
-   "flower smalls popcorn (12)"
+   "flower smalls popcorn (12)",
+   "flower small buds (12)"
   ],
   "choseStore": "The Flowery - Soho, 481 Broadway",
   "choseStoreBy": "known-endpoint-cookie",
   "declaredTotal": 73,
   "flower": 65,
+  "homeFailed": "page.goto: Timeout 30000ms exceeded.",
   "landedOn": "https://www.thefloweryny.com/shop/category/flower",
   "licence": "OCM-CAURD-24-000132",
   "menuLink": "found",
@@ -1806,12 +1800,12 @@
   "pagedTo": 50,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 145,
-  "productsSeen": 373,
+  "payloads": 29,
+  "productsSeen": 319,
   "rejected": {
-   "category-not-flower": 18,
-   "sameStrainAnotherSize": 189,
-   "title-not-flower": 101
+   "category-not-flower": 8,
+   "sameStrainAnotherSize": 178,
+   "title-not-flower": 68
   },
   "scrollRounds": 1,
   "settled": true,
@@ -1840,7 +1834,7 @@
   "pagedTo": 10,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 38,
+  "payloads": 37,
   "productsSeen": 80,
   "rejected": {
    "category-not-flower": 28,
@@ -1874,7 +1868,7 @@
   "pagedQueryIsPageable": false,
   "pagedQueryProducts": 43,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 2234,
+  "payloads": 2208,
   "productsSeen": 43,
   "rejected": {
    "category-not-flower": 20,
@@ -1889,14 +1883,14 @@
  "OCM-CAURD-24-000138": {
   "ageGate": true,
   "categories": [
-   "flower default (137)",
-   "pre_rolls infused_pre_roll_packs (18)",
-   "pre_rolls packs (17)",
-   "concentrates live_rosin (15)",
-   "flower infused_bud (11)",
-   "orals capsules_tablets (10)",
-   "pre_rolls singles (9)",
-   "vaporizers live_rosin_disposable (9)"
+   "flower default (231)",
+   "pre_rolls infused_pre_roll_packs (37)",
+   "pre_rolls packs (35)",
+   "concentrates live_rosin (31)",
+   "edibles gummies (20)",
+   "vaporizers live_rosin_disposable (18)",
+   "flower infused_bud (18)",
+   "pre_rolls singles (16)"
   ],
   "flower": 44,
   "landedOn": "https://valleygreensny.com/categories/flower/?pagination=1&sort=NAME_ASC&retailer_id=0cdb605d-e0de-42e6-b947-3074ada84843&menu_type=RECREATIONAL&collection_type=PICKUP&categories=FLOWER",
@@ -1908,12 +1902,12 @@
   "pagedTo": 50,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 58,
-  "productsSeen": 355,
+  "payloads": 73,
+  "productsSeen": 660,
   "rejected": {
-   "category-not-flower": 51,
-   "sameStrainAnotherSize": 93,
-   "title-not-flower": 167
+   "category-not-flower": 94,
+   "sameStrainAnotherSize": 187,
+   "title-not-flower": 335
   },
   "scrollRounds": 1,
   "settled": true,
@@ -1929,9 +1923,9 @@
    "infused-bud flower (21)",
    "smalls-popcorn flower (19)",
    "pre-ground flower (14)",
-   "edible gummies edible (10)",
+   "vaporizers disposables vaporizers (5)",
    "infused-shake flower (4)",
-   "edible chocolates edible (4)"
+   "edible drinks edible (4)"
   ],
   "declaredTotal": 133,
   "flower": 119,
@@ -1947,12 +1941,12 @@
   "pagedTo": 133,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 38,
-  "productsSeen": 376,
+  "payloads": 37,
+  "productsSeen": 367,
   "rejected": {
-   "category-not-flower": 4,
+   "category-not-flower": 9,
    "sameStrainAnotherSize": 200,
-   "title-not-flower": 53
+   "title-not-flower": 39
   },
   "scrollRounds": 1,
   "settled": true,
@@ -1962,24 +1956,24 @@
  },
  "OCM-CAURD-24-000144": {
   "categories": [
-   "e0ea6036b233d8ee flower flower flower (223)",
+   "e0ea6036b233d8ee flower flower flower (222)",
    "e0ea6036b233d8ee flower flower flower fl (4)"
   ],
   "flower": 172,
   "landedOn": "https://myseshnyc.com/shop/categories/flower",
   "licence": "OCM-CAURD-24-000144",
   "menuLink": "found",
-  "pagedFrom": 227,
+  "pagedFrom": 226,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 227,
-  "pagedTo": 227,
+  "pagedQueryProducts": 226,
+  "pagedTo": 226,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 36,
-  "productsSeen": 227,
+  "productsSeen": 226,
   "rejected": {
    "sameStrainAnotherSize": 13,
-   "title-not-flower": 42
+   "title-not-flower": 41
   },
   "scrollRounds": 12,
   "settled": true,
@@ -1989,14 +1983,14 @@
  },
  "OCM-CAURD-24-000151": {
   "categories": [
-   "edibles gummies (36)",
-   "pre_rolls singles (25)",
-   "flower whole_flower (23)",
-   "vaporizers disposables (15)",
-   "flower premium (14)",
-   "edibles drinks (9)",
-   "edibles capsules_tablets (9)",
-   "vaporizers cartridges (5)"
+   "edibles gummies (24)",
+   "pre_rolls singles (20)",
+   "flower whole_flower (18)",
+   "flower premium (12)",
+   "vaporizers disposables (9)",
+   "edibles drinks (6)",
+   "edibles capsules_tablets (6)",
+   "flower default (5)"
   ],
   "flower": 27,
   "landedOn": "https://nicklzny.com/categories/flower/?pagination=1&sort=NAME_ASC&retailer_id=ca5237a9-0a4b-469e-98ce-21934a1a76e6&menu_type=RECREATIONAL&collection_type=PICKUP&categories=FLOWER",
@@ -2004,16 +1998,16 @@
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 31,
-  "pagedTo": 31,
+  "pagedQueryProducts": 30,
+  "pagedTo": 30,
   "pagesAsked": 2,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 52,
-  "productsSeen": 166,
+  "payloads": 41,
+  "productsSeen": 120,
   "rejected": {
-   "category-not-flower": 72,
-   "sameStrainAnotherSize": 16,
-   "title-not-flower": 51
+   "category-not-flower": 49,
+   "sameStrainAnotherSize": 9,
+   "title-not-flower": 35
   },
   "scrollRounds": 1,
   "settled": true,
@@ -2058,12 +2052,12 @@
  },
  "OCM-CAURD-24-000156": {
   "categories": [
-   "smoking accessories (24)",
-   "flower (16)",
-   "beamer (8)",
-   "just a little higher merch (8)"
+   "smoking accessories (18)",
+   "flower (12)",
+   "beamer (6)",
+   "just a little higher merch (6)"
   ],
-  "declaredTotal": 109,
+  "declaredTotal": 107,
   "flower": 4,
   "landedOn": "https://justalittlehigher.com/store/jalh-murray-hill/category/flower/",
   "licence": "OCM-CAURD-24-000156",
@@ -2074,14 +2068,14 @@
   "pagedTo": 4,
   "pagesAsked": 2,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 38,
-  "productsSeen": 56,
+  "payloads": 37,
+  "productsSeen": 42,
   "rejected": {
-   "category-not-flower": 40,
-   "sameStrainAnotherSize": 12
+   "category-not-flower": 30,
+   "sameStrainAnotherSize": 8
   },
   "scrollRounds": 1,
-  "searchHitProducts": 52,
+  "searchHitProducts": 38,
   "settled": true,
   "shop": "JUST A LITTLE HIGHER MURRAY HILL",
   "status": "ok",
@@ -2125,19 +2119,19 @@
    "flower pre-pack pre-pack sativa (23)",
    "preroll infused infused indica (22)"
   ],
-  "declaredTotal": 573,
-  "flower": 81,
+  "declaredTotal": 571,
+  "flower": 79,
   "landedOn": "https://www.nug.com/new-york-cannabis-dispensary/nug-yonkers/products",
   "licence": "OCM-CAURD-24-000163",
   "menuLink": "found",
   "pagedFrom": 25,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 573,
-  "pagedTo": 573,
+  "pagedQueryProducts": 571,
+  "pagedTo": 571,
   "pagesAsked": 22,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 33,
-  "productsSeen": 598,
+  "productsSeen": 596,
   "rejected": {
    "category-not-flower": 201,
    "sameStrainAnotherSize": 1,
@@ -2151,17 +2145,15 @@
  },
  "OCM-CAURD-24-000165": {
   "categories": [
-   "flower flower (81)",
-   "flower none (24)",
-   "edibles edibles edibles (20)",
-   "pre_rolls pre_roll pre_rolls (16)",
-   "vaporizers vape vaporizers (12)",
-   "flower flower flower (7)",
+   "flower flower (154)",
+   "flower none (46)",
+   "edibles edibles edibles (10)",
+   "flower pre_ground_flower (6)",
    "edibles edibles (5)",
-   "none none none (3)"
+   "edibles pre_roll edibles (2)"
   ],
-  "declaredTotal": 102,
-  "flower": 89,
+  "declaredTotal": 101,
+  "flower": 87,
   "landedOn": "https://frassboxcannabis.com/categories/flower/?category=flower&sort=best-selling",
   "licence": "OCM-CAURD-24-000165",
   "menuLink": "found",
@@ -2170,19 +2162,19 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 102,
-  "pagedTo": 102,
-  "pagesAsked": 5,
-  "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 57,
-  "productsSeen": 171,
+  "pagedQueryProducts": 100,
+  "pagedTo": 100,
+  "pagesAsked": 10,
+  "pagingStoppedBecause": "ran-out-of-pages",
+  "payloads": 61,
+  "productsSeen": 223,
   "rejected": {
    "category-not-flower": 5,
-   "sameStrainAnotherSize": 20,
-   "title-not-flower": 57
+   "sameStrainAnotherSize": 107,
+   "title-not-flower": 24
   },
   "scrollRounds": 1,
-  "searchHitProducts": 113,
+  "searchHitProducts": 211,
   "settled": true,
   "shop": "Frass Box Cannabis LLC",
   "status": "ok",
@@ -2213,7 +2205,7 @@
   "pagedTo": 103,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 29,
+  "payloads": 28,
   "productsSeen": 128,
   "rejected": {
    "category-not-flower": 2,
@@ -2229,7 +2221,7 @@
  "OCM-CAURD-24-000167": {
   "ageGate": true,
   "categories": [
-   "ca69a8e4fa103274 flower indoor flower in (29)",
+   "ca69a8e4fa103274 flower indoor flower in (28)",
    "ca69a8e4fa103274 flower greenhouse flowe (24)",
    "ca69a8e4fa103274 flower outdoor flower o (7)",
    "ca69a8e4fa103274 flower flower flower (3)",
@@ -2238,18 +2230,18 @@
    "ca69a8e4fa103274 flower infused pregroun (2)",
    "ca69a8e4fa103274 flower indoor smalls in (1)"
   ],
-  "flower": 61,
+  "flower": 60,
   "landedOn": "https://yerbabuena.nyc/shop/cobblehill/categories/flower",
   "licence": "OCM-CAURD-24-000167",
   "menuLink": "found",
-  "pagedFrom": 71,
+  "pagedFrom": 70,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 71,
-  "pagedTo": 71,
+  "pagedQueryProducts": 70,
+  "pagedTo": 70,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 19,
-  "productsSeen": 71,
+  "payloads": 20,
+  "productsSeen": 70,
   "rejected": {
    "sameStrainAnotherSize": 5,
    "title-not-flower": 5
@@ -2263,13 +2255,13 @@
  "OCM-CAURD-24-000169": {
   "categories": [
    "flower default (638)",
-   "flower premium (90)",
+   "flower premium (92)",
    "flower whole_flower (62)",
-   "flower pre_ground (11)",
+   "flower pre_ground (7)",
    "flower small_buds (2)"
   ],
-  "declaredTotal": 394,
-  "flower": 330,
+  "declaredTotal": 393,
+  "flower": 329,
   "landedOn": "https://clouditudedispensary.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-24-000169",
   "menuLink": "found",
@@ -2279,18 +2271,18 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 392,
-  "pagedTo": 392,
+  "pagedQueryProducts": 390,
+  "pagedTo": 390,
   "pagesAsked": 40,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 52,
-  "productsSeen": 803,
+  "productsSeen": 801,
   "rejected": {
    "sameStrainAnotherSize": 369,
-   "title-not-flower": 104
+   "title-not-flower": 103
   },
   "scrollRounds": 1,
-  "searchHitProducts": 803,
+  "searchHitProducts": 801,
   "settled": true,
   "shop": "Clouditude Dispensary",
   "status": "ok",
@@ -2332,38 +2324,40 @@
  "OCM-CAURD-24-000176": {
   "ageGate": true,
   "categories": [
-   "flower regular (200)",
-   "vape pens regular (6)"
+   "flower regular (199)",
+   "vape pens regular (6)",
+   "accessories regular (1)"
   ],
   "flower": 167,
   "jsonApiProducts": 206,
   "landedOn": "https://happymunkey.com/shop/dyckman/categories/flower/?order=-inserted_at",
   "licence": "OCM-CAURD-24-000176",
   "menuLink": "found",
-  "payloads": 48,
+  "payloads": 50,
   "productsSeen": 206,
   "rejected": {
+   "category-not-flower": 1,
    "sameStrainAnotherSize": 7,
-   "title-not-flower": 32
+   "title-not-flower": 31
   },
   "scrollRounds": 13,
   "settled": true,
   "shop": "Happy Munkey",
   "status": "ok",
-  "thirdPartyMenuRefused": 20,
+  "thirdPartyMenuRefused": 21,
   "usedKnownEndpoint": true
  },
  "OCM-CAURD-24-000180": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack (83)",
+   "flower pre-pack (85)",
    "flower pre-pack pre-pack indica (48)",
    "flower pre-pack pre-pack hybrid (42)",
    "flower pre-pack pre-pack sativa (38)",
    "flower infused (10)",
-   "flower pre-ground (7)",
-   "cartridge all-in-one all-in-one hybrid (6)",
-   "cartridge all-in-one all-in-one sativa (5)"
+   "cartridge all-in-one all-in-one hybrid (7)",
+   "flower pre-ground (5)",
+   "cartridge all-in-one all-in-one sativa (4)"
   ],
   "choseFulfilment": "SHOP PICKUP",
   "declaredTotal": 151,
@@ -2380,10 +2374,10 @@
   "payloads": 34,
   "productsSeen": 271,
   "rejected": {
-   "category-not-flower": 22,
+   "category-not-flower": 21,
    "flower-no-size": 1,
-   "sameStrainAnotherSize": 90,
-   "title-not-flower": 34
+   "sameStrainAnotherSize": 92,
+   "title-not-flower": 33
   },
   "scrollRounds": 1,
   "searchHitProducts": 171,
@@ -2415,18 +2409,18 @@
  "OCM-CAURD-24-000183": {
   "ageGate": true,
   "categories": [
-   "flower (120)",
-   "premium flower (71)",
-   "pre-ground flower (48)",
-   "whole-flower flower (33)",
-   "bulk-flower flower (28)",
-   "small-buds flower (20)",
-   "infused-shake flower (8)",
-   "infused-bud flower (7)"
+   "flower (193)",
+   "premium flower (93)",
+   "pre-ground flower (86)",
+   "small-buds flower (48)",
+   "bulk-flower flower (46)",
+   "whole-flower flower (39)",
+   "infused-bud flower (17)",
+   "infused-shake flower (12)"
   ],
-  "declaredTotal": 311,
-  "flower": 240,
-  "landedOn": "https://nughubny.com/stores/nughub-delivery/products/flower",
+  "declaredTotal": 310,
+  "flower": 239,
+  "landedOn": "https://nughubny.com/stores/nughub-delivery/products/flower?sortby=relevance",
   "licence": "OCM-CAURD-24-000183",
   "menuLink": "found",
   "offersDismissed": [
@@ -2434,16 +2428,16 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 311,
-  "pagedTo": 311,
+  "pagedQueryProducts": 310,
+  "pagedTo": 310,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 28,
-  "productsSeen": 336,
+  "payloads": 33,
+  "productsSeen": 535,
   "rejected": {
-   "category-not-flower": 2,
-   "sameStrainAnotherSize": 29,
-   "title-not-flower": 65
+   "category-not-flower": 4,
+   "sameStrainAnotherSize": 175,
+   "title-not-flower": 117
   },
   "scrollRounds": 1,
   "settled": true,
@@ -2510,9 +2504,9 @@
   "payloads": 16,
   "productsSeen": 320,
   "rejected": {
-   "category-not-flower": 86,
+   "category-not-flower": 80,
    "flower-no-size": 54,
-   "title-not-flower": 180
+   "title-not-flower": 186
   },
   "retried": true,
   "scrollRounds": 1,
@@ -2549,40 +2543,40 @@
  "OCM-CAURD-24-000203": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack (162)",
-   "flower pre-pack pre-pack hybrid (119)",
-   "flower pre-pack pre-pack indica (44)",
-   "flower pre-pack pre-pack sativa (34)",
+   "flower pre-pack (170)",
+   "flower pre-pack pre-pack hybrid (118)",
+   "flower pre-pack pre-pack indica (42)",
+   "flower pre-pack pre-pack sativa (41)",
    "flower pre-pack smalls (30)",
    "flower pre-pack smalls pre-pack smalls h (24)",
    "cartridge all-in-one all-in-one hybrid (20)",
    "beverage juice juice hybrid (16)"
   ],
   "choseFulfilment": "SHOP PICKUP",
-  "declaredTotal": 117,
-  "flower": 105,
+  "declaredTotal": 116,
+  "flower": 109,
   "landedOn": "https://www.munchiesdispensaryny.com/collection/flower",
   "licence": "OCM-CAURD-24-000203",
   "menuLink": "found",
   "pagedFrom": 21,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 107,
-  "pagedTo": 107,
+  "pagedQueryProducts": 106,
+  "pagedTo": 106,
   "pagesAsked": 12,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 64,
-  "productsSeen": 776,
+  "productsSeen": 774,
   "rejected": {
    "category-not-flower": 114,
    "no-category": 2,
-   "sameStrainAnotherSize": 356,
-   "title-not-flower": 199
+   "sameStrainAnotherSize": 359,
+   "title-not-flower": 190
   },
   "rejectedShape": {
    "no-category": "active,adjustment,amount,brands,cart,categories,currentFlag,customInjectionDate,description,discountNumericType,discountRules,displayImageOnly,displayOrder,displayTitle,groups,groupsRequired,id,imageUrl,method,msoDiscoun"
   },
   "scrollRounds": 2,
-  "searchHitProducts": 560,
+  "searchHitProducts": 558,
   "settled": true,
   "shop": "Munchie's Dispensary NY LLC",
   "status": "ok",
@@ -2646,7 +2640,7 @@
   "foreignShelf": {
    "brands": 21,
    "landedOn": "https://nucleus.dispensary.shop/rec/search?category=Flower&title=Flower&page=10",
-   "shareSeenInNewYork": 0.19
+   "shareSeenInNewYork": 0.238
   },
   "landedOn": "https://nucleus.dispensary.shop/rec/search?category=Flower&title=Flower&page=10",
   "licence": "OCM-CAURD-24-000209",
@@ -2655,9 +2649,9 @@
   "payloads": 20,
   "productsSeen": 376,
   "rejected": {
-   "flower-no-size": 2,
-   "sameStrainAnotherSize": 176,
-   "title-not-flower": 66
+   "flower-no-size": 4,
+   "sameStrainAnotherSize": 193,
+   "title-not-flower": 52
   },
   "retried": true,
   "scrollRounds": 1,
@@ -2689,7 +2683,7 @@
   "pagedQueryProducts": 100,
   "pagingRefusedByRobots": "dutchie.com",
   "pagingStoppedBecause": "robots-disallowed",
-  "payloads": 22,
+  "payloads": 21,
   "productsSeen": 125,
   "rejected": {
    "sameStrainAnotherSize": 19,
@@ -2740,9 +2734,9 @@
   "ageGate": true,
   "categories": [
    "vapes oil for vaporization (287)",
-   "flower cannabis flower products (196)",
+   "flower cannabis flower products (195)",
    "concentrates cannabis flower products (165)",
-   "edibles gel-based foods (140)",
+   "edibles gel-based foods (139)",
    "pre-rolled flower cannabis flower produc (113)",
    "concentrates wax or shatter (36)",
    "accessories rolling papers (20)",
@@ -2750,7 +2744,7 @@
   ],
   "choseStore": "Brooklyn",
   "choseStoreBy": "Brooklyn",
-  "flower": 167,
+  "flower": 166,
   "landedOn": "https://kushmart.com/location/brooklyn-ny/shop",
   "licence": "OCM-CAURD-24-000219",
   "menuLink": "found",
@@ -2759,15 +2753,15 @@
    "Not now"
   ],
   "pagedQueryIsPageable": false,
-  "pagedQueryProducts": 1065,
+  "pagedQueryProducts": 1063,
   "pagingStoppedBecause": "no-page-in-request",
-  "payloads": 28,
-  "productsSeen": 1065,
+  "payloads": 27,
+  "productsSeen": 1063,
   "rejected": {
    "category-not-flower": 118,
    "flower-no-size": 1,
    "sameStrainAnotherSize": 4,
-   "title-not-flower": 775
+   "title-not-flower": 774
   },
   "scrollRounds": 1,
   "settled": true,
@@ -2784,8 +2778,8 @@
    "flower smalls (6)",
    "flower indoor flower (6)",
    "vapes 510 cartridge (5)",
-   "edibles gummies (5)",
-   "flower whole flower (4)"
+   "flower whole flower (4)",
+   "flower 7 grams (4)"
   ],
   "declaredTotal": 44,
   "flower": 35,
@@ -2804,9 +2798,9 @@
   "payloads": 53,
   "productsSeen": 120,
   "rejected": {
-   "category-not-flower": 63,
+   "category-not-flower": 62,
    "sameStrainAnotherSize": 11,
-   "title-not-flower": 11
+   "title-not-flower": 12
   },
   "scrollRounds": 1,
   "settled": true,
@@ -2817,19 +2811,19 @@
  "OCM-CAURD-24-000222": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (279)",
-   "flower premium (158)",
-   "flower default (146)",
-   "flower bulk flower (83)",
-   "pre rolls singles (24)",
-   "edibles gummies (19)",
+   "flower whole flower (274)",
+   "flower premium (156)",
+   "flower default (149)",
+   "flower bulk flower (91)",
    "flower small buds (18)",
-   "pre rolls packs (17)"
+   "vaporizers disposables (15)",
+   "edibles gummies (15)",
+   "pre rolls singles (13)"
   ],
   "choseStore": "The Flowery - Upper West Side, 2465 Broadway",
   "choseStoreBy": "known-endpoint-cookie",
-  "declaredTotal": 207,
-  "flower": 197,
+  "declaredTotal": 211,
+  "flower": 201,
   "landedOn": "https://www.thefloweryny.com/shop/category/flower",
   "licence": "OCM-CAURD-24-000222",
   "menuLink": "found",
@@ -2839,12 +2833,12 @@
   "pagedTo": 50,
   "pagesAsked": 10,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 150,
-  "productsSeen": 815,
+  "payloads": 147,
+  "productsSeen": 779,
   "rejected": {
-   "category-not-flower": 105,
+   "category-not-flower": 76,
    "sameStrainAnotherSize": 487,
-   "title-not-flower": 26
+   "title-not-flower": 15
   },
   "scrollRounds": 1,
   "settled": true,
@@ -2915,9 +2909,9 @@
  },
  "OCM-CAURD-25-000234": {
   "categories": [
-   "flower (352)",
-   "pre rolls (20)",
-   "accessories (12)"
+   "flower (340)",
+   "pre rolls (15)",
+   "accessories (9)"
   ],
   "declaredTotal": 162,
   "flower": 147,
@@ -2930,15 +2924,15 @@
   "pagedTo": 162,
   "pagesAsked": 17,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 37,
-  "productsSeen": 384,
+  "payloads": 36,
+  "productsSeen": 364,
   "rejected": {
-   "category-not-flower": 32,
-   "sameStrainAnotherSize": 191,
+   "category-not-flower": 24,
+   "sameStrainAnotherSize": 179,
    "title-not-flower": 14
   },
   "scrollRounds": 1,
-  "searchHitProducts": 222,
+  "searchHitProducts": 202,
   "settled": true,
   "shop": "High Dankery",
   "status": "ok",
@@ -2969,7 +2963,7 @@
   "pagedTo": 50,
   "pagesAsked": 6,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 82,
+  "payloads": 32,
   "productsSeen": 520,
   "rejected": {
    "category-not-flower": 24,
@@ -3093,14 +3087,14 @@
  },
  "OCM-CAURD-25-000241": {
   "categories": [
-   "flower (371)",
-   "prerolls (12)",
-   "drinks (9)",
-   "gummies (6)",
-   "merch (3)"
+   "flower (260)",
+   "prerolls (16)",
+   "drinks (12)",
+   "gummies (8)",
+   "merch (4)"
   ],
-  "declaredTotal": 121,
-  "flower": 103,
+  "declaredTotal": 120,
+  "flower": 102,
   "landedOn": "https://qualityroots.nyc/store/quality-roots/category/flower/",
   "licence": "OCM-CAURD-25-000241",
   "menuLink": "found",
@@ -3108,17 +3102,17 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 120,
   "pagedTo": 120,
-  "pagesAsked": 25,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 45,
-  "productsSeen": 401,
+  "pagesAsked": 12,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 33,
+  "productsSeen": 300,
   "rejected": {
-   "category-not-flower": 18,
-   "sameStrainAnotherSize": 231,
-   "title-not-flower": 49
+   "category-not-flower": 24,
+   "sameStrainAnotherSize": 132,
+   "title-not-flower": 42
   },
   "scrollRounds": 1,
-  "searchHitProducts": 280,
+  "searchHitProducts": 180,
   "settled": true,
   "shop": "Quality Roots, LLC",
   "status": "ok",
@@ -3129,12 +3123,12 @@
   "categories": [
    "b7a3f3a372f71999 flower flower flower (111)",
    "90885b3b98736af3 pre rolls single single (44)",
-   "e59a346ea67c7eb9 vaporizers all in one a (40)",
+   "e59a346ea67c7eb9 vaporizers all in one a (39)",
    "90885b3b98736af3 pre rolls pack pack (35)",
    "10b234d3ecf51c2b accessories accessories (32)",
    "90885b3b98736af3 pre rolls infused pack  (29)",
    "90885b3b98736af3 pre rolls infused singl (28)",
-   "90684ed982882843 edibles gummies gummies (25)"
+   "90684ed982882843 edibles gummies gummies (26)"
   ],
   "flower": 107,
   "landedOn": "https://stashboxdispensary.com/store/",
@@ -3149,9 +3143,9 @@
   "payloads": 59,
   "productsSeen": 410,
   "rejected": {
-   "category-not-flower": 86,
+   "category-not-flower": 85,
    "sameStrainAnotherSize": 1,
-   "title-not-flower": 216
+   "title-not-flower": 217
   },
   "scrollRounds": 1,
   "settled": true,
@@ -3224,13 +3218,13 @@
  "OCM-CAURD-25-000246": {
   "ageGate": true,
   "categories": [
-   "pre-rolls (221)",
+   "pre-rolls (222)",
    "flower (153)",
    "vapes (87)",
    "edible (76)",
    "concentrate (34)"
   ],
-  "declaredTotal": 419,
+  "declaredTotal": 420,
   "flower": 113,
   "landedOn": "https://www.shop.piffords.online/store/highland/",
   "licence": "OCM-CAURD-25-000246",
@@ -3240,19 +3234,19 @@
   ],
   "pagedFrom": 10,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 419,
-  "pagedTo": 419,
+  "pagedQueryProducts": 420,
+  "pagedTo": 420,
   "pagesAsked": 41,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 74,
-  "productsSeen": 571,
+  "payloads": 73,
+  "productsSeen": 572,
   "rejected": {
    "category-not-flower": 58,
    "sameStrainAnotherSize": 29,
-   "title-not-flower": 371
+   "title-not-flower": 372
   },
   "scrollRounds": 2,
-  "searchHitProducts": 429,
+  "searchHitProducts": 430,
   "settled": true,
   "shop": "Piffords Inc",
   "status": "ok",
@@ -3350,23 +3344,23 @@
  "OCM-CAURD-25-000265": {
   "ageGate": true,
   "categories": [
-   "a33100a37ffb11cc flower flower flower (72)"
+   "a33100a37ffb11cc flower flower flower (71)"
   ],
-  "flower": 60,
+  "flower": 59,
   "landedOn": "https://budega.nyc/shop/categories/flower",
   "licence": "OCM-CAURD-25-000265",
   "menuLink": "found",
   "offersDismissed": [
    "Close Modal"
   ],
-  "pagedFrom": 72,
+  "pagedFrom": 71,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 72,
-  "pagedTo": 72,
+  "pagedQueryProducts": 71,
+  "pagedTo": 71,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 29,
-  "productsSeen": 72,
+  "payloads": 30,
+  "productsSeen": 71,
   "rejected": {
    "sameStrainAnotherSize": 1,
    "title-not-flower": 11
@@ -3443,14 +3437,14 @@
  "OCM-CAURD-25-000271": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (208)",
-   "flower premium (74)",
-   "flower bulk flower (62)",
-   "flower pre ground (40)",
-   "vaporizers disposables (18)",
-   "pre rolls packs (15)",
-   "pre rolls singles (13)",
-   "edibles gummies (11)"
+   "flower whole flower (191)",
+   "flower premium (73)",
+   "flower bulk flower (56)",
+   "flower pre ground (35)",
+   "vaporizers disposables (17)",
+   "pre rolls packs (10)",
+   "pre rolls singles (8)",
+   "vaporizers cartridges (7)"
   ],
   "choseStore": "The Flowery - Chinatown, 70 Canal Street",
   "choseStoreBy": "known-endpoint-cookie",
@@ -3465,12 +3459,12 @@
   "pagedTo": 50,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 153,
-  "productsSeen": 484,
+  "payloads": 151,
+  "productsSeen": 424,
   "rejected": {
-   "category-not-flower": 11,
-   "sameStrainAnotherSize": 263,
-   "title-not-flower": 129
+   "category-not-flower": 6,
+   "sameStrainAnotherSize": 239,
+   "title-not-flower": 98
   },
   "scrollRounds": 1,
   "settled": true,
@@ -3480,9 +3474,9 @@
  },
  "OCM-CAURD-25-000274": {
   "categories": [
-   "flower (139)",
-   "pre-roll (29)",
-   "beverage (22)",
+   "flower (128)",
+   "pre-roll (24)",
+   "beverage (18)",
    "edibles (4)",
    "vape (2)",
    "concentrates (1)"
@@ -3498,15 +3492,15 @@
   "pagedTo": 56,
   "pagesAsked": 6,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 29,
-  "productsSeen": 197,
+  "payloads": 28,
+  "productsSeen": 177,
   "rejected": {
-   "category-not-flower": 55,
-   "sameStrainAnotherSize": 84,
+   "category-not-flower": 46,
+   "sameStrainAnotherSize": 73,
    "title-not-flower": 5
   },
   "scrollRounds": 1,
-  "searchHitProducts": 116,
+  "searchHitProducts": 96,
   "settled": true,
   "shop": "ERUDITO CANNABIS BOUTIQUE",
   "status": "ok",
@@ -3514,53 +3508,62 @@
  },
  "OCM-CAURD-25-000281": {
   "categories": [
-   "flower flower (107)",
-   "flower smalls (20)",
-   "vaporizers disposables vaporizers (19)",
-   "flower infused (17)",
+   "flower flower (98)",
+   "flower smalls (19)",
+   "flower infused (16)",
+   "edibles candies edibles (7)",
    "flower whole (7)",
-   "edibles drinks edibles (5)",
-   "indica flower flower indica (4)",
-   "hybrid flower flower hybrid (4)"
+   "vaporizers disposables vaporizers (5)",
+   "vaporizers cartridges vaporizers (4)",
+   "indica flower flower indica (4)"
   ],
-  "choseStore": "8112 5th Ave, Brooklyn, NY 11209",
-  "choseStoreBy": "11209",
   "declaredTotal": 71,
-  "flower": 60,
+  "flower": 64,
   "landedOn": "https://flynnstoned.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-25-000281",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 67,
-  "pagedTo": 67,
-  "pagesAsked": 8,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 47,
-  "productsSeen": 212,
+  "pagedQueryProducts": 71,
+  "pagedTo": 71,
+  "pagesAsked": 7,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 46,
+  "productsSeen": 186,
   "rejected": {
-   "category-not-flower": 59,
-   "sameStrainAnotherSize": 92,
-   "title-not-flower": 1
+   "category-not-flower": 36,
+   "sameStrainAnotherSize": 78,
+   "title-not-flower": 8
   },
   "scrollRounds": 1,
-  "searchHitProducts": 179,
+  "searchHitProducts": 168,
   "settled": true,
   "shop": "Flynnstoned Cannabis Company",
   "status": "ok",
+  "storeForkOptions": [
+   "Pickup",
+   "Delivery",
+   "Open",
+   "Use my current location",
+   "206 8th Ave, New York, NY 10011",
+   "(646) 376-7777",
+   "Shop Rec",
+   "6850 Main St, Buffalo, NY 14221"
+  ],
+  "storeForkRefused": "no-match",
   "usedKnownEndpoint": true
  },
  "OCM-CAURD-25-000282": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (276)",
-   "vaporizers disposables (33)",
+   "flower whole flower (268)",
+   "vaporizers disposables (25)",
    "flower default (22)",
-   "flower premium (21)",
-   "pre rolls packs (20)",
+   "flower premium (20)",
    "flower bulk flower (20)",
-   "edibles gummies (18)",
-   "pre rolls singles (17)"
+   "flower pre ground (17)",
+   "pre rolls packs (12)",
+   "edibles gummies (12)"
   ],
   "choseStore": "The Flowery - West Village, 112 Christopher Street",
   "choseStoreBy": "known-endpoint-cookie",
@@ -3575,12 +3578,12 @@
   "pagedTo": 50,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 141,
-  "productsSeen": 496,
+  "payloads": 139,
+  "productsSeen": 448,
   "rejected": {
-   "category-not-flower": 14,
-   "sameStrainAnotherSize": 249,
-   "title-not-flower": 143
+   "category-not-flower": 11,
+   "sameStrainAnotherSize": 240,
+   "title-not-flower": 107
   },
   "scrollRounds": 1,
   "settled": true,
@@ -3596,7 +3599,7 @@
    "edibles edibles (1)"
   ],
   "declaredTotal": 68,
-  "flower": 56,
+  "flower": 58,
   "landedOn": "https://chromeflwrs.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-25-000284",
   "menuLink": "found",
@@ -3605,16 +3608,16 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 62,
-  "pagedTo": 62,
+  "pagedQueryProducts": 64,
+  "pagedTo": 64,
   "pagesAsked": 8,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 27,
   "productsSeen": 155,
   "rejected": {
    "category-not-flower": 3,
-   "sameStrainAnotherSize": 79,
-   "title-not-flower": 17
+   "sameStrainAnotherSize": 75,
+   "title-not-flower": 19
   },
   "scrollRounds": 3,
   "searchHitProducts": 155,
@@ -3626,14 +3629,14 @@
  "OCM-CAURD-25-000287": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (204)",
-   "flower pre ground (47)",
-   "flower bulk flower (46)",
+   "flower whole flower (200)",
+   "flower pre ground (45)",
+   "flower bulk flower (42)",
    "flower default (33)",
-   "vaporizers disposables (26)",
-   "flower premium (22)",
-   "pre rolls packs (21)",
-   "edibles gummies (19)"
+   "flower premium (21)",
+   "vaporizers disposables (16)",
+   "edibles gummies (15)",
+   "pre rolls packs (13)"
   ],
   "choseStore": "The Flowery - East Village, 101 East 10th Street",
   "choseStoreBy": "known-endpoint-cookie",
@@ -3648,12 +3651,12 @@
   "pagedTo": 50,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 99,
-  "productsSeen": 499,
+  "payloads": 151,
+  "productsSeen": 439,
   "rejected": {
-   "category-not-flower": 54,
-   "sameStrainAnotherSize": 225,
-   "title-not-flower": 142
+   "category-not-flower": 42,
+   "sameStrainAnotherSize": 215,
+   "title-not-flower": 104
   },
   "scrollRounds": 1,
   "settled": true,
@@ -3665,26 +3668,26 @@
   "ageGate": true,
   "categories": [
    "flower (129)",
-   "pre-ground flower (13)",
+   "pre-ground flower (15)",
    "whole-flower flower (2)"
   ],
-  "declaredTotal": 119,
-  "flower": 107,
+  "declaredTotal": 121,
+  "flower": 108,
   "landedOn": "https://strainsforlife.com/stores/strains-for-life-corp/products/flower",
   "licence": "OCM-CAURD-25-000288",
   "menuLink": "found",
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 119,
-  "pagedTo": 119,
+  "pagedQueryProducts": 121,
+  "pagedTo": 121,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 38,
-  "productsSeen": 144,
+  "payloads": 39,
+  "productsSeen": 146,
   "rejected": {
    "category-not-flower": 1,
-   "sameStrainAnotherSize": 22,
-   "title-not-flower": 14
+   "sameStrainAnotherSize": 21,
+   "title-not-flower": 16
   },
   "scrollRounds": 1,
   "settled": true,
@@ -3696,15 +3699,15 @@
   "ageGate": true,
   "categories": [
    "whole-flower flower (38)",
-   "premium flower (38)",
+   "premium flower (37)",
    "small-buds flower (12)",
    "smalls-popcorn flower (11)",
    "bulk-flower flower (5)",
    "infused-shake flower (3)",
    "pre-ground flower (2)"
   ],
-  "declaredTotal": 84,
-  "flower": 80,
+  "declaredTotal": 83,
+  "flower": 79,
   "landedOn": "https://www.lighthousecannabis.nyc/stores/lighthouse-cannabis-dispensary/products/flower",
   "licence": "OCM-CAURD-25-000290",
   "menuLink": "found",
@@ -3712,10 +3715,10 @@
    "Close Login Nudge"
   ],
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 84,
+  "pagedQueryProducts": 83,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 54,
-  "productsSeen": 109,
+  "payloads": 53,
+  "productsSeen": 108,
   "rejected": {
    "sameStrainAnotherSize": 24,
    "title-not-flower": 5
@@ -3738,7 +3741,7 @@
   "landedOn": "https://www.nycbud.com/shop/manhattan/categories/flower/?order=-inserted_at",
   "licence": "OCM-CAURD-25-000291",
   "menuLink": "found",
-  "payloads": 42,
+  "payloads": 40,
   "productsSeen": 32,
   "rejected": {
    "category-not-flower": 3,
@@ -3758,7 +3761,7 @@
    "flower pre ground flower (6)"
   ],
   "declaredTotal": 77,
-  "flower": 69,
+  "flower": 71,
   "landedOn": "https://celestialherbs.dispensary.shop/rec/flower/nb/k3w?page=4",
   "licence": "OCM-CAURD-25-000292",
   "menuLink": "found",
@@ -3768,7 +3771,7 @@
   "rejected": {
    "category-not-flower": 4,
    "flower-no-size": 1,
-   "sameStrainAnotherSize": 54,
+   "sameStrainAnotherSize": 52,
    "title-not-flower": 6
   },
   "scrollRounds": 1,
@@ -3794,13 +3797,16 @@
   "landedOn": "https://terpbrosnyc.com/stores/terp-bros-ozone-park/products/flower",
   "licence": "OCM-CAURD-25-000294",
   "menuLink": "found",
+  "offersDismissed": [
+   "Not now"
+  ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 210,
   "pagedTo": 210,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 36,
+  "payloads": 37,
   "productsSeen": 249,
   "rejected": {
    "category-not-flower": 13,
@@ -3816,14 +3822,14 @@
  "OCM-CAURD-25-000296": {
   "categories": [
    "flower whole_flower (34)",
-   "flower default (16)",
+   "flower default (14)",
    "flower bulk_flower (4)",
    "flower premium (2)"
   ],
   "choseStore": "61 N 11th St, Brooklyn, NY 11249",
   "choseStoreBy": "11249",
-  "declaredTotal": 28,
-  "flower": 27,
+  "declaredTotal": 27,
+  "flower": 26,
   "landedOn": "https://dagmarcannabis.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-25-000296",
   "menuLink": "found",
@@ -3832,17 +3838,17 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 27,
-  "pagedTo": 27,
+  "pagedQueryProducts": 26,
+  "pagedTo": 26,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 16,
-  "productsSeen": 56,
+  "productsSeen": 54,
   "rejected": {
-   "sameStrainAnotherSize": 29
+   "sameStrainAnotherSize": 28
   },
   "scrollRounds": 1,
-  "searchHitProducts": 56,
+  "searchHitProducts": 54,
   "settled": true,
   "shop": "Salt City Naturals, LLC",
   "status": "ok",
@@ -3851,12 +3857,12 @@
  "OCM-CAURD-25-000297": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (356)",
+   "whole-flower flower (355)",
    "infused-bud flower (30)",
    "pre-ground flower (1)"
   ],
-  "declaredTotal": 362,
-  "flower": 256,
+  "declaredTotal": 361,
+  "flower": 255,
   "landedOn": "https://bxbuddiez.com/stores/story-tellers/products/flower",
   "licence": "OCM-CAURD-25-000297",
   "menuLink": "found",
@@ -3866,12 +3872,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 362,
-  "pagedTo": 362,
+  "pagedQueryProducts": 361,
+  "pagedTo": 361,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 30,
-  "productsSeen": 387,
+  "productsSeen": 386,
   "rejected": {
    "category-not-flower": 2,
    "sameStrainAnotherSize": 69,
@@ -3885,12 +3891,12 @@
  },
  "OCM-CAURD-25-000301": {
   "categories": [
-   "flower (218)",
-   "accessories (20)",
+   "flower (208)",
+   "accessories (15)",
    "infused flower (12)",
-   "pre-rolls (8)",
-   "infused pre-rolls (8)",
-   "integrations (4)"
+   "pre-rolls (6)",
+   "infused pre-rolls (6)",
+   "integrations (3)"
   ],
   "declaredTotal": 105,
   "flower": 97,
@@ -3903,15 +3909,15 @@
   "pagedTo": 105,
   "pagesAsked": 11,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 29,
-  "productsSeen": 270,
+  "payloads": 28,
+  "productsSeen": 250,
   "rejected": {
-   "category-not-flower": 24,
-   "sameStrainAnotherSize": 121,
-   "title-not-flower": 28
+   "category-not-flower": 18,
+   "sameStrainAnotherSize": 111,
+   "title-not-flower": 24
   },
   "scrollRounds": 1,
-  "searchHitProducts": 165,
+  "searchHitProducts": 145,
   "settled": true,
   "shop": "Hand in Bush LLC",
   "status": "ok",
@@ -3939,7 +3945,7 @@
   "pagedTo": 57,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 26,
+  "payloads": 27,
   "productsSeen": 57,
   "rejected": {
    "sameStrainAnotherSize": 3,
@@ -3967,7 +3973,7 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 19,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 37,
+  "payloads": 40,
   "productsSeen": 38,
   "rejected": {
    "sameStrainAnotherSize": 19
@@ -3980,11 +3986,11 @@
  },
  "OCM-CAURD-25-000308": {
   "categories": [
-   "flower (325)",
+   "flower (335)",
    "vapes (69)",
    "infused flower (60)",
-   "prerolls (53)",
-   "infused prerolls (51)",
+   "prerolls (57)",
+   "infused prerolls (55)",
    "edibles (32)",
    "drinks (26)",
    "concentrate extract (26)"
@@ -4000,15 +4006,15 @@
   "pagedTo": 168,
   "pagesAsked": 17,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 53,
-  "productsSeen": 684,
+  "payloads": 54,
+  "productsSeen": 704,
   "rejected": {
-   "category-not-flower": 141,
-   "sameStrainAnotherSize": 164,
-   "title-not-flower": 257
+   "category-not-flower": 143,
+   "sameStrainAnotherSize": 174,
+   "title-not-flower": 265
   },
   "scrollRounds": 1,
-  "searchHitProducts": 228,
+  "searchHitProducts": 248,
   "settled": true,
   "shop": "High Road",
   "status": "ok",
@@ -4049,13 +4055,13 @@
  "OCM-CAURD-25-000310": {
   "categories": [
    "flower flower (81)",
-   "edibles candies edibles (24)",
    "edibles candies (13)",
+   "vaporizers disposables vaporizers (11)",
    "flower infused (8)",
    "hybrid candies edible edible gummies (7)",
-   "vaporizers disposables vaporizers (5)",
    "sativa candies edible edible gummies (5)",
-   "pre_rolls infused (5)"
+   "pre_rolls infused (5)",
+   "indica candies edible edible gummies (4)"
   ],
   "declaredTotal": 80,
   "flower": 75,
@@ -4068,12 +4074,12 @@
   "pagedTo": 80,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 49,
-  "productsSeen": 192,
+  "payloads": 48,
+  "productsSeen": 176,
   "rejected": {
-   "category-not-flower": 55,
+   "category-not-flower": 54,
    "sameStrainAnotherSize": 19,
-   "title-not-flower": 43
+   "title-not-flower": 28
   },
   "scrollRounds": 1,
   "searchHitProducts": 163,
@@ -4177,11 +4183,11 @@
  },
  "OCM-CAURD-25-000319": {
   "categories": [
-   "flower (40)",
-   "beverages (12)",
-   "disposable vape (9)",
-   "just a little higher merch (6)",
-   "smoking accessories (3)"
+   "flower (50)",
+   "beverages (16)",
+   "disposable vape (12)",
+   "just a little higher merch (8)",
+   "smoking accessories (4)"
   ],
   "declaredTotal": 15,
   "flower": 7,
@@ -4194,15 +4200,15 @@
   "pagedTo": 15,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 37,
-  "productsSeen": 70,
+  "payloads": 38,
+  "productsSeen": 90,
   "rejected": {
-   "category-not-flower": 21,
-   "sameStrainAnotherSize": 11,
-   "title-not-flower": 31
+   "category-not-flower": 28,
+   "sameStrainAnotherSize": 15,
+   "title-not-flower": 40
   },
   "scrollRounds": 1,
-  "searchHitProducts": 55,
+  "searchHitProducts": 75,
   "settled": true,
   "shop": "Just a Little Higher Kew Gardens",
   "status": "ok",
@@ -4244,7 +4250,7 @@
    "preroll (340)",
    "flowers (278)",
    "vape pens (198)",
-   "edibles (128)",
+   "edibles (127)",
    "drinks (37)",
    "accessories (30)",
    "wax (21)",
@@ -4256,14 +4262,14 @@
   "licence": "OCM-CAURD-25-000321",
   "menuLink": "found",
   "pagedQueryIsPageable": false,
-  "pagedQueryProducts": 928,
+  "pagedQueryProducts": 927,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 12,
-  "productsSeen": 1067,
+  "productsSeen": 1066,
   "rejected": {
    "category-not-flower": 219,
    "sameStrainAnotherSize": 130,
-   "title-not-flower": 588
+   "title-not-flower": 587
   },
   "scrollRounds": 1,
   "settled": true,
@@ -4321,7 +4327,7 @@
   "landedOn": "https://shop.bkurbanbud.com/shop/categories/flower/",
   "licence": "OCM-CAURD-26-000325",
   "menuLink": "found",
-  "payloads": 24,
+  "payloads": 25,
   "productsSeen": 40,
   "rejected": {
    "sameStrainAnotherSize": 1,
@@ -4363,25 +4369,25 @@
  "OCM-CAURD-26-000330": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (76)",
+   "whole-flower flower (75)",
    "premium flower (62)",
    "flower (31)",
    "small-buds flower (13)",
    "pre-ground flower (3)"
   ],
-  "declaredTotal": 185,
-  "flower": 175,
+  "declaredTotal": 184,
+  "flower": 174,
   "landedOn": "https://hiinyc.com/stores/hii-3rd-ave/products/flower",
   "licence": "OCM-CAURD-26-000330",
   "menuLink": "found",
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 185,
-  "pagedTo": 185,
+  "pagedQueryProducts": 184,
+  "pagedTo": 184,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 60,
-  "productsSeen": 185,
+  "productsSeen": 184,
   "rejected": {
    "sameStrainAnotherSize": 6,
    "title-not-flower": 4
@@ -4495,31 +4501,31 @@
  },
  "OCM-CAURD-26-000334": {
   "categories": [
-   "flower flower (106)",
-   "flower smalls (19)",
+   "flower flower (105)",
+   "flower smalls (20)",
    "flower infused (17)",
-   "edibles candies edibles (7)",
-   "flower whole (6)",
-   "indica flower flower indica (4)",
-   "hybrid flower flower hybrid (4)",
-   "flower indoor (4)"
+   "vaporizers disposables vaporizers (14)",
+   "flower whole (7)",
+   "pre_rolls infused_packs pre_rolls (5)",
+   "pre_rolls infused pre_rolls (5)",
+   "vaporizers specialty_pods vaporizers (5)"
   ],
   "declaredTotal": 71,
-  "flower": 62,
+  "flower": 64,
   "landedOn": "https://flynnstoned.com/categories/flower/?category=flower",
   "licence": "OCM-CAURD-26-000334",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 68,
-  "pagedTo": 68,
+  "pagedQueryProducts": 71,
+  "pagedTo": 71,
   "pagesAsked": 8,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 42,
-  "productsSeen": 189,
+  "payloads": 41,
+  "productsSeen": 213,
   "rejected": {
-   "category-not-flower": 35,
-   "sameStrainAnotherSize": 90,
+   "category-not-flower": 59,
+   "sameStrainAnotherSize": 88,
    "title-not-flower": 2
   },
   "scrollRounds": 1,
@@ -4535,7 +4541,7 @@
    "206 8th Ave, New York, NY 10011",
    "(646) 376-7777",
    "Shop Rec",
-   "755 Forest Ave, Staten Island, NY 10310"
+   "6850 Main St, Buffalo, NY 14221"
   ],
   "storeForkRefused": "no-match",
   "usedKnownEndpoint": false
@@ -4579,13 +4585,13 @@
  "OCM-CAURD-26-000339": {
   "categories": [
    "flower flower (204)",
-   "edibles candies edibles (30)",
-   "flower smalls (29)",
-   "flower indoor (17)",
+   "vaporizers disposables vaporizers (31)",
+   "flower smalls (28)",
+   "flower indoor (18)",
+   "edibles candies edibles (16)",
    "flower infused (12)",
-   "flower ground (8)",
-   "hybrid candies edible edible gummies (7)",
-   "flower none (6)"
+   "edibles drinks edibles (9)",
+   "flower ground (9)"
   ],
   "declaredTotal": 174,
   "flower": 158,
@@ -4598,12 +4604,12 @@
   "pagedTo": 174,
   "pagesAsked": 13,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 61,
-  "productsSeen": 371,
+  "payloads": 62,
+  "productsSeen": 402,
   "rejected": {
-   "category-not-flower": 72,
-   "sameStrainAnotherSize": 105,
-   "title-not-flower": 36
+   "category-not-flower": 116,
+   "sameStrainAnotherSize": 108,
+   "title-not-flower": 20
   },
   "scrollRounds": 1,
   "searchHitProducts": 335,
@@ -4616,13 +4622,13 @@
   "ageGate": true,
   "categories": [
    "flower pre-pack (166)",
+   "cartridge all-in-one all-in-one hybrid (22)",
    "flower pre-ground (20)",
    "flower infused (20)",
-   "flower pre-pack pre-pack hybrid (12)",
-   "cartridge all-in-one all-in-one hybrid (11)",
-   "cartridge all-in-one all-in-one (10)",
-   "cartridge all-in-one all-in-one sativa (9)",
-   "cartridge all-in-one (8)"
+   "cartridge all-in-one all-in-one (20)",
+   "flower pre-pack pre-pack hybrid (19)",
+   "cartridge all-in-one all-in-one sativa (18)",
+   "flower pre-pack pre-pack i/s (16)"
   ],
   "declaredTotal": 34,
   "flower": 28,
@@ -4635,15 +4641,15 @@
   "pagedTo": 34,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 35,
-  "productsSeen": 324,
+  "payloads": 39,
+  "productsSeen": 414,
   "rejected": {
-   "category-not-flower": 73,
-   "sameStrainAnotherSize": 172,
-   "title-not-flower": 51
+   "category-not-flower": 133,
+   "sameStrainAnotherSize": 194,
+   "title-not-flower": 59
   },
   "scrollRounds": 2,
-  "searchHitProducts": 104,
+  "searchHitProducts": 194,
   "settled": true,
   "shop": "The Yetti Club Corp",
   "status": "ok",
@@ -4652,24 +4658,31 @@
  "OCM-CAURD-26-000343": {
   "ageGate": true,
   "categories": [
-   "flower regular (104)",
+   "flower regular (103)",
    "beverages regular (2)",
    "edibles regular (1)",
    "infused pre-roll regular (1)",
    "vape regular (1)"
   ],
-  "flower": 97,
-  "jsonApiProducts": 109,
+  "firstAttempt": {
+   "flower": 0,
+   "menuLink": "found",
+   "productsSeen": 0,
+   "status": "error: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://getflos.com/menu/categories/flower/\", waiting "
+  },
+  "flower": 96,
+  "jsonApiProducts": 108,
   "landedOn": "https://getflos.com/menu/categories/flower/",
   "licence": "OCM-CAURD-26-000343",
   "menuLink": "found",
   "payloads": 38,
-  "productsSeen": 109,
+  "productsSeen": 108,
   "rejected": {
    "category-not-flower": 3,
    "sameStrainAnotherSize": 4,
    "title-not-flower": 5
   },
+  "retried": true,
   "scrollRounds": 7,
   "settled": true,
   "shop": "NY Flos LLC",
@@ -4706,7 +4719,7 @@
    "sameStrainAnotherSize": 72,
    "title-not-flower": 338
   },
-  "scrollRounds": 1,
+  "scrollRounds": 2,
   "searchHitProducts": 370,
   "settled": true,
   "shop": "Rocchio Realty, Inc.",
@@ -4716,23 +4729,23 @@
  "OCM-CAURD-26-000349": {
   "ageGate": true,
   "categories": [
-   "e31dfabb03d1afc0 flower flower flower (15)"
+   "e31dfabb03d1afc0 flower flower flower (14)"
   ],
-  "flower": 15,
+  "flower": 14,
   "landedOn": "https://junglekingdomflower.com/order/categories/flower",
   "licence": "OCM-CAURD-26-000349",
   "menuLink": "found",
   "offersDismissed": [
    "Close Modal"
   ],
-  "pagedFrom": 15,
+  "pagedFrom": 14,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 15,
-  "pagedTo": 15,
+  "pagedQueryProducts": 14,
+  "pagedTo": 14,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 18,
-  "productsSeen": 15,
+  "productsSeen": 14,
   "rejected": {},
   "scrollRounds": 2,
   "settled": true,
@@ -4805,10 +4818,10 @@
    "flower pre-pack pre-pack hybrid (41)",
    "flower pre-pack pre-pack indica (36)",
    "flower pre-pack pre-pack sativa (26)",
+   "preroll flower (13)",
    "flower infused infused indica (11)",
    "merch (10)",
-   "cartridge all-in-one all-in-one sativa (10)",
-   "cartridge all-in-one all-in-one hybrid (9)"
+   "cartridge all-in-one all-in-one sativa (10)"
   ],
   "declaredTotal": 59,
   "flower": 58,
@@ -4821,15 +4834,15 @@
   "pagedTo": 55,
   "pagesAsked": 6,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 77,
-  "productsSeen": 459,
+  "payloads": 82,
+  "productsSeen": 466,
   "rejected": {
-   "category-not-flower": 124,
+   "category-not-flower": 122,
    "sameStrainAnotherSize": 203,
-   "title-not-flower": 74
+   "title-not-flower": 83
   },
   "scrollRounds": 1,
-  "searchHitProducts": 247,
+  "searchHitProducts": 254,
   "settled": true,
   "shop": "Gaea's Garden",
   "status": "ok",
@@ -4845,7 +4858,7 @@
   "landedOn": "https://qualityhigh.com/store/categories/flower/",
   "licence": "OCM-MICR-24-000068",
   "menuLink": "found",
-  "payloads": 35,
+  "payloads": 33,
   "productsSeen": 19,
   "rejected": {},
   "scrollRounds": 2,
@@ -4896,7 +4909,7 @@
    "sameStrainAnotherSize": 5,
    "title-not-flower": 24
   },
-  "scrollRounds": 2,
+  "scrollRounds": 1,
   "settled": true,
   "shop": "PACHA PRODUCTS NY LLC",
   "status": "ok",
@@ -4929,7 +4942,7 @@
  "OCM-RETL-24-000003": {
   "ageGate": true,
   "categories": [
-   "flower (120)",
+   "flower (119)",
    "flower full bud (28)",
    "flower big buds full bud (20)",
    "flower flower (8)",
@@ -4938,17 +4951,17 @@
    "flower big buds (5)",
    "flower infused flower (5)"
   ],
-  "declaredTotal": 215,
-  "flower": 179,
+  "declaredTotal": 214,
+  "flower": 178,
   "landedOn": "https://esh.us/shop/jamaica-ny/menu/flower-8861",
   "licence": "OCM-RETL-24-000003",
   "menuLink": "found",
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 204,
+  "pagedQueryProducts": 203,
   "pagingRefusedByRobots": "web-ui-prime.sweedpos.com",
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 25,
-  "productsSeen": 215,
+  "productsSeen": 214,
   "rejected": {
    "category-not-flower": 21,
    "sameStrainAnotherSize": 12,
@@ -4963,7 +4976,7 @@
  "OCM-RETL-24-000004": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (100)",
+   "whole-flower flower (99)",
    "flower (99)",
    "premium flower (36)",
    "bulk-flower flower (19)",
@@ -4972,8 +4985,8 @@
    "infused-bud flower (4)",
    "infused-buds flower (1)"
   ],
-  "declaredTotal": 266,
-  "flower": 228,
+  "declaredTotal": 265,
+  "flower": 227,
   "homeSkipped": "robots-unreachable",
   "landedOn": "https://sageseedsny.com/stores/sageseeds-ny/products/flower",
   "licence": "OCM-RETL-24-000004",
@@ -4983,12 +4996,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 266,
-  "pagedTo": 266,
+  "pagedQueryProducts": 265,
+  "pagedTo": 265,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 24,
-  "productsSeen": 291,
+  "payloads": 25,
+  "productsSeen": 290,
   "rejected": {
    "category-not-flower": 1,
    "sameStrainAnotherSize": 21,
@@ -5040,8 +5053,14 @@
   "categories": [
    "flower simple (354)"
   ],
+  "firstAttempt": {
+   "flower": 0,
+   "menuLink": "found",
+   "productsSeen": 0,
+   "status": "no-products"
+  },
   "flower": 164,
-  "homeSkipped": "robots-unreachable",
+  "homeFailed": "page.goto: Timeout 30000ms exceeded.",
   "landedOn": "https://shop.blueforestfarmsdispensary.com/wp-json/wc/store/v1/products?category=flower&per_page=100",
   "licence": "OCM-RETL-24-000016",
   "menuLink": "found",
@@ -5052,6 +5071,7 @@
    "sameStrainAnotherSize": 166,
    "title-not-flower": 24
   },
+  "retried": true,
   "shop": "Blue Forest Farms Dispensary LLC",
   "status": "ok",
   "usedKnownEndpoint": true
@@ -5059,12 +5079,12 @@
  "OCM-RETL-24-000020": {
   "ageGate": true,
   "categories": [
-   "flower (104)",
+   "flower (103)",
    "whole-flower flower (18)",
    "premium flower (8)",
    "pre-ground flower (5)",
    "small-buds flower (4)",
-   "disposables vaporizers (3)",
+   "disposables vaporizers (2)",
    "live-resin vaporizers (2)",
    "infused-bud flower (2)"
   ],
@@ -5080,11 +5100,11 @@
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 38,
-  "productsSeen": 149,
+  "productsSeen": 146,
   "rejected": {
-   "category-not-flower": 3,
-   "sameStrainAnotherSize": 22,
-   "title-not-flower": 26
+   "category-not-flower": 2,
+   "sameStrainAnotherSize": 21,
+   "title-not-flower": 25
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5131,17 +5151,17 @@
  "OCM-RETL-24-000026": {
   "ageGate": true,
   "categories": [
-   "flower (267)",
-   "whole-flower flower (233)",
-   "premium flower (52)",
-   "pre-ground flower (30)",
-   "infused-buds flower (19)",
-   "small-buds flower (19)",
-   "infused-bud flower (6)",
-   "infused-shake flower (5)"
+   "flower (522)",
+   "whole-flower flower (462)",
+   "premium flower (97)",
+   "pre-ground flower (59)",
+   "small-buds flower (38)",
+   "infused-buds flower (37)",
+   "infused-bud flower (12)",
+   "infused-shake flower (10)"
   ],
   "declaredTotal": 606,
-  "flower": 490,
+  "flower": 489,
   "landedOn": "https://baysidecannabis.com/stores/bayside-cannabis-dispensary/products/flower",
   "licence": "OCM-RETL-24-000026",
   "menuLink": "found",
@@ -5150,16 +5170,16 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 606,
-  "pagedTo": 606,
-  "pagesAsked": 6,
-  "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 32,
-  "productsSeen": 631,
+  "pagedQueryProducts": 605,
+  "pagedTo": 605,
+  "pagesAsked": 14,
+  "pagingStoppedBecause": "ran-out-of-pages",
+  "payloads": 41,
+  "productsSeen": 1237,
   "rejected": {
-   "category-not-flower": 1,
-   "sameStrainAnotherSize": 53,
-   "title-not-flower": 87
+   "category-not-flower": 2,
+   "sameStrainAnotherSize": 575,
+   "title-not-flower": 171
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5182,7 +5202,7 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 30,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 20,
+  "payloads": 21,
   "productsSeen": 30,
   "rejected": {
    "title-not-flower": 6
@@ -5200,8 +5220,8 @@
    "flower pre-pack pre-pack hybrid (25)",
    "edible gummy gummy hybrid (13)",
    "merch other other (12)",
-   "preroll infused infused hybrid (8)",
    "cartridge all-in-one all-in-one indica (8)",
+   "preroll infused infused hybrid (8)",
    "beverage juice juice hybrid (7)",
    "cartridge all-in-one all-in-one hybrid (6)"
   ],
@@ -5218,14 +5238,14 @@
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 33,
-  "productsSeen": 429,
+  "productsSeen": 428,
   "rejected": {
    "category-not-flower": 37,
    "sameStrainAnotherSize": 280,
-   "title-not-flower": 76
+   "title-not-flower": 75
   },
   "scrollRounds": 2,
-  "searchHitProducts": 149,
+  "searchHitProducts": 148,
   "settled": true,
   "shop": "Upstate Edge, LLC",
   "status": "ok",
@@ -5235,37 +5255,37 @@
   "ageGate": true,
   "categories": [
    "flower pre-pack pre-pack hybrid (92)",
-   "flower pre-pack (56)",
+   "flower pre-pack (70)",
    "flower pre-pack pre-pack sativa (51)",
-   "flower pre-pack pre-pack indica (42)",
+   "flower pre-pack pre-pack indica (41)",
    "flower pre-pack pre-pack i/s (20)",
    "flower pre-pack pre-pack (18)",
-   "flower pre-ground (12)",
-   "flower infused (8)"
+   "flower pre-ground (15)",
+   "flower infused (10)"
   ],
   "choseFulfilment": "SHOP PICKUP",
   "choseStore": "BROOKLYN 1077 Atlantic Avenue Shop this store",
   "choseStoreBy": "1077 atlantic",
-  "declaredTotal": 244,
-  "flower": 231,
+  "declaredTotal": 242,
+  "flower": 230,
   "landedOn": "https://shop.beleafny.com/shop/collection/flower",
   "licence": "OCM-RETL-24-000037",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 244,
-  "pagedTo": 244,
+  "pagedQueryProducts": 243,
+  "pagedTo": 243,
   "pagesAsked": 11,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 33,
-  "productsSeen": 352,
+  "payloads": 34,
+  "productsSeen": 371,
   "rejected": {
-   "category-not-flower": 47,
-   "sameStrainAnotherSize": 63,
-   "title-not-flower": 11
+   "category-not-flower": 50,
+   "sameStrainAnotherSize": 78,
+   "title-not-flower": 13
   },
   "scrollRounds": 1,
-  "searchHitProducts": 272,
+  "searchHitProducts": 271,
   "settled": true,
   "shop": "KBAT ENTERPRISES INC.",
   "status": "ok",
@@ -5273,14 +5293,14 @@
  },
  "OCM-RETL-24-000041": {
   "categories": [
-   "flower flower (57)",
-   "flower smalls (12)",
-   "flower infused (10)",
-   "edibles candies edibles (7)",
+   "flower flower (82)",
+   "flower smalls (20)",
+   "flower infused (14)",
    "vaporizers disposables vaporizers (5)",
-   "indica flower flower indica (4)",
-   "hybrid flower flower hybrid (4)",
-   "flower whole (3)"
+   "flower whole (5)",
+   "flower indoor (3)",
+   "sativa disposables vape vape ultra all-i (2)",
+   "sativa specialty pods vape vape botanica (2)"
   ],
   "choseStore": "206 8th Ave, New York, NY 10011",
   "choseStoreBy": "10011",
@@ -5293,17 +5313,17 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 71,
   "pagedTo": 71,
-  "pagesAsked": 3,
+  "pagesAsked": 6,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 42,
-  "productsSeen": 123,
+  "payloads": 39,
+  "productsSeen": 153,
   "rejected": {
-   "category-not-flower": 33,
-   "sameStrainAnotherSize": 24,
-   "title-not-flower": 2
+   "category-not-flower": 29,
+   "sameStrainAnotherSize": 55,
+   "title-not-flower": 5
   },
   "scrollRounds": 1,
-  "searchHitProducts": 108,
+  "searchHitProducts": 148,
   "settled": true,
   "shop": "Bright Elephant, LLC",
   "status": "ok",
@@ -5332,7 +5352,7 @@
   "pagedTo": 218,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 26,
+  "payloads": 27,
   "productsSeen": 243,
   "rejected": {
    "sameStrainAnotherSize": 40,
@@ -5346,9 +5366,9 @@
  },
  "OCM-RETL-24-000051": {
   "categories": [
-   "flowers (154)",
-   "prerolls (32)",
-   "edible (8)"
+   "flowers (144)",
+   "prerolls (24)",
+   "edible (6)"
   ],
   "declaredTotal": 67,
   "flower": 67,
@@ -5362,14 +5382,14 @@
   "pagesAsked": 7,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 33,
-  "productsSeen": 194,
+  "productsSeen": 174,
   "rejected": {
-   "category-not-flower": 4,
-   "sameStrainAnotherSize": 87,
-   "title-not-flower": 36
+   "category-not-flower": 3,
+   "sameStrainAnotherSize": 77,
+   "title-not-flower": 27
   },
   "scrollRounds": 1,
-  "searchHitProducts": 127,
+  "searchHitProducts": 107,
   "settled": true,
   "shop": "Chronic Brooklyn",
   "status": "ok",
@@ -5378,34 +5398,27 @@
  "OCM-RETL-24-000055": {
   "ageGate": true,
   "categories": [
-   "1b9f87dc130f1fa3 flower pre-pack pre-pac (281)",
+   "1b9f87dc130f1fa3 flower pre-pack pre-pac (280)",
    "1b9f87dc130f1fa3 flower infused infused (31)",
    "1b9f87dc130f1fa3 flower pre-ground pre-g (20)",
    "1b9f87dc130f1fa3 flower pre-pack shake p (13)"
   ],
-  "firstAttempt": {
-   "flower": 0,
-   "menuLink": "found",
-   "productsSeen": 0,
-   "status": "no-products"
-  },
-  "flower": 266,
+  "flower": 265,
   "landedOn": "https://elevated718.com/menu/categories/flower",
   "licence": "OCM-RETL-24-000055",
   "menuLink": "found",
-  "pagedFrom": 345,
+  "pagedFrom": 344,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 345,
-  "pagedTo": 345,
+  "pagedQueryProducts": 344,
+  "pagedTo": 344,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 42,
-  "productsSeen": 345,
+  "productsSeen": 344,
   "rejected": {
    "sameStrainAnotherSize": 14,
    "title-not-flower": 65
   },
-  "retried": true,
   "scrollRounds": 18,
   "settled": true,
   "shop": "ELEVATED",
@@ -5415,7 +5428,7 @@
  "OCM-RETL-24-000061": {
   "ageGate": true,
   "categories": [
-   "hybrid flower flower hybrid (20)",
+   "hybrid flower flower hybrid (22)",
    "indica flower flower hybrid (10)",
    "sativa flower flower sativa (6)",
    "indica flower flower indica (5)",
@@ -5448,14 +5461,14 @@
  "OCM-RETL-24-000064": {
   "ageGate": true,
   "categories": [
-   "whole-flower flower (151)",
-   "infused-buds flower (14)",
+   "whole-flower flower (149)",
+   "infused-buds flower (15)",
    "pre-ground flower (10)",
    "infused-bud flower (4)",
    "small-buds flower (2)"
   ],
-  "declaredTotal": 156,
-  "flower": 124,
+  "declaredTotal": 155,
+  "flower": 123,
   "landedOn": "https://greenflowerwellness.com/stores/green-flower-wellness-oakland-gardens/products/flower",
   "licence": "OCM-RETL-24-000064",
   "menuLink": "found",
@@ -5464,15 +5477,15 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 156,
-  "pagedTo": 156,
+  "pagedQueryProducts": 155,
+  "pagedTo": 155,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 28,
-  "productsSeen": 181,
+  "payloads": 27,
+  "productsSeen": 180,
   "rejected": {
-   "sameStrainAnotherSize": 29,
-   "title-not-flower": 28
+   "sameStrainAnotherSize": 28,
+   "title-not-flower": 29
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5489,7 +5502,7 @@
    "flower pre-pack (2)"
   ],
   "declaredTotal": 73,
-  "flower": 66,
+  "flower": 68,
   "landedOn": "https://cannabiscowboy.dispensary.shop/rec/search?category=Flower&title=Flower&page=4",
   "licence": "OCM-RETL-24-000068",
   "menuLink": "found",
@@ -5497,10 +5510,10 @@
    "×"
   ],
   "pagedQueryProducts": 53,
-  "payloads": 8,
+  "payloads": 9,
   "productsSeen": 126,
   "rejected": {
-   "sameStrainAnotherSize": 58,
+   "sameStrainAnotherSize": 56,
    "title-not-flower": 2
   },
   "scrollRounds": 1,
@@ -5510,14 +5523,35 @@
   "usedKnownEndpoint": false
  },
  "OCM-RETL-24-000070": {
-  "afterRun": {
-   "before": "robots-disallowed"
-  },
+  "categories": [
+   "whole-flower flower (55)",
+   "flower (42)",
+   "premium flower (8)",
+   "pre-ground flower (7)",
+   "infused-buds flower (1)"
+  ],
+  "declaredTotal": 88,
+  "flower": 80,
+  "landedOn": "https://www.goodcompanyshop.com/stores/good-company/products/flower",
   "licence": "OCM-RETL-24-000070",
-  "menuLink": "robots-disallowed",
-  "robots": "robots-unavailable-520",
+  "menuLink": "found",
+  "offersDismissed": [
+   "Close Login Nudge"
+  ],
+  "pagedQueryIsPageable": true,
+  "pagedQueryProducts": 88,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 24,
+  "productsSeen": 113,
+  "rejected": {
+   "sameStrainAnotherSize": 25,
+   "title-not-flower": 8
+  },
+  "scrollRounds": 1,
+  "settled": true,
   "shop": "Good Company",
-  "status": "robots-disallowed"
+  "status": "ok",
+  "usedKnownEndpoint": true
  },
  "OCM-RETL-24-000075": {
   "ageGate": true,
@@ -5525,8 +5559,8 @@
    "flowers regular (115)",
    "edibles regular (6)",
    "vape pens regular (5)",
-   "vape cartridges regular (5)",
    "prerolls regular (5)",
+   "vape cartridges regular (5)",
    "concentrates regular (4)"
   ],
   "flower": 110,
@@ -5554,30 +5588,30 @@
  "OCM-RETL-24-000076": {
   "ageGate": true,
   "categories": [
-   "flower flower flower (264)",
+   "flower flower flower (260)",
    "concentrates concentrates concentrates (18)",
    "edibles edibles edibles (11)",
    "disposable vapes disposable vapes dispos (5)",
-   "vapes vapes vapes (3)",
    "infused pre-rolls infused pre-rolls infu (3)",
+   "vapes vapes vapes (3)",
    "pre-rolls pre-rolls pre-rolls (1)"
   ],
-  "declaredTotal": 159,
-  "flower": 125,
+  "declaredTotal": 157,
+  "flower": 123,
   "landedOn": "https://highlifehealth.com/shop/Flower_flower",
   "licence": "OCM-RETL-24-000076",
   "menuLink": "found",
   "pagedFrom": 50,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 159,
-  "pagedTo": 159,
+  "pagedQueryProducts": 157,
+  "pagedTo": 157,
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 68,
-  "productsSeen": 305,
+  "productsSeen": 301,
   "rejected": {
    "category-not-flower": 8,
-   "sameStrainAnotherSize": 91,
+   "sameStrainAnotherSize": 89,
    "title-not-flower": 81
   },
   "scrollRounds": 4,
@@ -5590,13 +5624,13 @@
   "ageGate": true,
   "categories": [
    "flower pre-pack (280)",
-   "flower pre-pack pre-pack hybrid (40)",
+   "flower pre-pack pre-pack hybrid (25)",
    "edible gummy gummy hybrid (13)",
    "merch other other (12)",
-   "flower pre-pack pre-pack indica (9)",
    "preroll infused infused hybrid (8)",
    "cartridge all-in-one all-in-one indica (8)",
-   "beverage juice juice hybrid (7)"
+   "beverage juice juice hybrid (7)",
+   "cartridge all-in-one all-in-one hybrid (6)"
   ],
   "choseFulfilment": "SHOP PICKUP",
   "declaredTotal": 38,
@@ -5608,17 +5642,17 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 38,
   "pagedTo": 38,
-  "pagesAsked": 3,
+  "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 35,
-  "productsSeen": 448,
+  "payloads": 33,
+  "productsSeen": 428,
   "rejected": {
    "category-not-flower": 37,
-   "sameStrainAnotherSize": 300,
+   "sameStrainAnotherSize": 280,
    "title-not-flower": 75
   },
   "scrollRounds": 2,
-  "searchHitProducts": 168,
+  "searchHitProducts": 148,
   "settled": true,
   "shop": "Cannabis Group NY, LLC",
   "status": "ok",
@@ -5637,7 +5671,7 @@
   "offersDismissed": [
    "✕"
   ],
-  "payloads": 42,
+  "payloads": 46,
   "productsSeen": 44,
   "rejected": {},
   "scrollRounds": 3,
@@ -5701,25 +5735,25 @@
  "OCM-RETL-24-000088": {
   "ageGate": true,
   "categories": [
-   "e31dfabb03d1afc0 flower flower flower (15)"
+   "e31dfabb03d1afc0 flower flower flower (14)"
   ],
   "choseStore": "SAME-DAY DELIVERY ACROSS BROOKLYN",
   "choseStoreBy": "Brooklyn",
-  "flower": 15,
+  "flower": 14,
   "landedOn": "https://www.junglekingdomflower.com/order/categories/flower",
   "licence": "OCM-RETL-24-000088",
   "menuLink": "found",
   "offersDismissed": [
    "Close Modal"
   ],
-  "pagedFrom": 15,
+  "pagedFrom": 14,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 15,
-  "pagedTo": 15,
+  "pagedQueryProducts": 14,
+  "pagedTo": 14,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 19,
-  "productsSeen": 15,
+  "productsSeen": 14,
   "rejected": {},
   "scrollRounds": 2,
   "settled": true,
@@ -5730,17 +5764,17 @@
  "OCM-RETL-24-000093": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack (105)",
-   "edible gummy (32)",
+   "flower pre-pack (104)",
+   "edible gummy (30)",
    "pre-rolls pre-roll (24)",
    "cartridge 510 thread (15)",
    "flower pre-ground (14)",
    "cartridge all-in-one (8)",
-   "pre-rolls infused (5)",
-   "beverage juice (5)"
+   "beverage juice (5)",
+   "flower (4)"
   ],
   "declaredTotal": 50,
-  "flower": 47,
+  "flower": 45,
   "landedOn": "https://store.thesanctuarygarden.co/garden/menu/flower-9952",
   "licence": "OCM-RETL-24-000093",
   "menuLink": "found",
@@ -5750,12 +5784,12 @@
   "pagedTo": 48,
   "pagesAsked": 6,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 140,
-  "productsSeen": 226,
+  "payloads": 133,
+  "productsSeen": 233,
   "rejected": {
-   "category-not-flower": 105,
-   "sameStrainAnotherSize": 64,
-   "title-not-flower": 10
+   "category-not-flower": 113,
+   "sameStrainAnotherSize": 63,
+   "title-not-flower": 12
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5782,8 +5816,8 @@
    "premium flower (116)",
    "small-buds flower (40)",
    "infused-bud flower (18)",
-   "vaporizers cartridges vaporizers (14)",
-   "infused-buds flower (5)"
+   "edible drinks edible (11)",
+   "vaporizers all-in-one vaporizers (9)"
   ],
   "declaredTotal": 516,
   "flower": 408,
@@ -5804,11 +5838,11 @@
   "pagesAsked": 5,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 45,
-  "productsSeen": 860,
+  "productsSeen": 881,
   "rejected": {
-   "category-not-flower": 18,
+   "category-not-flower": 34,
    "sameStrainAnotherSize": 279,
-   "title-not-flower": 155
+   "title-not-flower": 160
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5819,17 +5853,17 @@
  "OCM-RETL-24-000103": {
   "ageGate": true,
   "categories": [
-   "flower (186)",
+   "flower (185)",
    "whole-flower flower (10)",
-   "flower flower flower (9)",
    "premium flower (7)",
-   "pre-rolls singles pre-rolls (5)",
    "small-buds flower (5)",
+   "pre-rolls infused pre-rolls (4)",
+   "vaporizers disposables vaporizers (4)",
    "infused-shake flower (2)",
-   "bulk-flower flower (1)"
+   "vaporizers cartridges vaporizers (1)"
   ],
-  "declaredTotal": 213,
-  "flower": 203,
+  "declaredTotal": 212,
+  "flower": 202,
   "landedOn": "https://thevaultsi.com/stores/the-vault-staten-island/products/flower",
   "licence": "OCM-RETL-24-000103",
   "menuLink": "found",
@@ -5838,15 +5872,14 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 213,
-  "pagedTo": 213,
+  "pagedQueryProducts": 212,
+  "pagedTo": 212,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 42,
-  "productsSeen": 227,
+  "productsSeen": 221,
   "rejected": {
-   "sameStrainAnotherSize": 9,
-   "title-not-flower": 15
+   "title-not-flower": 19
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5889,24 +5922,24 @@
   "ageGate": true,
   "categories": [
    "flowers regular (80)",
-   "preroll regular (27)",
+   "preroll regular (24)",
    "edibles-gel regular (14)",
-   "vape pens regular (8)",
+   "vape pens regular (7)",
    "drinks regular (3)",
    "vape carts regular (3)",
    "edibles-choco regular (2)"
   ],
   "flower": 70,
-  "jsonApiProducts": 137,
+  "jsonApiProducts": 133,
   "landedOn": "https://shop.vereleaf.com/shop/categories/flowers/",
   "licence": "OCM-RETL-24-000105",
   "menuLink": "found",
-  "payloads": 48,
-  "productsSeen": 137,
+  "payloads": 47,
+  "productsSeen": 133,
   "rejected": {
    "category-not-flower": 3,
    "sameStrainAnotherSize": 2,
-   "title-not-flower": 62
+   "title-not-flower": 58
   },
   "scrollRounds": 5,
   "settled": true,
@@ -5917,13 +5950,13 @@
  "OCM-RETL-24-000114": {
   "ageGate": true,
   "categories": [
-   "flower whole flower (394)",
-   "flower premium (58)",
-   "flower small buds (51)",
-   "flower pre ground (47)",
+   "flower whole flower (395)",
+   "flower premium (56)",
+   "flower small buds (52)",
    "flower default (46)",
-   "flower bulk flower (45)",
-   "pre rolls infused (19)",
+   "flower bulk flower (46)",
+   "flower pre ground (46)",
+   "pre rolls infused (18)",
    "pre rolls packs (14)"
   ],
   "choseStore": "The Flowery - Staten Island (Richmond AVE), 2059 Richmond Avenue",
@@ -5939,12 +5972,12 @@
   "pagedTo": 50,
   "pagesAsked": 10,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 130,
+  "payloads": 110,
   "productsSeen": 766,
   "rejected": {
-   "category-not-flower": 14,
-   "sameStrainAnotherSize": 427,
-   "title-not-flower": 155
+   "category-not-flower": 15,
+   "sameStrainAnotherSize": 428,
+   "title-not-flower": 153
   },
   "scrollRounds": 1,
   "settled": true,
@@ -5954,13 +5987,14 @@
  },
  "OCM-RETL-24-000120": {
   "categories": [
-   "flower - pre-pack (561)",
+   "flower - pre-pack (574)",
    "flower - pre-ground (12)",
    "flower - infused (4)",
    "flower - pre-pack smalls (4)",
-   "merch - accessory (3)",
-   "merch - battery (3)",
-   "beverage - juice (3)"
+   "merch - accessory (4)",
+   "merch - battery (4)",
+   "beverage - juice (4)",
+   "beverage - soda (4)"
   ],
   "declaredTotal": 275,
   "flower": 251,
@@ -5973,15 +6007,15 @@
   "pagedTo": 275,
   "pagesAsked": 28,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 65,
-  "productsSeen": 590,
+  "payloads": 66,
+  "productsSeen": 610,
   "rejected": {
-   "category-not-flower": 11,
-   "sameStrainAnotherSize": 286,
+   "category-not-flower": 18,
+   "sameStrainAnotherSize": 299,
    "title-not-flower": 42
   },
   "scrollRounds": 9,
-  "searchHitProducts": 315,
+  "searchHitProducts": 335,
   "settled": true,
   "shop": "Seaweed RBNY",
   "status": "ok",
@@ -6003,14 +6037,14 @@
  "OCM-RETL-24-000133": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack pre-pack hybrid (331)",
-   "flower pre-pack pre-pack sativa (210)",
-   "flower pre-pack pre-pack indica (205)",
+   "flower pre-pack pre-pack hybrid (341)",
+   "flower pre-pack pre-pack sativa (212)",
+   "flower pre-pack pre-pack indica (209)",
    "flower pre-pack (171)",
-   "flower pre-pack pre-pack (65)",
-   "beverage other other (22)",
-   "edible gummy gummy (12)",
-   "edible gummy gummy hybrid (12)"
+   "flower pre-pack pre-pack (66)",
+   "flower infused infused hybrid (12)",
+   "flower infused infused sativa (12)",
+   "beverage other other (11)"
   ],
   "declaredTotal": 440,
   "flower": 404,
@@ -6021,17 +6055,17 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 440,
   "pagedTo": 440,
-  "pagesAsked": 43,
-  "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 81,
-  "productsSeen": 1238,
+  "pagesAsked": 44,
+  "pagingStoppedBecause": "ran-out-of-pages",
+  "payloads": 76,
+  "productsSeen": 1189,
   "rejected": {
-   "category-not-flower": 110,
-   "sameStrainAnotherSize": 561,
-   "title-not-flower": 163
+   "category-not-flower": 57,
+   "sameStrainAnotherSize": 578,
+   "title-not-flower": 150
   },
   "scrollRounds": 2,
-  "searchHitProducts": 1058,
+  "searchHitProducts": 1009,
   "settled": true,
   "shop": "Forever 4 20",
   "status": "ok",
@@ -6087,13 +6121,13 @@
   "pagedTo": 89,
   "pagesAsked": 4,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 29,
+  "payloads": 30,
   "productsSeen": 89,
   "rejected": {
    "sameStrainAnotherSize": 6,
    "title-not-flower": 2
   },
-  "scrollRounds": 2,
+  "scrollRounds": 3,
   "settled": true,
   "shop": "All Good Cannabis Dispensary",
   "status": "ok",
@@ -6107,6 +6141,12 @@
    "bbfd9e66dca363b5 flower infused pregroun (21)",
    "bbfd9e66dca363b5 flower preground flower (10)"
   ],
+  "firstAttempt": {
+   "flower": 0,
+   "menuLink": "found",
+   "productsSeen": 0,
+   "status": "no-products"
+  },
   "flower": 198,
   "landedOn": "https://starlifedispensary.com/shop/categories/flower",
   "licence": "OCM-RETL-24-000159",
@@ -6120,12 +6160,13 @@
   "pagedTo": 263,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 47,
+  "payloads": 46,
   "productsSeen": 263,
   "rejected": {
    "sameStrainAnotherSize": 8,
    "title-not-flower": 57
   },
+  "retried": true,
   "scrollRounds": 14,
   "settled": true,
   "shop": "Star Life Retail Group LLC",
@@ -6137,8 +6178,8 @@
   "categories": [
    "flower (298)",
    "carts/disposables (151)",
-   "infused pre-roll (77)",
-   "pre-roll (67)",
+   "infused pre-roll (76)",
+   "pre-roll (66)",
    "edible (15)",
    "infused flower (13)",
    "accessories (10)"
@@ -6155,11 +6196,11 @@
   "pagesAsked": 10,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 36,
-  "productsSeen": 631,
+  "productsSeen": 629,
   "rejected": {
    "category-not-flower": 86,
    "sameStrainAnotherSize": 187,
-   "title-not-flower": 271
+   "title-not-flower": 269
   },
   "scrollRounds": 1,
   "searchHitProducts": 139,
@@ -6169,19 +6210,51 @@
   "usedKnownEndpoint": false
  },
  "OCM-RETL-24-000170": {
-  "afterRun": {
-   "before": "robots-disallowed"
-  },
+  "ageGate": true,
+  "categories": [
+   "flower (146)",
+   "premium flower (14)",
+   "infused-bud flower (13)",
+   "small-buds flower (6)",
+   "infused-buds flower (4)",
+   "whole-flower flower (4)",
+   "bulk-flower flower (1)"
+  ],
+  "declaredTotal": 188,
+  "flower": 165,
+  "landedOn": "https://hightidezci.com/stores/cbj-retail/products/flower",
   "licence": "OCM-RETL-24-000170",
-  "menuLink": "robots-disallowed",
-  "robots": "robots-unreachable",
+  "menuLink": "found",
+  "offersDismissed": [
+   "Close Login Nudge"
+  ],
+  "pagedFrom": 100,
+  "pagedQueryIsPageable": true,
+  "pagedQueryProducts": 188,
+  "pagedTo": 188,
+  "pagesAsked": 1,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 25,
+  "productsSeen": 188,
+  "rejected": {
+   "sameStrainAnotherSize": 4,
+   "title-not-flower": 19
+  },
+  "scrollRounds": 1,
+  "settled": true,
   "shop": "High Tidez CI",
-  "status": "robots-disallowed"
+  "status": "ok",
+  "storeForkOptions": [
+   "SHOP DELIVERY",
+   "SHOP CURRENT DEALS"
+  ],
+  "storeForkRefused": "no-match",
+  "usedKnownEndpoint": false
  },
  "OCM-RETL-24-000175": {
   "ageGate": true,
   "categories": [
-   "flower (465)",
+   "flower (463)",
    "whole-flower flower (90)",
    "premium flower (32)",
    "pre-ground flower (12)",
@@ -6190,8 +6263,8 @@
    "infused-shake flower (3)",
    "infused-bud flower (1)"
   ],
-  "declaredTotal": 591,
-  "flower": 513,
+  "declaredTotal": 589,
+  "flower": 511,
   "landedOn": "https://cannablooms.com/stores/small-leaf-79/products/flower",
   "licence": "OCM-RETL-24-000175",
   "menuLink": "found",
@@ -6200,12 +6273,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 591,
-  "pagedTo": 591,
+  "pagedQueryProducts": 589,
+  "pagedTo": 589,
   "pagesAsked": 5,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 30,
-  "productsSeen": 616,
+  "payloads": 32,
+  "productsSeen": 614,
   "rejected": {
    "category-not-flower": 1,
    "sameStrainAnotherSize": 39,
@@ -6217,7 +6290,7 @@
   "status": "ok",
   "storeForkOptions": [
    "(631) 350-0880",
-   "Sunday 8:00am – 12:00am",
+   "Sunday 9:00am – 12:00am",
    "Monday 8:00am – 12:00am",
    "Tuesday 8:00am – 12:00am",
    "Wednesday 8:00am – 12:00am",
@@ -6240,7 +6313,7 @@
   "landedOn": "https://thegardenclubbk.com/shop/flower",
   "licence": "OCM-RETL-24-000186",
   "menuLink": "found",
-  "payloads": 16,
+  "payloads": 18,
   "productsSeen": 146,
   "rejected": {
    "sameStrainAnotherSize": 72,
@@ -6301,10 +6374,10 @@
  },
  "OCM-RETL-24-000191": {
   "categories": [
-   "cannabis flower products (228)",
-   "pre-roll (16)",
-   "oil for vaporization (4)",
-   "water-soluble edibles (4)"
+   "cannabis flower products (214)",
+   "pre-roll (12)",
+   "oil for vaporization (3)",
+   "water-soluble edibles (3)"
   ],
   "declaredTotal": 96,
   "flower": 88,
@@ -6317,15 +6390,15 @@
   "pagedTo": 96,
   "pagesAsked": 10,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 28,
-  "productsSeen": 252,
+  "payloads": 27,
+  "productsSeen": 232,
   "rejected": {
-   "category-not-flower": 4,
-   "sameStrainAnotherSize": 128,
-   "title-not-flower": 32
+   "category-not-flower": 3,
+   "sameStrainAnotherSize": 115,
+   "title-not-flower": 26
   },
   "scrollRounds": 1,
-  "searchHitProducts": 156,
+  "searchHitProducts": 136,
   "settled": true,
   "shop": "Cannalicious LLC",
   "status": "ok",
@@ -6348,35 +6421,35 @@
  },
  "OCM-RETL-24-000197": {
   "categories": [
-   "flower (334)",
-   "bud/flower - each (73)",
+   "flower (341)",
+   "bud/flower - each (75)",
    "bulk flower (41)",
-   "pre-rolls (22)",
+   "pre-rolls (26)",
    "vape (19)",
-   "6 for 20 (12)",
+   "6 for 20 (16)",
    "edibles (8)",
-   "cart (6)"
+   "accessories (8)"
   ],
-  "declaredTotal": 196,
-  "flower": 220,
+  "declaredTotal": 195,
+  "flower": 219,
   "landedOn": "https://cannabuddha.us/store/new-york/category/flower",
   "licence": "OCM-RETL-24-000197",
   "menuLink": "found",
   "pagedFrom": 0,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 196,
-  "pagedTo": 196,
+  "pagedQueryProducts": 195,
+  "pagedTo": 195,
   "pagesAsked": 20,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 62,
-  "productsSeen": 531,
+  "payloads": 63,
+  "productsSeen": 550,
   "rejected": {
-   "category-not-flower": 22,
-   "sameStrainAnotherSize": 194,
-   "title-not-flower": 95
+   "category-not-flower": 24,
+   "sameStrainAnotherSize": 204,
+   "title-not-flower": 103
   },
   "scrollRounds": 1,
-  "searchHitProducts": 236,
+  "searchHitProducts": 255,
   "settled": true,
   "shop": "Canna Buddha Corp",
   "status": "ok",
@@ -6481,11 +6554,11 @@
  "OCM-RETL-24-000234": {
   "categories": [
    "flower (412)",
-   "prerolls (19)",
+   "prerolls (20)",
    "accessories (18)",
    "edible (9)",
    "beverages (8)",
-   "infused pre-rolls (7)",
+   "infused pre-rolls (6)",
    "vape cartridges (6)",
    "disposables (2)"
   ],
@@ -6503,9 +6576,9 @@
   "payloads": 55,
   "productsSeen": 481,
   "rejected": {
-   "category-not-flower": 41,
+   "category-not-flower": 42,
    "sameStrainAnotherSize": 256,
-   "title-not-flower": 64
+   "title-not-flower": 63
   },
   "scrollRounds": 1,
   "searchHitProducts": 300,
@@ -6535,7 +6608,7 @@
   "pagedTo": 424,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 44,
+  "payloads": 45,
   "productsSeen": 424,
   "rejected": {
    "category-not-flower": 1,
@@ -6556,9 +6629,9 @@
    "premium flower (57)",
    "pre-ground flower (30)",
    "small-buds flower (29)",
+   "vaporizers all-in-one vaporizers (20)",
    "infused-buds flower (11)",
-   "infused-bud flower (9)",
-   "pre-rolls packs pre-rolls (6)"
+   "infused-bud flower (9)"
   ],
   "declaredTotal": 514,
   "flower": 423,
@@ -6579,12 +6652,12 @@
   "pagesAsked": 5,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 37,
-  "productsSeen": 597,
+  "productsSeen": 622,
   "rejected": {
-   "category-not-flower": 7,
+   "category-not-flower": 8,
    "flower-no-size": 1,
-   "sameStrainAnotherSize": 109,
-   "title-not-flower": 57
+   "sameStrainAnotherSize": 107,
+   "title-not-flower": 83
   },
   "scrollRounds": 1,
   "settled": true,
@@ -6692,7 +6765,7 @@
  "OCM-RETL-25-000269": {
   "ageGate": true,
   "categories": [
-   "flower whole flower whole flower (114)",
+   "flower whole flower whole flower (115)",
    "flower whole flower big nugs (33)",
    "flower whole flower smalls (9)",
    "flower dime bag dime bag (6)",
@@ -6701,17 +6774,17 @@
    "flower hash infused preground hash infus (1)",
    "flower dub bag dub bag (1)"
   ],
-  "declaredTotal": 174,
-  "flower": 166,
+  "declaredTotal": 175,
+  "flower": 167,
   "landedOn": "https://terminal420.com/rosedale/menu/flower-8619",
   "licence": "OCM-RETL-25-000269",
   "menuLink": "found",
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 173,
+  "pagedQueryProducts": 174,
   "pagingRefusedByRobots": "web-ui-prime.sweedpos.com",
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 25,
-  "productsSeen": 174,
+  "productsSeen": 175,
   "rejected": {
    "category-not-flower": 5,
    "sameStrainAnotherSize": 3
@@ -6725,39 +6798,39 @@
  "OCM-RETL-25-000270": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack (100)",
-   "flower pre-pack pre-pack hybrid (25)",
-   "flower pre-pack pre-pack sativa (16)",
-   "edible gummy gummy hybrid (10)",
-   "preroll infused infused sativa (10)",
-   "preroll flower flower indica (9)",
-   "flower pre-pack pre-pack indica (9)",
-   "preroll flower flower hybrid (8)"
+   "flower pre-pack (200)",
+   "edible gummy (56)",
+   "edible (48)",
+   "edible gummy gummy indica (35)",
+   "flower pre-pack pre-pack hybrid (32)",
+   "edible gummy gummy hybrid (28)",
+   "flower pre-pack pre-pack sativa (23)",
+   "edible gummy gummy sativa (18)"
   ],
-  "declaredTotal": 44,
-  "flower": 44,
+  "declaredTotal": 43,
+  "flower": 43,
   "landedOn": "https://www.lefloracannabis.com/collection/flower",
   "licence": "OCM-RETL-25-000270",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 44,
-  "pagedTo": 44,
+  "pagedQueryProducts": 43,
+  "pagedTo": 43,
   "pagesAsked": 2,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 84,
-  "productsSeen": 267,
+  "payloads": 88,
+  "productsSeen": 635,
   "rejected": {
-   "category-not-flower": 69,
+   "category-not-flower": 229,
    "no-category": 8,
-   "sameStrainAnotherSize": 105,
-   "title-not-flower": 41
+   "sameStrainAnotherSize": 224,
+   "title-not-flower": 131
   },
   "rejectedShape": {
    "no-category": "active,adjustment,amount,brands,cart,categories,currentFlag,customInjectionDate,description,discountNumericType,discountRules,displayImageOnly,displayOrder,displayTitle,groups,groupsRequired,id,imageUrl,method,msoDiscoun"
   },
-  "scrollRounds": 1,
-  "searchHitProducts": 147,
+  "scrollRounds": 2,
+  "searchHitProducts": 277,
   "settled": true,
   "shop": "Statis NY Holdings LLC",
   "status": "ok",
@@ -6767,12 +6840,12 @@
   "ageGate": true,
   "categories": [
    "flower (22)",
-   "whole-flower flower (15)",
+   "whole-flower flower (16)",
    "grinders accessories (3)",
    "infused-bud flower (2)"
   ],
-  "declaredTotal": 39,
-  "flower": 37,
+  "declaredTotal": 40,
+  "flower": 38,
   "landedOn": "https://www.plantologistcannabis.com/stores/the-plantologist/products/flower",
   "licence": "OCM-RETL-25-000275",
   "menuLink": "found",
@@ -6780,10 +6853,10 @@
    "Close Login Nudge"
   ],
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 39,
+  "pagedQueryProducts": 40,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 42,
-  "productsSeen": 42,
+  "productsSeen": 43,
   "rejected": {
    "category-not-flower": 3,
    "title-not-flower": 2
@@ -6931,7 +7004,7 @@
   "pagedTo": 114,
   "pagesAsked": 12,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 29,
+  "payloads": 32,
   "productsSeen": 268,
   "rejected": {
    "category-not-flower": 30,
@@ -6980,7 +7053,7 @@
   "offersDismissed": [
    "Close"
   ],
-  "payloads": 4,
+  "payloads": 5,
   "productsSeen": 0,
   "rejected": {},
   "shop": "Mindset Cannabis Shop",
@@ -6990,8 +7063,8 @@
  "OCM-RETL-25-000298": {
   "categories": [
    "flower (54)",
-   "infused-bud flower (2)",
-   "small-buds flower (2)"
+   "small-buds flower (2)",
+   "infused-bud flower (2)"
   ],
   "declaredTotal": 33,
   "flower": 28,
@@ -7049,7 +7122,7 @@
   "pagedTo": 66,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 36,
+  "payloads": 34,
   "productsSeen": 66,
   "rejected": {
    "title-not-flower": 15
@@ -7063,8 +7136,8 @@
  "OCM-RETL-25-000308": {
   "categories": [
    "flower (124)",
-   "pre-rolls (27)",
-   "beverages (3)"
+   "pre-rolls (24)",
+   "beverages (6)"
   ],
   "declaredTotal": 57,
   "flower": 44,
@@ -7080,9 +7153,9 @@
   "payloads": 23,
   "productsSeen": 154,
   "rejected": {
-   "category-not-flower": 3,
+   "category-not-flower": 6,
    "sameStrainAnotherSize": 49,
-   "title-not-flower": 58
+   "title-not-flower": 55
   },
   "scrollRounds": 1,
   "searchHitProducts": 97,
@@ -7093,35 +7166,35 @@
  },
  "OCM-RETL-25-000313": {
   "categories": [
-   "flower flower (50)",
-   "flower none (5)",
+   "flower flower (24)",
+   "flower none (3)",
    "vaporizers 510_cartridge (2)",
    "pre_rolls pre_roll (2)",
    "pre_rolls infused_preroll (2)",
+   "accessories lighter (1)",
    "pre_rolls infused_pre_roll_pack (1)",
-   "edibles beverage (1)",
-   "accessories lighter (1)"
+   "edibles beverage (1)"
   ],
-  "declaredTotal": 27,
-  "flower": 24,
+  "declaredTotal": 26,
+  "flower": 26,
   "landedOn": "https://dazed.fun/categories/flower/?category=flower",
   "licence": "OCM-RETL-25-000313",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 24,
-  "pagedTo": 24,
-  "pagesAsked": 4,
-  "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 34,
-  "productsSeen": 69,
+  "pagedQueryProducts": 26,
+  "pagedTo": 26,
+  "pagesAsked": 1,
+  "pagingStoppedBecause": "read-everything-declared",
+  "payloads": 32,
+  "productsSeen": 41,
   "rejected": {
-   "category-not-flower": 6,
-   "sameStrainAnotherSize": 31,
-   "title-not-flower": 8
+   "category-not-flower": 5,
+   "sameStrainAnotherSize": 1,
+   "title-not-flower": 9
   },
   "scrollRounds": 1,
-  "searchHitProducts": 69,
+  "searchHitProducts": 41,
   "settled": true,
   "shop": "Jojo Show LLC",
   "status": "ok",
@@ -7134,7 +7207,7 @@
   "landedOn": "https://www.happybudsbk.com/collections",
   "licence": "OCM-RETL-25-000317",
   "menuLink": "found",
-  "payloads": 12,
+  "payloads": 13,
   "productsSeen": 0,
   "rejected": {},
   "scrollRounds": 1,
@@ -7145,14 +7218,14 @@
  },
  "OCM-RETL-25-000319": {
   "categories": [
-   "flower (126)",
+   "flower (125)",
    "whole-flower flower (17)",
    "premium flower (7)",
    "infused-buds flower (5)",
    "small-buds flower (2)"
   ],
-  "declaredTotal": 157,
-  "flower": 145,
+  "declaredTotal": 156,
+  "flower": 144,
   "landedOn": "https://dankley.com/stores/dankley-manhattan/products/flower",
   "licence": "OCM-RETL-25-000319",
   "menuLink": "found",
@@ -7161,12 +7234,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 157,
-  "pagedTo": 157,
+  "pagedQueryProducts": 156,
+  "pagedTo": 156,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 24,
-  "productsSeen": 157,
+  "productsSeen": 156,
   "rejected": {
    "sameStrainAnotherSize": 2,
    "title-not-flower": 10
@@ -7180,14 +7253,14 @@
  "OCM-RETL-25-000321": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack (72)",
+   "flower pre-pack (108)",
    "flower pre-pack pre-pack indica (24)",
    "flower pre-pack pre-pack hybrid (19)",
    "flower pre-pack pre-pack sativa (18)",
+   "flower infused (12)",
    "cbd edible edible cbd (12)",
-   "pill other other sativa (12)",
    "topical balm balm (10)",
-   "flower infused (8)"
+   "merch other other (8)"
   ],
   "declaredTotal": 63,
   "flower": 59,
@@ -7201,14 +7274,14 @@
   "pagesAsked": 3,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 39,
-  "productsSeen": 316,
+  "productsSeen": 344,
   "rejected": {
-   "category-not-flower": 112,
-   "sameStrainAnotherSize": 77,
-   "title-not-flower": 68
+   "category-not-flower": 102,
+   "sameStrainAnotherSize": 113,
+   "title-not-flower": 70
   },
   "scrollRounds": 1,
-  "searchHitProducts": 236,
+  "searchHitProducts": 224,
   "settled": true,
   "shop": "AT THE FACTORY",
   "status": "ok",
@@ -7218,9 +7291,9 @@
   "ageGate": true,
   "categories": [
    "vapes oil for vaporization (287)",
-   "flower cannabis flower products (196)",
+   "flower cannabis flower products (195)",
    "concentrates cannabis flower products (165)",
-   "edibles gel-based foods (140)",
+   "edibles gel-based foods (139)",
    "pre-rolled flower cannabis flower produc (113)",
    "concentrates wax or shatter (36)",
    "accessories rolling papers (20)",
@@ -7228,7 +7301,7 @@
   ],
   "choseStore": "Brooklyn",
   "choseStoreBy": "Brooklyn",
-  "flower": 167,
+  "flower": 166,
   "landedOn": "https://kushmart.com/location/brooklyn-ny/shop",
   "licence": "OCM-RETL-25-000322",
   "menuLink": "found",
@@ -7237,15 +7310,15 @@
    "Not now"
   ],
   "pagedQueryIsPageable": false,
-  "pagedQueryProducts": 1065,
+  "pagedQueryProducts": 1063,
   "pagingStoppedBecause": "no-page-in-request",
-  "payloads": 28,
-  "productsSeen": 1065,
+  "payloads": 26,
+  "productsSeen": 1063,
   "rejected": {
    "category-not-flower": 118,
    "flower-no-size": 1,
    "sameStrainAnotherSize": 4,
-   "title-not-flower": 775
+   "title-not-flower": 774
   },
   "scrollRounds": 1,
   "settled": true,
@@ -7319,7 +7392,7 @@
  "OCM-RETL-25-000339": {
   "ageGate": true,
   "categories": [
-   "flower whole flower whole flower (241)",
+   "flower whole flower whole flower (239)",
    "flower small batch whole flower (121)",
    "flower infused ground flower ground flow (16)",
    "edibles live resin gummies gummies (13)",
@@ -7328,8 +7401,8 @@
    "vaporizers live rosin disposable disposa (11)",
    "vaporizers thc pod pod system (11)"
   ],
-  "declaredTotal": 189,
-  "flower": 158,
+  "declaredTotal": 188,
+  "flower": 157,
   "landedOn": "https://shop.thereservenewyork.com/thereserve/menu/flower-9522",
   "licence": "OCM-RETL-25-000339",
   "menuLink": "found",
@@ -7339,15 +7412,15 @@
   ],
   "pagedFrom": 23,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 181,
-  "pagedTo": 181,
+  "pagedQueryProducts": 180,
+  "pagedTo": 180,
   "pagesAsked": 16,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 54,
-  "productsSeen": 526,
+  "productsSeen": 524,
   "rejected": {
    "category-not-flower": 159,
-   "sameStrainAnotherSize": 202,
+   "sameStrainAnotherSize": 201,
    "title-not-flower": 7
   },
   "scrollRounds": 1,
@@ -7490,17 +7563,15 @@
  },
  "OCM-RETL-25-000379": {
   "categories": [
-   "flower flower (96)",
+   "flower flower (81)",
    "flower smalls (20)",
-   "flower infused (16)",
-   "edibles candies edibles (7)",
-   "flower whole (7)",
-   "flower indoor (4)",
-   "vaporizers disposables vaporizers (3)",
-   "edibles chocolate edibles (2)"
+   "vaporizers disposables vaporizers (14)",
+   "flower infused (14)",
+   "flower whole (6)",
+   "edibles drinks edibles (5)",
+   "indica flower flower indica (4)",
+   "hybrid flower flower hybrid (4)"
   ],
-  "choseStore": "755 Forest Ave, Staten Island, NY 10310",
-  "choseStoreBy": "10310",
   "declaredTotal": 71,
   "flower": 64,
   "landedOn": "https://flynnstoned.com/categories/flower/?category=flower",
@@ -7510,20 +7581,31 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 71,
   "pagedTo": 71,
-  "pagesAsked": 7,
+  "pagesAsked": 6,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 46,
-  "productsSeen": 181,
+  "payloads": 44,
+  "productsSeen": 178,
   "rejected": {
-   "category-not-flower": 38,
-   "sameStrainAnotherSize": 73,
-   "title-not-flower": 6
+   "category-not-flower": 53,
+   "sameStrainAnotherSize": 60,
+   "title-not-flower": 1
   },
   "scrollRounds": 1,
-  "searchHitProducts": 168,
+  "searchHitProducts": 148,
   "settled": true,
   "shop": "GEORGIA HEIGHTS, LLC",
   "status": "ok",
+  "storeForkOptions": [
+   "Pickup",
+   "Delivery",
+   "Open",
+   "Use my current location",
+   "206 8th Ave, New York, NY 10011",
+   "(646) 376-7777",
+   "Shop Rec",
+   "6850 Main St, Buffalo, NY 14221"
+  ],
+  "storeForkRefused": "no-match",
   "usedKnownEndpoint": false
  },
  "OCM-RETL-25-000383": {
@@ -7614,7 +7696,7 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 73,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 22,
+  "payloads": 21,
   "productsSeen": 97,
   "rejected": {
    "sameStrainAnotherSize": 19,
@@ -7629,30 +7711,30 @@
  "OCM-RETL-25-000416": {
   "ageGate": true,
   "categories": [
-   "flower (247)",
-   "flower full bud (77)",
+   "flower (241)",
+   "flower full bud (73)",
    "flower big buds full bud (16)",
    "flower pre-ground (9)",
-   "edibles beverage (8)",
-   "preroll (5)",
-   "vaporizers aio (5)",
-   "flower infused flower (5)"
+   "flower infused flower (5)",
+   "flower small buds (4)",
+   "flower moon rocks infused flower (4)",
+   "flower popcorn (3)"
   ],
   "choseFulfilment": "ORDER PICKUP",
-  "declaredTotal": 364,
-  "flower": 312,
+  "declaredTotal": 363,
+  "flower": 311,
   "landedOn": "https://esh.us/shop/rosedale-ny/menu/flower-8861",
   "licence": "OCM-RETL-25-000416",
   "menuLink": "found",
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 340,
+  "pagedQueryProducts": 339,
   "pagingRefusedByRobots": "web-ui-prime.sweedpos.com",
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 50,
-  "productsSeen": 404,
+  "payloads": 34,
+  "productsSeen": 363,
   "rejected": {
-   "category-not-flower": 49,
-   "sameStrainAnotherSize": 36,
+   "category-not-flower": 19,
+   "sameStrainAnotherSize": 26,
    "title-not-flower": 7
   },
   "scrollRounds": 1,
@@ -7685,7 +7767,7 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 45,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 25,
+  "payloads": 26,
   "productsSeen": 217,
   "rejected": {
    "category-not-flower": 131,
@@ -7725,25 +7807,25 @@
  },
  "OCM-RETL-25-000430": {
   "categories": [
-   "flower 3.5g (64)",
+   "flower 3.5g (62)",
    "flower 28g (18)",
    "flower 14g (18)",
-   "flower flower (8)",
+   "flower flower (10)",
    "flower moon rocks (6)",
    "flower 0.7g dime bag (4)",
    "flower flower 5g (4)",
    "flower 7g infused ground flower (4)"
   ],
   "declaredTotal": 76,
-  "flower": 68,
+  "flower": 69,
   "landedOn": "https://primetimecannabis.dispensary.shop/rec/search?category=Flower&title=Flower&page=4",
   "licence": "OCM-RETL-25-000430",
   "menuLink": "found",
   "pagedQueryProducts": 56,
-  "payloads": 9,
+  "payloads": 10,
   "productsSeen": 132,
   "rejected": {
-   "sameStrainAnotherSize": 52,
+   "sameStrainAnotherSize": 51,
    "title-not-flower": 12
   },
   "repeatedTerpenePanelDropped": 114,
@@ -7820,14 +7902,14 @@
  },
  "OCM-RETL-25-000450": {
   "categories": [
-   "flower (126)",
+   "flower (125)",
    "whole-flower flower (17)",
    "premium flower (7)",
    "infused-buds flower (5)",
    "small-buds flower (2)"
   ],
-  "declaredTotal": 157,
-  "flower": 145,
+  "declaredTotal": 156,
+  "flower": 144,
   "landedOn": "https://dankley.com/stores/dankley-manhattan/products/flower",
   "licence": "OCM-RETL-25-000450",
   "menuLink": "found",
@@ -7836,12 +7918,12 @@
   ],
   "pagedFrom": 100,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 157,
-  "pagedTo": 157,
+  "pagedQueryProducts": 156,
+  "pagedTo": 156,
   "pagesAsked": 1,
   "pagingStoppedBecause": "read-everything-declared",
   "payloads": 25,
-  "productsSeen": 157,
+  "productsSeen": 156,
   "rejected": {
    "sameStrainAnotherSize": 2,
    "title-not-flower": 10
@@ -7854,14 +7936,14 @@
  },
  "OCM-RETL-25-000456": {
   "categories": [
-   "flower flower (161)",
-   "flower infused (30)",
-   "flower indoor (9)",
-   "flower premium (9)",
-   "vaporizers disposables vaporizers (5)",
-   "flower whole (5)",
-   "vaporizers cartridges vaporizers (3)",
-   "pre_rolls infused pre_rolls (2)"
+   "flower flower (105)",
+   "flower infused (17)",
+   "vaporizers disposables vaporizers (12)",
+   "edibles drinks edibles (6)",
+   "flower indoor (6)",
+   "pre_rolls infused_packs pre_rolls (5)",
+   "flower premium (4)",
+   "topicals balms topicals (3)"
   ],
   "choseStore": "FlynnStoned: NYC Hell's Kitchen, 599 10th Ave",
   "choseStoreBy": "known-endpoint-cookie",
@@ -7875,16 +7957,16 @@
   "pagedQueryIsPageable": true,
   "pagedQueryProducts": 120,
   "pagedTo": 120,
-  "pagesAsked": 10,
+  "pagesAsked": 5,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 32,
-  "productsSeen": 228,
+  "payloads": 31,
+  "productsSeen": 167,
   "rejected": {
-   "category-not-flower": 40,
-   "sameStrainAnotherSize": 84
+   "category-not-flower": 46,
+   "sameStrainAnotherSize": 17
   },
   "scrollRounds": 1,
-  "searchHitProducts": 218,
+  "searchHitProducts": 138,
   "settled": true,
   "shop": "Green Rise Inc.",
   "status": "ok",
@@ -7958,18 +8040,18 @@
  "OCM-RETL-26-000477": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack pre-pack (191)",
+   "flower pre-pack pre-pack (207)",
    "flower pre-pack (190)",
-   "flower pre-pack pre-pack hybrid (167)",
-   "flower pre-pack pre-pack sativa (65)",
-   "flower pre-pack pre-pack indica (62)",
+   "flower pre-pack pre-pack hybrid (159)",
+   "flower pre-pack pre-pack indica (61)",
+   "flower pre-pack pre-pack sativa (57)",
    "tincture other other (24)",
    "beverage other other (20)",
    "cartridge all-in-one all-in-one (14)"
   ],
   "choseFulfilment": "SHOP PICKUP",
-  "declaredTotal": 273,
-  "flower": 230,
+  "declaredTotal": 271,
+  "flower": 220,
   "landedOn": "https://www.kingsofbud.com/collection/flower",
   "licence": "OCM-RETL-26-000477",
   "menuLink": "found",
@@ -7978,23 +8060,23 @@
   ],
   "pagedFrom": 8,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 257,
-  "pagedTo": 257,
+  "pagedQueryProducts": 246,
+  "pagedTo": 246,
   "pagesAsked": 68,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 120,
-  "productsSeen": 922,
+  "payloads": 113,
+  "productsSeen": 920,
   "rejected": {
    "category-not-flower": 76,
    "no-category": 22,
-   "sameStrainAnotherSize": 475,
-   "title-not-flower": 119
+   "sameStrainAnotherSize": 474,
+   "title-not-flower": 128
   },
   "rejectedShape": {
    "no-category": "active,adjustment,amount,brands,cart,categories,currentFlag,customInjectionDate,description,discountNumericType,discountRules,displayImageOnly,displayOrder,displayTitle,groups,groupsRequired,id,imageUrl,method,msoDiscoun"
   },
   "scrollRounds": 2,
-  "searchHitProducts": 692,
+  "searchHitProducts": 690,
   "settled": true,
   "shop": "HIGH CLASS CONVENIENCE CORPORATION",
   "status": "ok",
@@ -8043,7 +8125,7 @@
   "pagedQueryProducts": 34,
   "pagingRefusedByRobots": "web-ui-prime.sweedpos.com",
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 1285,
+  "payloads": 1491,
   "productsSeen": 34,
   "rejected": {
    "category-not-flower": 1,
@@ -8056,44 +8138,14 @@
   "usedKnownEndpoint": true
  },
  "OCM-RETL-26-000489": {
-  "ageGate": true,
-  "categories": [
-   "1056bb3fda135138 flower hybrid hybrid (59)",
-   "1056bb3fda135138 flower sativa sativa (55)",
-   "1056bb3fda135138 flower indica indica (41)",
-   "1056bb3fda135138 flower sativa hybrid sa (16)",
-   "1056bb3fda135138 flower indica hybrid in (13)",
-   "1056bb3fda135138 flower flower flower (2)"
-  ],
-  "flower": 168,
-  "foundMenuByGuess": true,
-  "guessedMenuPaths": [
-   "/menu/flower",
-   "/menu"
-  ],
-  "landedOn": "https://kushieny.com/menu/categories/flower",
-  "licence": "OCM-RETL-26-000489",
-  "menuLink": "found",
-  "offersDismissed": [
-   "Close Modal"
-  ],
-  "pagedFrom": 186,
-  "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 186,
-  "pagedTo": 186,
-  "pagesAsked": 1,
-  "pagingStoppedBecause": "answer-had-no-products",
-  "payloads": 23,
-  "productsSeen": 186,
-  "rejected": {
-   "sameStrainAnotherSize": 9,
-   "title-not-flower": 9
+  "afterRun": {
+   "before": "robots-disallowed"
   },
-  "scrollRounds": 10,
-  "settled": true,
+  "licence": "OCM-RETL-26-000489",
+  "menuLink": "robots-disallowed",
+  "robots": "robots-unavailable-520",
   "shop": "Kushie",
-  "status": "ok",
-  "usedKnownEndpoint": true
+  "status": "robots-disallowed"
  },
  "OCM-RETL-26-000492": {
   "ageGate": true,
@@ -8101,8 +8153,8 @@
    "flower pre-pack (60)",
    "flower infused (15)",
    "edible chew chew indica (11)",
-   "beverage other other hybrid (8)",
    "cartridge all-in-one all-in-one hybrid (8)",
+   "beverage other other hybrid (8)",
    "topical balm balm hybrid (7)",
    "edible chew chew sativa (7)",
    "cartridge 510 thread 510 thread sativa (6)"
@@ -8132,9 +8184,9 @@
  },
  "OCM-RETL-26-000497": {
   "categories": [
-   "flower (255)",
-   "accessories (24)",
-   "pre-rolls (12)",
+   "flower (265)",
+   "accessories (32)",
+   "pre-rolls (14)",
    "edible (5)",
    "infused pre-rolls (4)",
    "vapes (3)",
@@ -8151,15 +8203,15 @@
   "pagedTo": 120,
   "pagesAsked": 12,
   "pagingStoppedBecause": "read-everything-declared",
-  "payloads": 35,
-  "productsSeen": 305,
+  "payloads": 36,
+  "productsSeen": 325,
   "rejected": {
-   "category-not-flower": 32,
-   "sameStrainAnotherSize": 118,
-   "title-not-flower": 51
+   "category-not-flower": 40,
+   "sameStrainAnotherSize": 125,
+   "title-not-flower": 56
   },
   "scrollRounds": 1,
-  "searchHitProducts": 160,
+  "searchHitProducts": 180,
   "settled": true,
   "shop": "BASHIRA INTERNATIONAL CORPORATION",
   "status": "ok",
@@ -8204,15 +8256,15 @@
   "categories": [
    "flower pre-pack (200)",
    "flower pre-pack pre-pack (42)",
-   "flower pre-pack pre-pack hybrid (26)",
-   "preroll infused infused (18)",
+   "preroll infused infused (24)",
+   "flower pre-pack pre-pack hybrid (24)",
+   "flower pre-pack pre-pack indica (18)",
    "edible gummy gummy (16)",
-   "flower pre-pack pre-pack sativa (16)",
-   "flower pre-pack pre-pack indica (16)",
-   "cartridge 510 thread 510 thread sativa (11)"
+   "beverage other other hybrid (16)",
+   "flower pre-pack pre-pack sativa (16)"
   ],
   "declaredTotal": 55,
-  "flower": 47,
+  "flower": 48,
   "landedOn": "https://www.herbalzbyjs.com/collection/flower",
   "licence": "OCM-RETL-26-000501",
   "menuLink": "found",
@@ -8222,16 +8274,16 @@
   "pagedTo": 51,
   "pagesAsked": 6,
   "pagingStoppedBecause": "ran-out-of-pages",
-  "payloads": 39,
-  "productsSeen": 419,
+  "payloads": 46,
+  "productsSeen": 458,
   "rejected": {
-   "category-not-flower": 89,
-   "flower-no-size": 64,
-   "sameStrainAnotherSize": 193,
-   "title-not-flower": 26
+   "category-not-flower": 125,
+   "flower-no-size": 62,
+   "sameStrainAnotherSize": 194,
+   "title-not-flower": 29
   },
   "scrollRounds": 2,
-  "searchHitProducts": 219,
+  "searchHitProducts": 258,
   "settled": true,
   "shop": "Melyne, Inc",
   "status": "ok",
@@ -8241,31 +8293,31 @@
   "ageGate": true,
   "categories": [
    "flower whole buds whole buds flower (171)",
-   "pre rolls pack pack pre_rolls (132)",
-   "vaporizers all in one all in one vaporiz (132)",
-   "pre rolls single (infused) single (infus (116)",
+   "vaporizers all in one all in one vaporiz (133)",
+   "pre rolls pack pack pre_rolls (129)",
+   "pre rolls single (infused) single (infus (117)",
    "pre rolls single single pre_rolls (104)",
    "edibles gummies gummies edibles (103)",
    "pre rolls pack (infused) pack (infused)  (87)",
    "vaporizers 510 cart 510 cart vaporizers (44)"
   ],
-  "declaredTotal": 879,
+  "declaredTotal": 878,
   "flower": 120,
   "landedOn": "https://flowerhilldispensary.com/menu/flower",
   "licence": "OCM-RETL-26-000504",
   "menuLink": "found",
-  "pagedFrom": 629,
+  "pagedFrom": 628,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 629,
-  "pagedTo": 629,
+  "pagedQueryProducts": 628,
+  "pagedTo": 628,
   "pagesAsked": 1,
   "pagingStoppedBecause": "answer-had-no-products",
   "payloads": 18,
-  "productsSeen": 1203,
+  "productsSeen": 1202,
   "rejected": {
-   "category-not-flower": 551,
+   "category-not-flower": 549,
    "sameStrainAnotherSize": 61,
-   "title-not-flower": 471
+   "title-not-flower": 472
   },
   "scrollRounds": 1,
   "settled": true,
@@ -8276,48 +8328,48 @@
  "OCM-RETL-26-000507": {
   "ageGate": true,
   "categories": [
-   "flower pre-pack pre-pack hybrid (260)",
-   "flower pre-pack pre-pack indica (147)",
-   "flower pre-pack pre-pack sativa (111)",
    "flower pre-pack (85)",
-   "flower pre-pack pre-pack s/i (50)",
-   "flower pre-pack pre-pack i/s (48)",
-   "flower pre-pack pre-pack (23)",
-   "flower pre-ground (15)"
+   "flower pre-pack pre-pack hybrid (77)",
+   "flower pre-pack pre-pack indica (46)",
+   "flower pre-pack pre-pack sativa (30)",
+   "flower pre-ground (15)",
+   "flower pre-pack pre-pack s/i (15)",
+   "merch rolling papers rolling papers (9)",
+   "preroll flower flower hybrid (8)"
   ],
   "declaredTotal": 489,
   "firstAttempt": {
-   "flower": 143,
+   "flower": 144,
    "menuLink": "found",
-   "productsSeen": 652,
+   "productsSeen": 618,
    "status": "ok"
   },
-  "flower": 428,
+  "flower": 144,
   "landedOn": "https://nirvana-springs-prod-theta.treezecomm.app/collection/flower",
   "licence": "OCM-RETL-26-000507",
   "menuLink": "found",
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 484,
-  "pagedTo": 484,
-  "pagesAsked": 34,
+  "pagedQueryProducts": 136,
+  "pagedTo": 136,
+  "pagesAsked": 7,
   "pagingIgnored": true,
   "pagingStoppedBecause": "same-products-again",
-  "payloads": 66,
-  "productsSeen": 1074,
+  "payloads": 39,
+  "productsSeen": 566,
   "rejected": {
-   "category-not-flower": 114,
-   "flower-no-size": 9,
-   "no-category": 82,
-   "sameStrainAnotherSize": 300,
-   "title-not-flower": 141
+   "category-not-flower": 92,
+   "flower-no-size": 4,
+   "no-category": 84,
+   "sameStrainAnotherSize": 140,
+   "title-not-flower": 122
   },
   "rejectedShape": {
    "no-category": "active,adjustment,amount,brands,cart,categories,currentFlag,customInjectionDate,description,discountNumericType,discountRules,displayImageOnly,displayOrder,displayTitle,groups,groupsRequired,id,imageUrl,method,msoDiscoun"
   },
   "retried": true,
   "scrollRounds": 1,
-  "searchHitProducts": 876,
+  "searchHitProducts": 366,
   "settled": true,
   "shop": "Nirvana Springs, LLC",
   "status": "ok",
@@ -8333,7 +8385,7 @@
   "offersDismissed": [
    "Decline"
   ],
-  "payloads": 5,
+  "payloads": 10,
   "productsSeen": 0,
   "rejected": {},
   "scrollRounds": 1,
@@ -8344,15 +8396,15 @@
  },
  "OCM-RETL-26-000510": {
   "categories": [
-   "flower whole_flower (38)",
+   "flower whole_flower (34)",
    "flower default (12)",
    "flower bulk_flower (4)",
    "flower premium (2)"
   ],
   "choseStore": "807 Greenwich Street, Manhattan, NY 10014",
   "choseStoreBy": "10014",
-  "declaredTotal": 28,
-  "flower": 27,
+  "declaredTotal": 26,
+  "flower": 25,
   "landedOn": "https://dagmarcannabis.com/categories/flower/?category=flower",
   "licence": "OCM-RETL-26-000510",
   "menuLink": "found",
@@ -8361,17 +8413,17 @@
   ],
   "pagedFrom": 20,
   "pagedQueryIsPageable": true,
-  "pagedQueryProducts": 27,
-  "pagedTo": 27,
+  "pagedQueryProducts": 25,
+  "pagedTo": 25,
   "pagesAsked": 4,
   "pagingStoppedBecause": "ran-out-of-pages",
   "payloads": 16,
-  "productsSeen": 56,
+  "productsSeen": 52,
   "rejected": {
-   "sameStrainAnotherSize": 29
+   "sameStrainAnotherSize": 27
   },
   "scrollRounds": 1,
-  "searchHitProducts": 56,
+  "searchHitProducts": 52,
   "settled": true,
   "shop": "Upstate State Collective LLC",
   "status": "ok",
@@ -8478,9 +8530,9 @@
    "flower pre-pack pre-pack sativa (106)",
    "flower infused infused (22)",
    "beverage other other hybrid (16)",
-   "flower infused infused indica (13)",
-   "cartridge all-in-one all-in-one sativa (12)",
-   "preroll flower flower sativa (12)"
+   "edible gummy gummy hybrid (14)",
+   "edible chew chew hybrid (14)",
+   "flower infused infused indica (13)"
   ],
   "choseFulfilment": "SHOP PICKUP",
   "declaredTotal": 221,
