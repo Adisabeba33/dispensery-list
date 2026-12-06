@@ -129,7 +129,7 @@
     "errors": 0
   },
   "https://mcpikefarms.com": {
-    "errors": 0
+    "errors": 1
   },
   "https://battenkillbuds.com": {
     "errors": 0
@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 37,
-    "blockedUntil": "2026-12-05T19:08:45.389610+00:00"
+    "errors": 38,
+    "blockedUntil": "2026-12-07T18:52:52.207693+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 40,
-    "blockedUntil": "2026-12-05T19:07:08.788209+00:00"
+    "errors": 41,
+    "blockedUntil": "2026-12-07T18:51:17.707010+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 40,
-    "blockedUntil": "2026-12-05T19:07:19.404053+00:00"
+    "errors": 41,
+    "blockedUntil": "2026-12-07T18:51:26.246858+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
