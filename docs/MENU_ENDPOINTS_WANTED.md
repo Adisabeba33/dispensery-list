@@ -35,7 +35,7 @@
 |---|---|---|---|
 | Proud New York Cannabis LLC | ASTORIA | https://proudnewyork.com | страница вернула ноль товаров |
 | Weed Mart By New Metro | Bayside | https://newmetro.club | стена на странице меню (cloudflare-challenge) — **не трогать** |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | товары есть (144), цветка нет |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | товары есть (129), цветка нет |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
@@ -43,7 +43,7 @@
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
-| Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
+| Ava Flower Co | New York | https://www.avaflowerco.com | страница не открылась |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
@@ -56,7 +56,7 @@
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| JUST A LITTLE HIGHER MURRAY HILL | 4 | 107 | https://justalittlehigher.com |
+| JUST A LITTLE HIGHER MURRAY HILL | 3 | 100 | https://justalittlehigher.com |
 | OZ Dispensary | 87 | 140 | https://ozdispensary.com/ |
 | Puro vita enterprises inc. | 90 | 101 | https://purovita.com |
 
@@ -68,8 +68,8 @@
 - **6** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
-  - Kushie — Forest Hills, https://kushieny.com
   - CannaBees — Maspeth, https://cannabeesdispensary.com
+  - Good Company — New York, https://goodcompanyshop.com
   - 581 Realty CRD LLC — Springfield Gardens, https://cannabisonconduit.com
   - Green Land Retail LLC — Staten Island, https://greenlandny.com
 
