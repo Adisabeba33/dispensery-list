@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -9668,6 +9668,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/22186.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/22400.pdf": {
+   "lab": "ACT",
+   "sampled": "2026-02-02",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "da110d545bc980dd44e96032a016d15e7836b6bb42a8be9cf9b55ae261a22e4e",
+   "docType": "lab-coa",
+   "sampleId": "SNYGTINY0202-PFCU-0023432",
+   "batchTag": "20251215SD-FRY28-1",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "ACT",
+    "name": "Sour Diesel",
+    "matrix": "flower",
+    "licence": null,
+    "thc": null,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.048,
+     "PINENE_BETA": 0.1,
+     "BISABOLOL": 0.089,
+     "CARYOPHYLLENE": 0.554,
+     "FARNESENE": 0.028,
+     "HUMULENE": 0.219,
+     "LIMONENE": 0.71,
+     "LINALOOL": 0.084,
+     "MYRCENE": 0.229,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.015
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/22400.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/22471.pdf": {
@@ -31063,6 +31101,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/35741.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/35751.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-07-15",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "58b521ba9c400462bad4a4ba57b53276ada3a0eb075d7b39c4d7472c4b80f932",
+   "docType": "lab-coa",
+   "sampleId": "20260715-HMOF-001",
+   "batchTag": "MM0224",
+   "lotNumber": "MM0224",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Super Jack | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 28.43,
+    "totalTerpenes": 0.89,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.14,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.0,
+     "LIMONENE": 0.17,
+     "LINALOOL": 0.18,
+     "MYRCENE": 0.34,
+     "OCIMENE": 0.07,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/35751.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/35784.pdf": {
    "lab": "Kaycha",
    "sampled": "2026-05-22",
@@ -44853,6 +44929,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39263.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/39264.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-09-16",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "eae77e8709c4a04eeeadb167caef35cf5083761eaa0d1d95b4a425f2edcc4d07",
+   "docType": "lab-coa",
+   "sampleId": "20260916-HMOF-006",
+   "batchTag": "GRA0030",
+   "lotNumber": "GRA0030",
+   "metrcTag": "1A412030000022C000003996",
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Grocery | Aisle 14g | Flower | Royal Blue | Hybrid",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 27.71,
+    "totalTerpenes": 1.22,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.39,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.11,
+     "LIMONENE": 0.32,
+     "LINALOOL": 0.21,
+     "MYRCENE": 0.11,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39264.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/39265.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-09-16",
@@ -53024,6 +53138,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41123.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/41124.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-10-14",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "133465e73dff6bfcf64d3920ca8571f51e77977f9fe8703b3944bc2e663d6515",
+   "docType": "lab-coa",
+   "sampleId": "20261014-HMOF-003",
+   "batchTag": "MM0274",
+   "lotNumber": "MM0274",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Cherry Durban Poison | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 23.69,
+    "totalTerpenes": 1.33,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.24,
+     "CARYOPHYLLENE": 0.63,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.18,
+     "LIMONENE": 0.19,
+     "LINALOOL": 0.1,
+     "MYRCENE": 0.0,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41124.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/41128.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-10-14",
@@ -53402,6 +53554,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41150.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/41151.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-10-08",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "80f7595a39597a33166c82d06e288ebbd00b4d1264e4f4f2a53644a2431313c8",
+   "docType": "lab-coa",
+   "sampleId": "20261008-HMOF-001",
+   "batchTag": "MM0270",
+   "lotNumber": "MM0270",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Ghost Train Haze | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 27.78,
+    "totalTerpenes": 0.68,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.16,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.0,
+     "LIMONENE": 0.17,
+     "LINALOOL": 0.17,
+     "MYRCENE": 0.18,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41151.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/41159.pdf": {
@@ -59848,6 +60038,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42451.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/42514.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-09-25",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "70dd77806186b7d943871dd468e0b75dd92d662b18402da7cea187e5632240f8",
+   "docType": "lab-coa",
+   "sampleId": "20260925-HBPL-003",
+   "batchTag": "FLR-35G-2609-LCG",
+   "lotNumber": "FLR-35G-2609-LCG",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "INDOOR FLOWER 3.5G - LEMON CHERRY GELTO",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000214",
+    "thc": 26.29,
+    "totalTerpenes": 2.56,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.07,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.24,
+     "FARNESENE": 0.1,
+     "HUMULENE": 0.07,
+     "LIMONENE": 0.48,
+     "LINALOOL": 0.69,
+     "MYRCENE": 0.71,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42514.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/42519.pdf": {
@@ -90854,7 +91082,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -197429,6 +197657,44 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://oldfriendscultivation.com/"
   },
+  "https://oldfriendscultivation.com/COALibrary/CTNY-261023-01-001.pdf": {
+   "lab": null,
+   "sampled": "2026-10-23",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "cd0f172753d1d479af1f1192e2bf70e634c91a1a7a811606b3671909bb3277f8",
+   "docType": "lab-coa",
+   "sampleId": "CTNY-261023-01-001",
+   "batchTag": "261026_POT",
+   "lotNumber": null,
+   "metrcTag": "1A412030000170F000000660",
+   "panel": null,
+   "documentUrl": "https://oldfriendscultivation.com/COALibrary/CTNY-261023-01-001.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://oldfriendscultivation.com/"
+  },
+  "https://oldfriendscultivation.com/COALibrary/CTNY-261023-01-002.pdf": {
+   "lab": null,
+   "sampled": "2026-10-23",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "9df0d0db966d10f1016efa69cd127b4fa9a2dc77e0f4fefbb95c3286afe286e8",
+   "docType": "lab-coa",
+   "sampleId": "CTNY-261023-01-002",
+   "batchTag": "261026_POT",
+   "lotNumber": null,
+   "metrcTag": "1A412030000170F000000661",
+   "panel": null,
+   "documentUrl": "https://oldfriendscultivation.com/COALibrary/CTNY-261023-01-002.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://oldfriendscultivation.com/"
+  },
   "https://oldfriendscultivation.com/COALibrary/X251014_0004_MB_H2O_1_8th_20963.pdf": {
    "lab": "Keystone",
    "sampled": "2025-10-14",
@@ -203703,6 +203969,16 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/494bf8_234f492eb9084f5c996e148bbd760133.pdf/18457.1.pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/494bf8_25168ead07d6450785622b7d904d8190.pdf/17992.1%20(1).pdf": {
    "lab": null,
    "sampled": null,
@@ -204173,6 +204449,16 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/494bf8_63120459daa64ab19a5fb8b0c0e62dad.pdf/COA-SNYURB1125PFCU0033960-UXTZOAPCannabisFlower28g-UXTFLW112526ZOA28G-002.pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "URLError",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/494bf8_64904ac9ded142e681960f9d813bf6ee.pdf/COA-SNYMDS1118PEIP0033646-1GMOONROCKPREROLLBLUERAZZBURST-MDSMRP111826BRB1G-002.pdf": {
    "lab": null,
    "sampled": null,
@@ -204244,6 +204530,16 @@
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
   "https://v1/ugd/494bf8_702aa780d8ea47c5970178d985cb2a85.pdf/17001.1%20(2).pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://v1/ugd/494bf8_734d2a05d9be46b78988c26ac080295b.pdf/COA-SNYURB1125PFCU0033959-UXTZOAPCannabisFlower7g-UXTFLW112526ZOA7G-002.pdf": {
    "lab": null,
    "sampled": null,
    "sampledFrom": null,
@@ -204533,6 +204829,16 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://v1/ugd/494bf8_ae7154976fae46c9bfe02c71b5d163c9.pdf/18458.1.pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://v1/ugd/494bf8_afe26726632c42f8bff1ee541f089380.pdf/17028.1.pdf": {
    "lab": null,
    "sampled": null,
@@ -204764,6 +205070,16 @@
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
   "https://v1/ugd/494bf8_d6686987c02e4a6ab1cea9e0272850ee.pdf/18011.1.pdf": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "host-stopped-for-24h",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://v1/ugd/494bf8_d6d457fa5eb24fe88b2e97d6ef94add9.pdf/COA-SNYURB1123PFCU0033833-UXTBlueDreamCannabisFlower14g-UXTFLW112026BD14G-002.pdf": {
    "lab": null,
    "sampled": null,
    "sampledFrom": null,
@@ -237558,6 +237874,25 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://www.urbanxtracts.com/_files/ugd/494bf8_234f492eb9084f5c996e148bbd760133.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "82152df4b988375a8850a93f6eba628c6c58c7bff03887d4cca7f115561d947d",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1133.4450",
+   "batchTag": null,
+   "lotNumber": "UXT-SDS-111726-SSG-1G",
+   "metrcTag": "1A41203000012C8000004644",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_234f492eb9084f5c996e148bbd760133.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://www.urbanxtracts.com/_files/ugd/494bf8_25168ead07d6450785622b7d904d8190.pdf": {
    "lab": "Metrc",
    "sampled": "2026-10-05",
@@ -238334,6 +238669,45 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://www.urbanxtracts.com/_files/ugd/494bf8_63120459daa64ab19a5fb8b0c0e62dad.pdf": {
+   "lab": "ACT",
+   "sampled": "2026-11-25",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "ba14daa74f7f058408655279beb89fd6536ad502926ea32069fa996cbe15e8a5",
+   "docType": "lab-coa",
+   "sampleId": "SNYURB1125-PFCU-0033960",
+   "batchTag": "UXT-FLW-112526-ZOA-28G",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "ACT",
+    "name": "Zoap",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000083",
+    "thc": null,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.057,
+     "PINENE_BETA": 0.062,
+     "BISABOLOL": 0.087,
+     "CARYOPHYLLENE": 0.67,
+     "FARNESENE": 0.076,
+     "HUMULENE": 0.163,
+     "LIMONENE": 0.391,
+     "LINALOOL": 0.33,
+     "MYRCENE": 0.028,
+     "OCIMENE": 0.028,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_63120459daa64ab19a5fb8b0c0e62dad.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://www.urbanxtracts.com/_files/ugd/494bf8_64904ac9ded142e681960f9d813bf6ee.pdf": {
    "lab": "ACT",
    "sampled": "2026-11-18",
@@ -238448,6 +238822,45 @@
     }
    },
    "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_687770abb9ed4a429df0c79a14c597c8.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/494bf8_734d2a05d9be46b78988c26ac080295b.pdf": {
+   "lab": "ACT",
+   "sampled": "2026-11-25",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "97e3e2fdccf3e5de6061b2219b8d4be70d593761ec6a86604b24f7323a364a03",
+   "docType": "lab-coa",
+   "sampleId": "SNYURB1125-PFCU-0033959",
+   "batchTag": "UXT-FLW-112526-ZOA-7G",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "ACT",
+    "name": "Zoap",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000083",
+    "thc": null,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.049,
+     "PINENE_BETA": 0.051,
+     "BISABOLOL": 0.071,
+     "CARYOPHYLLENE": 0.563,
+     "FARNESENE": 0.063,
+     "HUMULENE": 0.139,
+     "LIMONENE": 0.293,
+     "LINALOOL": 0.283,
+     "MYRCENE": 0.02,
+     "OCIMENE": 0.021,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_734d2a05d9be46b78988c26ac080295b.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
@@ -238840,6 +239253,25 @@
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
+  "https://www.urbanxtracts.com/_files/ugd/494bf8_ae7154976fae46c9bfe02c71b5d163c9.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "8fbce0f9a601514c45a364820b417895fb91ca107910381ac867f78f6f98feab",
+   "docType": "lab-coa",
+   "sampleId": "2611SMNY1133.4451",
+   "batchTag": null,
+   "lotNumber": "UXT-LRO-111726-SSG-3.5G",
+   "metrcTag": "1A41203000012C8000004643",
+   "panel": null,
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_ae7154976fae46c9bfe02c71b5d163c9.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
   "https://www.urbanxtracts.com/_files/ugd/494bf8_b734d64cd4bc4f8194ee6dfeabd028eb.pdf": {
    "lab": "Metrc",
    "sampled": "2026-09-29",
@@ -239087,6 +239519,45 @@
    "metrcTag": "1A41203000012C8000004032",
    "panel": null,
    "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_d6686987c02e4a6ab1cea9e0272850ee.pdf",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
+  },
+  "https://www.urbanxtracts.com/_files/ugd/494bf8_d6d457fa5eb24fe88b2e97d6ef94add9.pdf": {
+   "lab": "ACT",
+   "sampled": "2026-11-23",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "83bea62e15f8c2239c261fbb804842b9eff559ae046a7757579ec76fc0f2f56b",
+   "docType": "lab-coa",
+   "sampleId": "SNYURB1123-PFCU-0033833",
+   "batchTag": "UXT-FLW-112026-BD-14G",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "ACT",
+    "name": "Blue Dream",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000083",
+    "thc": null,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.181,
+     "PINENE_BETA": 0.088,
+     "BISABOLOL": 0.045,
+     "CARYOPHYLLENE": 0.313,
+     "FARNESENE": 0.123,
+     "HUMULENE": 0.096,
+     "LIMONENE": 0.069,
+     "LINALOOL": 0.072,
+     "MYRCENE": 0.403,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://684150d0-8f38-4e50-b511-2a2ace6a525f.filesusr.com/ugd/494bf8_d6d457fa5eb24fe88b2e97d6ef94add9.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
