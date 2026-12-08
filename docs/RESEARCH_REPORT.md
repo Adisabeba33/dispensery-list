@@ -1,42 +1,44 @@
 # Research report — NYC + Westchester dispensaries
 
-Snapshot time: **2026-11-30T23:45:00.136Z**
+Snapshot time: **2026-12-08T00:04:20.274Z**
 
 ## Result
 
-Published current-license records: **469**.
-- OPEN: **344**
-- APPROVED_NOT_OPEN: **107**
-- UNKNOWN: **18**
-- VERIFIED_OFFICIAL: **469 / 469 (100%)**
+Published current-license records: **467**.
+- OPEN: **348**
+- APPROVED_NOT_OPEN: **100**
+- UNKNOWN: **19**
+- VERIFIED_OFFICIAL: **467 / 467 (100%)**
 
 ### By county
 
 | County | Total | Open | Approved not open | Unknown |
 |---|---:|---:|---:|---:|
-| New York | 125 | 102 | 19 | 4 |
-| Kings | 116 | 89 | 25 | 2 |
-| Queens | 118 | 85 | 28 | 5 |
-| Bronx | 36 | 23 | 12 | 1 |
-| Richmond | 24 | 18 | 4 | 2 |
-| Westchester | 50 | 27 | 19 | 4 |
+| New York | 125 | 102 | 20 | 3 |
+| Kings | 116 | 89 | 23 | 4 |
+| Queens | 117 | 86 | 26 | 5 |
+| Bronx | 36 | 24 | 11 | 1 |
+| Richmond | 24 | 20 | 2 | 2 |
+| Westchester | 49 | 27 | 18 | 4 |
 
 ## Source integrity findings
 
-The official OCM public-open page text advertises 717 adult-use dispensaries statewide, while the HTML table snapshot parsed into **761 data rows**. This mismatch is preserved as a source inconsistency; no synthetic 717th row was created.
+The official OCM public-open page text advertises 717 adult-use dispensaries statewide, while the HTML table snapshot parsed into **772 data rows**. This mismatch is preserved as a source inconsistency; no synthetic 717th row was created.
 
-The raw Current OCM Licenses snapshot contains **3065** rows. The first-pass six-county retail-ish filter produced **480** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
+The raw Current OCM Licenses snapshot contains **3074** rows. The first-pass six-county retail-ish filter produced **480** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
 
 Two rows are tagged `county=New York` / `region=Manhattan` in the official registry but have clearly upstate addresses and ZIPs; they are excluded from the NYC/Westchester deliverable and kept in the raw evidence:
 - `OCM-MICR-24-000199` — Copperhead Grow, LLC — 10242 State Route 12, Remsen NY 13438.
 - `OCM-RETL-26-000482` — Forage Dispensaries, LLC — 734 NY-32A, Palenville NY 12414.
 
-Expired/inactive OCM-format retail licenses excluded from the current directory: **18**.
+Expired/inactive OCM-format retail licenses excluded from the current directory: **20**.
 - `OCM-RETL-24-000121` — Altitude NY LLC — expired 2026-07-10.
 - `OCM-MICR-24-000043` — BKL Flowers LLC — expired 2026-04-08.
+- `OCM-CAURD-24-000214` — The Alchemy — expired 2026-11-01.
 - `OCM-RETL-24-000195` — Buds R Us LLC — expired 2026-10-09.
 - `OCM-RETL-24-000167` — Cannabis Creations INC — expired 2026-08-22.
 - `OCM-CAURD-24-000208` — Budr Cannabis — expired 2026-09-27.
+- `OCM-CAURD-24-000213` — Common Courtesy Dispensary Inc — expired 2026-11-01.
 - `OCM-CAURD-24-000158` — DISCO HERBATORY LLC — expired 2026-06-28.
 - `OCM-CAURD-24-000210` — Exotic Herbals LLC — expired 2026-10-18.
 - `OCM-CAURD-24-000049` — Culture House — expired 2026-01-12.
@@ -60,11 +62,12 @@ OCM publishes these with legacy IDs such as `MM0906D` rather than the `OCM-XXX-Y
 These licenses are `Active` and the registry operating-address status is `Active`, but no confident match was found on the current OCM public-open list. They remain `UNKNOWN` rather than being guessed open:
 - `OCM-CAURD-25-000276` — Weed Land Inc. — 1260 Castle Hill Ave, Bronx 10462
 - `OCM-CAURD-25-000315` — DIAMOND DISPENSARY LLC — 455 Graham Ave, Brooklyn 11222
+- `OCM-CAURD-25-000262` — DTV Enterprises — 314 Livingston St, Brooklyn 11217
+- `OCM-RETL-25-000297` — Greenerie LLC — 301 Clifton Pl, Brooklyn 11216
 - `OCM-CAURD-25-000250` — Sunset Cannabis Club — 512 55th St, Brooklyn 11220
 - `OCM-RETL-25-000338` — Fire Escape — 103 Avenue A, New York 10009
 - `OCM-RETL-24-000262` — Free Thinkers LLC — 2 Coenties Slip, New York 10004
 - `OCM-RETL-26-000514` — NY Retail 4 Inc. — 435 5th Ave, New York 10016
-- `OCM-CAURD-26-000356` — TOASTREE LLC — 1584 York Ave, New York 10028
 - `OCM-RETL-25-000369` — M & M Neighborhood Convenience Inc. — 246-01 Jamaica Ave, Bellerose 11426
 - `OCM-CAURD-25-000231` — Token Retail Inc — 9229 Queens Blvd, Rego Park 11374
 - `OCM-CAURD-26-000326` — Gaia Operations LLC — 10412 Lefferts Blvd, South Richmond Hill 11419
