@@ -1,6 +1,6 @@
 # Магазины, которым нужен адрес меню
 
-Работающих магазинов в реестре: **348**. Обход заходит в **262**, полку отдают **245**.
+Работающих магазинов в реестре: **348**. Обход заходит в **264**, полку отдают **246**.
 
 Этот файл собирается скриптом `scripts/menu-endpoints-wanted.py` по последнему прогону — правит его не рука, а следующий запуск.
 
@@ -29,7 +29,7 @@
 
 Проверить перед коммитом: `python scripts/validate-menu-endpoints.py`.
 
-## Пусто — 17
+## Пусто — 18
 
 | Магазин | Город | Сайт | Почему пусто |
 |---|---|---|---|
@@ -37,6 +37,7 @@
 | One Way NYC LLC | Astoria | https://goodtimesqueens.com | ссылку на меню не нашли |
 | Weed Mart By New Metro | Bayside | https://newmetro.club | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
+| BK Exotic | Brooklyn | http://www.brooklynexotic.com | страница вернула ноль товаров |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
@@ -53,15 +54,16 @@
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 4
+## Полка читается не до конца — 5
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| JUST A LITTLE HIGHER MURRAY HILL | 2 | 94 | https://justalittlehigher.com |
-| DAGGA LLC | 8 | 81 | https://justalittlehigher.com/ |
-| OZ Dispensary | 87 | 140 | https://ozdispensary.com/ |
+| JUST A LITTLE HIGHER MURRAY HILL | 1 | 96 | https://justalittlehigher.com |
+| Salt City Naturals, LLC | 20 | 36 | https://dagmarcannabis.com |
+| OZ Dispensary | 88 | 139 | https://ozdispensary.com/ |
+| DAGGA LLC | 7 | 82 | https://justalittlehigher.com/ |
 | Puro vita enterprises inc. | 90 | 101 | https://purovita.com |
 
 ## Сюда не ходим
@@ -69,12 +71,10 @@
 - **70** магазинов на паузе (`data/menu-paused.json`): их меню Dutchie открывается в окне dutchie.com, которое с 24.09 отвечает автоматическим браузерам только проверкой «вы не бот?». Плановый прогон к ним не ходит, на сайте остаётся их последняя прочитанная полка. Проверить, не открылся ли Dutchie, можно ручным прогоном «Dutchie menus, slowly».
 - **0** магазинов держат меню на Leafly или Weedmaps. Это чужая витрина, а не витрина магазина, и читать её мы не будем — адрес такого меню в файл добавлять не нужно.
 - **9** магазинов не имеют сайта в реестре; см. `docs/MISSING_WEBSITES.md`. Найдётся сайт — магазин сам попадёт в обход.
-- **7** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
+- **5** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
-  - Kushie — Forest Hills, https://kushieny.com
   - CannaBees — Maspeth, https://cannabeesdispensary.com
-  - Good Company — New York, https://goodcompanyshop.com
   - 581 Realty CRD LLC — Springfield Gardens, https://cannabisonconduit.com
   - Green Land Retail LLC — Staten Island, https://greenlandny.com
 
