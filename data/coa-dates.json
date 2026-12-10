@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -57492,6 +57492,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41870.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/41902.pdf": {
+   "lab": "Kaycha",
+   "sampled": "2026-06-06",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": "2025-12-01",
+   "harvestedFrom": "document-harvest-lot-id",
+   "sha256": "996b89c88f0519f2fbc4857b3e93bd93e8d3a488e05becd4c4a6102efe26d76a",
+   "docType": "lab-coa",
+   "sampleId": "AL60606009-026",
+   "batchTag": "A1-SB-06",
+   "lotNumber": null,
+   "metrcTag": "1A4120300001A94000000557",
+   "panel": {
+    "lab": "Kaycha",
+    "name": "Sativa",
+    "matrix": "flower",
+    "licence": "OCM-MICR-25-000243",
+    "thc": 31.62,
+    "totalTerpenes": 1.34,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.45,
+     "FARNESENE": 0.05,
+     "HUMULENE": 0.14,
+     "LIMONENE": 0.25,
+     "LINALOOL": 0.22,
+     "MYRCENE": 0.14,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/41902.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/41991.pdf": {
    "lab": "Kaycha",
    "sampled": "2026-02-05",
@@ -91896,7 +91934,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -205269,7 +205307,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "URLError",
+   "unread": "host-stopped-for-24h",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
