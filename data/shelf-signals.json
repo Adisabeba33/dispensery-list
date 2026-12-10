@@ -14291,22 +14291,25 @@
    ]
   },
   {
-   "brand": "Bouket",
-   "strain": "Dulce Vita",
-   "thc": 31.45,
+   "brand": "Rolling Green",
+   "strain": "Oreo Blizzard",
+   "thc": 33.99,
    "before": [
-    32.1,
-    32.15
+    27.41
    ],
-   "first": "2026-12-04",
+   "first": "2026-12-08",
    "shops": [
-    "OCM-CAURD-24-000047",
-    "OCM-CAURD-24-000129",
-    "OCM-CAURD-24-000220",
-    "OCM-CAURD-25-000271",
-    "OCM-RETL-24-000003",
-    "OCM-RETL-24-000234",
-    "OCM-RETL-25-000416"
+    "OCM-CAURD-23-000009",
+    "OCM-CAURD-23-000020",
+    "OCM-CAURD-23-000038",
+    "OCM-CAURD-24-000075",
+    "OCM-CAURD-24-000167",
+    "OCM-CAURD-25-000238",
+    "OCM-CAURD-25-000242",
+    "OCM-CAURD-25-000294",
+    "OCM-RETL-24-000104",
+    "OCM-RETL-24-000175",
+    "OCM-RETL-25-000464"
    ]
   },
   {
@@ -14319,11 +14322,32 @@
    ],
    "first": "2026-12-04",
    "shops": [
+    "OCM-CAURD-23-000038",
     "OCM-CAURD-24-000104",
     "OCM-CAURD-24-000183",
     "OCM-RETL-24-000004",
     "OCM-RETL-24-000026",
     "OCM-RETL-24-000170",
+    "OCM-RETL-24-000175",
+    "OCM-RETL-25-000464"
+   ]
+  },
+  {
+   "brand": "Rolling Green",
+   "strain": "Gary Payton",
+   "thc": 33.54,
+   "before": [
+    27.46,
+    27.5
+   ],
+   "first": "2026-12-08",
+   "shops": [
+    "OCM-CAURD-23-000020",
+    "OCM-CAURD-23-000038",
+    "OCM-CAURD-24-000060",
+    "OCM-CAURD-24-000075",
+    "OCM-CAURD-25-000242",
+    "OCM-CAURD-25-000294",
     "OCM-RETL-24-000175",
     "OCM-RETL-25-000464"
    ]
@@ -14344,6 +14368,24 @@
     "OCM-RETL-24-000266",
     "OCM-RETL-25-000322",
     "OCM-RETL-26-000489"
+   ]
+  },
+  {
+   "brand": "Bouket",
+   "strain": "Dulce Vita",
+   "thc": 31.45,
+   "before": [
+    32.1,
+    32.15
+   ],
+   "first": "2026-12-04",
+   "shops": [
+    "OCM-CAURD-24-000047",
+    "OCM-CAURD-24-000129",
+    "OCM-CAURD-24-000220",
+    "OCM-CAURD-25-000271",
+    "OCM-RETL-24-000003",
+    "OCM-RETL-25-000416"
    ]
   },
   {
@@ -14396,23 +14438,6 @@
     "OCM-RETL-24-000026",
     "OCM-RETL-24-000175",
     "OCM-RETL-25-000464"
-   ]
-  },
-  {
-   "brand": "Rolling Green",
-   "strain": "Oreo Blizzard",
-   "thc": 33.99,
-   "before": [
-    27.41
-   ],
-   "first": "2026-12-08",
-   "shops": [
-    "OCM-CAURD-23-000009",
-    "OCM-CAURD-23-000020",
-    "OCM-CAURD-24-000167",
-    "OCM-CAURD-25-000238",
-    "OCM-CAURD-25-000242",
-    "OCM-CAURD-25-000294"
    ]
   },
   {
@@ -14484,19 +14509,55 @@
    ]
   },
   {
-   "brand": "Rolling Green",
-   "strain": "Gary Payton",
-   "thc": 33.54,
+   "brand": "Dubbs",
+   "strain": "Blue Lobster",
+   "thc": 29.33,
    "before": [
-    27.46,
-    27.5
+    27.69,
+    28.87
    ],
-   "first": "2026-12-08",
+   "first": "2026-12-07",
    "shops": [
-    "OCM-CAURD-23-000020",
-    "OCM-CAURD-24-000060",
-    "OCM-CAURD-25-000242",
-    "OCM-CAURD-25-000294"
+    "OCM-CAURD-23-000008",
+    "OCM-CAURD-24-000124",
+    "OCM-CAURD-25-000324",
+    "OCM-RETL-25-000313"
+   ]
+  },
+  {
+   "brand": "Dubbs",
+   "strain": "Green Crack",
+   "thc": 31.83,
+   "before": [
+    28.3,
+    28.42
+   ],
+   "first": "2026-12-07",
+   "shops": [
+    "OCM-CAURD-23-000008",
+    "OCM-CAURD-24-000124",
+    "OCM-CAURD-25-000324",
+    "OCM-RETL-25-000313"
+   ]
+  },
+  {
+   "brand": "Grams",
+   "strain": "Alien Probe",
+   "thc": 30.75,
+   "before": [
+    26.4,
+    26.9,
+    26.92,
+    31.14,
+    31.5,
+    31.57,
+    31.58
+   ],
+   "first": "2026-12-04",
+   "shops": [
+    "OCM-CAURD-25-000243",
+    "OCM-CAURD-25-000312",
+    "OCM-RETL-24-000170"
    ]
   },
   {
@@ -14540,33 +14601,18 @@
    ]
   },
   {
-   "brand": "Bouket",
-   "strain": "Banana Kush",
-   "thc": 30.96,
+   "brand": "Mechanic Farm",
+   "strain": "Stank41",
+   "thc": 31.87,
    "before": [
-    26.05,
-    26.1,
-    27.46,
-    27.49,
-    27.58,
-    27.8,
-    28.5,
-    28.53,
-    28.64,
-    28.8,
-    28.83,
-    29.4,
-    29.53,
-    32.02,
-    32.5,
-    32.54,
-    32.74
+    25.79,
+    34.52
    ],
-   "first": "2026-12-05",
+   "first": "2026-12-04",
    "shops": [
-    "OCM-RETL-24-000003",
-    "OCM-RETL-24-000234",
-    "OCM-RETL-25-000416"
+    "OCM-CAURD-24-000102",
+    "OCM-CAURD-26-000330",
+    "OCM-RETL-24-000220"
    ]
   },
   {
@@ -14581,6 +14627,53 @@
     "OCM-CAURD-24-000101",
     "OCM-CAURD-24-000102",
     "OCM-CAURD-25-000309"
+   ]
+  },
+  {
+   "brand": "Untitled",
+   "strain": "Blueberry Kush",
+   "thc": 24.63,
+   "before": [
+    23.15,
+    25.24,
+    25.32,
+    25.59,
+    25.6,
+    25.71,
+    26.09,
+    26.12,
+    26.28,
+    26.39,
+    26.67,
+    26.7,
+    26.74,
+    27.48,
+    27.98,
+    29.07,
+    29.08,
+    29.4,
+    29.42,
+    29.43,
+    29.7,
+    29.74,
+    29.76,
+    29.82,
+    29.86,
+    29.94,
+    29.99,
+    30.2,
+    31.49,
+    31.51,
+    32.34,
+    32.74,
+    33.13,
+    33.4
+   ],
+   "first": "2026-12-05",
+   "shops": [
+    "OCM-CAURD-24-000169",
+    "OCM-CAURD-25-000237",
+    "OCM-RETL-24-000099"
    ]
   },
   {
@@ -14600,36 +14693,6 @@
    ]
   },
   {
-   "brand": "Dubbs",
-   "strain": "Blue Lobster",
-   "thc": 29.33,
-   "before": [
-    27.69,
-    28.87
-   ],
-   "first": "2026-12-07",
-   "shops": [
-    "OCM-CAURD-23-000008",
-    "OCM-CAURD-24-000124",
-    "OCM-RETL-25-000313"
-   ]
-  },
-  {
-   "brand": "Dubbs",
-   "strain": "Green Crack",
-   "thc": 31.83,
-   "before": [
-    28.3,
-    28.42
-   ],
-   "first": "2026-12-07",
-   "shops": [
-    "OCM-CAURD-23-000008",
-    "OCM-CAURD-24-000124",
-    "OCM-RETL-25-000313"
-   ]
-  },
-  {
    "brand": "Dank By Definition.",
    "strain": "Chocolate Diesel",
    "thc": 30.42,
@@ -14641,6 +14704,21 @@
    "first": "2026-12-08",
    "shops": [
     "OCM-CAURD-24-000222",
+    "OCM-RETL-24-000175",
+    "OCM-RETL-25-000464"
+   ]
+  },
+  {
+   "brand": "Good Green",
+   "strain": "Grape Bubblegum",
+   "thc": 29.7,
+   "before": [
+    28.19,
+    28.99
+   ],
+   "first": "2026-12-08",
+   "shops": [
+    "OCM-CAURD-23-000038",
     "OCM-RETL-24-000175",
     "OCM-RETL-25-000464"
    ]
@@ -14662,29 +14740,6 @@
     "OCM-CAURD-24-000094",
     "OCM-CAURD-24-000129",
     "OCM-CAURD-24-000222"
-   ]
-  },
-  {
-   "brand": "Rythm",
-   "strain": "Cheddar Cheeze",
-   "thc": 26.83,
-   "before": [
-    27.33,
-    28.47,
-    29.85,
-    30.46,
-    30.56,
-    30.57,
-    31.6,
-    31.64,
-    35.45,
-    36.64,
-    36.96
-   ],
-   "first": "2026-12-03",
-   "shops": [
-    "OCM-CAURD-24-000063",
-    "OCM-RETL-24-000159"
    ]
   },
   {
@@ -14723,38 +14778,6 @@
     31.62
    ],
    "first": "2026-12-03",
-   "shops": [
-    "OCM-RETL-25-000319",
-    "OCM-RETL-25-000450"
-   ]
-  },
-  {
-   "brand": "Grams",
-   "strain": "Alien Probe",
-   "thc": 30.75,
-   "before": [
-    26.4,
-    26.9,
-    26.92,
-    31.14,
-    31.5,
-    31.57,
-    31.58
-   ],
-   "first": "2026-12-04",
-   "shops": [
-    "OCM-CAURD-25-000312",
-    "OCM-RETL-24-000170"
-   ]
-  },
-  {
-   "brand": "House of Sacci",
-   "strain": "HOS - Trop Cherry",
-   "thc": 18.51,
-   "before": [
-    20.62
-   ],
-   "first": "2026-12-04",
    "shops": [
     "OCM-RETL-25-000319",
     "OCM-RETL-25-000450"
@@ -14814,49 +14837,32 @@
    ]
   },
   {
-   "brand": "Untitled",
-   "strain": "Blueberry Kush",
-   "thc": 24.63,
+   "brand": "Bouket",
+   "strain": "Banana Kush",
+   "thc": 30.96,
    "before": [
-    23.15,
-    25.24,
-    25.32,
-    25.59,
-    25.6,
-    25.71,
-    26.09,
-    26.12,
-    26.28,
-    26.39,
-    26.67,
-    26.7,
-    26.74,
-    27.48,
-    27.98,
-    29.07,
-    29.08,
+    26.05,
+    26.1,
+    27.46,
+    27.49,
+    27.58,
+    27.8,
+    28.5,
+    28.53,
+    28.64,
+    28.8,
+    28.83,
     29.4,
-    29.42,
-    29.43,
-    29.7,
-    29.74,
-    29.76,
-    29.82,
-    29.86,
-    29.94,
-    29.99,
-    30.2,
-    31.49,
-    31.51,
-    32.34,
-    32.74,
-    33.13,
-    33.4
+    29.53,
+    32.02,
+    32.5,
+    32.54,
+    32.74
    ],
    "first": "2026-12-05",
    "shops": [
-    "OCM-CAURD-24-000169",
-    "OCM-RETL-24-000099"
+    "OCM-RETL-24-000003",
+    "OCM-RETL-25-000416"
    ]
   },
   {
@@ -15142,17 +15148,34 @@
    ]
   },
   {
-   "brand": "Good Green",
-   "strain": "Grape Bubblegum",
-   "thc": 29.7,
+   "brand": "Top Crop",
+   "strain": "Grape Expectations",
+   "thc": 33.17,
    "before": [
-    28.19,
-    28.99
+    29.03,
+    33.88,
+    34.45
    ],
    "first": "2026-12-08",
    "shops": [
-    "OCM-RETL-24-000175",
-    "OCM-RETL-25-000464"
+    "OCM-RETL-24-000078",
+    "OCM-RETL-25-000403"
+   ]
+  },
+  {
+   "brand": "Top Crop",
+   "strain": "Jelloz",
+   "thc": 27.53,
+   "before": [
+    27.83,
+    28.91,
+    31.51,
+    31.79
+   ],
+   "first": "2026-12-08",
+   "shops": [
+    "OCM-RETL-24-000078",
+    "OCM-RETL-25-000403"
    ]
   },
   {
@@ -15166,6 +15189,19 @@
    "shops": [
     "OCM-RETL-24-000175",
     "OCM-RETL-25-000464"
+   ]
+  },
+  {
+   "brand": "Top Crop",
+   "strain": "Papaya Candy",
+   "thc": 27.87,
+   "before": [
+    30.5
+   ],
+   "first": "2026-12-08",
+   "shops": [
+    "OCM-RETL-24-000078",
+    "OCM-RETL-25-000403"
    ]
   },
   {
@@ -15207,6 +15243,28 @@
    "first": "2026-12-03",
    "shops": [
     "OCM-CAURD-23-000021"
+   ]
+  },
+  {
+   "brand": "Rythm",
+   "strain": "Cheddar Cheeze",
+   "thc": 26.83,
+   "before": [
+    27.33,
+    28.47,
+    29.85,
+    30.46,
+    30.56,
+    30.57,
+    31.6,
+    31.64,
+    35.45,
+    36.64,
+    36.96
+   ],
+   "first": "2026-12-03",
+   "shops": [
+    "OCM-RETL-24-000159"
    ]
   },
   {
@@ -15564,6 +15622,18 @@
    ]
   },
   {
+   "brand": "House of Sacci",
+   "strain": "HOS - Trop Cherry",
+   "thc": 18.51,
+   "before": [
+    20.62
+   ],
+   "first": "2026-12-04",
+   "shops": [
+    "OCM-RETL-25-000450"
+   ]
+  },
+  {
    "brand": "Edie Parker",
    "strain": "Happiest Hour Sugar Breath",
    "thc": 33.61,
@@ -15698,19 +15768,6 @@
    "first": "2026-12-04",
    "shops": [
     "OCM-CAURD-24-000075"
-   ]
-  },
-  {
-   "brand": "Mechanic Farm",
-   "strain": "Stank41",
-   "thc": 31.87,
-   "before": [
-    25.79,
-    34.52
-   ],
-   "first": "2026-12-04",
-   "shops": [
-    "OCM-RETL-24-000220"
    ]
   },
   {
@@ -16297,20 +16354,6 @@
    ]
   },
   {
-   "brand": "Top Crop",
-   "strain": "Grape Expectations",
-   "thc": 33.17,
-   "before": [
-    29.03,
-    33.88,
-    34.45
-   ],
-   "first": "2026-12-08",
-   "shops": [
-    "OCM-RETL-25-000403"
-   ]
-  },
-  {
    "brand": null,
    "strain": "Jared Cough",
    "thc": 27.97,
@@ -16320,21 +16363,6 @@
    "first": "2026-12-08",
    "shops": [
     "OCM-RETL-25-000293"
-   ]
-  },
-  {
-   "brand": "Top Crop",
-   "strain": "Jelloz",
-   "thc": 27.53,
-   "before": [
-    27.83,
-    28.91,
-    31.51,
-    31.79
-   ],
-   "first": "2026-12-08",
-   "shops": [
-    "OCM-RETL-25-000403"
    ]
   },
   {
@@ -16381,18 +16409,6 @@
    "first": "2026-12-08",
    "shops": [
     "OCM-RETL-24-000169"
-   ]
-  },
-  {
-   "brand": "Top Crop",
-   "strain": "Papaya Candy",
-   "thc": 27.87,
-   "before": [
-    30.5
-   ],
-   "first": "2026-12-08",
-   "shops": [
-    "OCM-RETL-25-000403"
    ]
   },
   {
