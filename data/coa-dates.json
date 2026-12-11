@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -43353,6 +43353,44 @@
     }
    }
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/39043.pdf": {
+   "lab": "Kaycha",
+   "sampled": "2026-08-18",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "5b745ce929fc2b682661d8bbb97c01673e32d0768ac353c050f9b39ae8ee5e60",
+   "docType": "lab-coa",
+   "sampleId": "AL60818003-007",
+   "batchTag": "P-FDWF702026-1280A",
+   "lotNumber": null,
+   "metrcTag": "1A412030000026D000024649",
+   "panel": {
+    "lab": "Kaycha",
+    "name": null,
+    "matrix": "flower",
+    "licence": null,
+    "thc": 26.43,
+    "totalTerpenes": 1.14,
+    "terpenes": {
+     "PINENE_ALPHA": 0.05,
+     "PINENE_BETA": 0.09,
+     "BISABOLOL": 0.01,
+     "CARYOPHYLLENE": 0.15,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.06,
+     "LIMONENE": 0.0,
+     "LINALOOL": 0.12,
+     "MYRCENE": 0.52,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.01
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39043.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/39048.pdf": {
    "lab": "Kaycha",
    "sampled": "2026-09-02",
@@ -61518,6 +61556,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42944.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/42945.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-10-22",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "68df5ad56bb9bd0fc224575e42f7c8df01e540daf47515fa2edfebb3af1d67a8",
+   "docType": "lab-coa",
+   "sampleId": "20261022-HMOF-008",
+   "batchTag": "MM0286",
+   "lotNumber": "MM0286",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Super Buff Cherry | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 29.17,
+    "totalTerpenes": 1.49,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.08,
+     "CARYOPHYLLENE": 0.46,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.14,
+     "LIMONENE": 0.28,
+     "LINALOOL": 0.22,
+     "MYRCENE": 0.11,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42945.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/42949.pdf": {
@@ -91934,7 +92010,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -205307,7 +205383,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
