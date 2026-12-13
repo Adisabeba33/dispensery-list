@@ -1,6 +1,6 @@
 # Магазины, которым нужен адрес меню
 
-Работающих магазинов в реестре: **348**. Обход заходит в **262**, полку отдают **243**.
+Работающих магазинов в реестре: **348**. Обход заходит в **262**, полку отдают **242**.
 
 Этот файл собирается скриптом `scripts/menu-endpoints-wanted.py` по последнему прогону — правит его не рука, а следующий запуск.
 
@@ -29,7 +29,7 @@
 
 Проверить перед коммитом: `python scripts/validate-menu-endpoints.py`.
 
-## Пусто — 19
+## Пусто — 20
 
 | Магазин | Город | Сайт | Почему пусто |
 |---|---|---|---|
@@ -37,7 +37,7 @@
 | HIGH CITY CANNABIS LLC | Astoria | https://www.highcityny.com | страница вернула ноль товаров |
 | One Way NYC LLC | Astoria | https://goodtimesqueens.com | ссылку на меню не нашли |
 | Weed Mart By New Metro | Bayside | https://newmetro.club | стена на странице меню (cloudflare-challenge) — **не трогать** |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 57 товаров, ни один не цветок |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
 | BK Exotic | Brooklyn | http://www.brooklynexotic.com | страница вернула ноль товаров |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
@@ -46,24 +46,24 @@
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
-| Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
+| Ava Flower Co | New York | https://www.avaflowerco.com | страница не открылась |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
 | East End Ventures I LLC | Staten Island | https://klubcanivibe.com | robots.txt запрещает — **не трогать** |
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
 | SUMMIT CANNABIS DISPENSARY | Staten Island | https://www.thesummitny.com/shop | страница вернула ноль товаров |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
+| MECCA CANNABIS | Woodhaven | https://meccany.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 3
+## Полка читается не до конца — 2
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Nucleus Dispensary Inc. | 33 | 198 | https://nucleusdispensary.com |
-| DAGGA LLC | 6 | 75 | https://justalittlehigher.com/ |
-| Leafy NYC II LLC | 144 | 211 | https://www.newamsterdam.nyc |
+| OZ Dispensary | 87 | 151 | https://ozdispensary.com/ |
+| DAGGA LLC | 6 | 67 | https://justalittlehigher.com/ |
 
 ## Сюда не ходим
 
