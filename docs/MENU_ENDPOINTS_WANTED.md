@@ -46,9 +46,9 @@
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
-| Ava Flower Co | New York | https://www.avaflowerco.com | страница не открылась |
+| CannaBees | Maspeth | https://cannabeesdispensary.com | ссылку на меню не нашли |
+| Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
-| East End Ventures I LLC | Staten Island | https://klubcanivibe.com | robots.txt запрещает — **не трогать** |
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
 | SUMMIT CANNABIS DISPENSARY | Staten Island | https://www.thesummitny.com/shop | страница вернула ноль товаров |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
@@ -62,8 +62,8 @@
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| OZ Dispensary | 87 | 151 | https://ozdispensary.com/ |
-| DAGGA LLC | 6 | 67 | https://justalittlehigher.com/ |
+| Leafy NYC II LLC | 16 | 283 | https://www.newamsterdam.nyc |
+| DAGGA LLC | 6 | 57 | https://justalittlehigher.com/ |
 
 ## Сюда не ходим
 
@@ -74,8 +74,8 @@
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
   - Kushie — Forest Hills, https://kushieny.com
-  - CannaBees — Maspeth, https://cannabeesdispensary.com
   - Good Company — New York, https://goodcompanyshop.com
+  - THE HERBAL CARE THC LLC — New York, https://thctheherbalcare.com/
   - 581 Realty CRD LLC — Springfield Gardens, https://cannabisonconduit.com
   - Green Land Retail LLC — Staten Island, https://greenlandny.com
 
