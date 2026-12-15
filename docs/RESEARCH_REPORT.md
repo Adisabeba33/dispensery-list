@@ -1,6 +1,6 @@
 # Research report — NYC + Westchester dispensaries
 
-Snapshot time: **2026-12-08T00:04:20.274Z**
+Snapshot time: **2026-12-15T08:00:36.500Z**
 
 ## Result
 
@@ -14,9 +14,9 @@ Published current-license records: **467**.
 
 | County | Total | Open | Approved not open | Unknown |
 |---|---:|---:|---:|---:|
-| New York | 125 | 102 | 20 | 3 |
+| New York | 126 | 102 | 21 | 3 |
 | Kings | 116 | 89 | 23 | 4 |
-| Queens | 117 | 86 | 26 | 5 |
+| Queens | 116 | 86 | 25 | 5 |
 | Bronx | 36 | 24 | 11 | 1 |
 | Richmond | 24 | 20 | 2 | 2 |
 | Westchester | 49 | 27 | 18 | 4 |
@@ -25,7 +25,7 @@ Published current-license records: **467**.
 
 The official OCM public-open page text advertises 717 adult-use dispensaries statewide, while the HTML table snapshot parsed into **772 data rows**. This mismatch is preserved as a source inconsistency; no synthetic 717th row was created.
 
-The raw Current OCM Licenses snapshot contains **3074** rows. The first-pass six-county retail-ish filter produced **480** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
+The raw Current OCM Licenses snapshot contains **3076** rows. The first-pass six-county retail-ish filter produced **480** OCM-format licensed rows: **458 Active** and **8 Inactive/expired** before geography sanity filtering.
 
 Two rows are tagged `county=New York` / `region=Manhattan` in the official registry but have clearly upstate addresses and ZIPs; they are excluded from the NYC/Westchester deliverable and kept in the raw evidence:
 - `OCM-MICR-24-000199` — Copperhead Grow, LLC — 10242 State Route 12, Remsen NY 13438.
