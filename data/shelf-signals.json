@@ -10703,28 +10703,34 @@
    ]
   },
   {
-   "brand": "DARK HEART",
-   "strain": "Grandma's House",
-   "thc": 30.96,
+   "brand": "Bouket",
+   "strain": "Ethanol #33",
+   "thc": 25.68,
    "before": [
-    2.26,
-    30.8,
-    30.84,
-    31.65,
-    31.83,
-    31.84,
-    31.9,
-    32.29,
-    32.3,
-    34.19,
-    34.81
+    26.13,
+    27.06,
+    27.1,
+    28.1,
+    28.9,
+    29.2,
+    29.35,
+    30.15,
+    30.52,
+    32.44,
+    32.46,
+    33.4,
+    33.41,
+    35.4,
+    35.6,
+    35.61,
+    38.8
    ],
    "first": "2026-12-10",
    "shops": [
-    "OCM-CAURD-25-000310",
-    "OCM-CAURD-25-000321",
-    "OCM-RETL-25-000319",
-    "OCM-RETL-25-000450"
+    "OCM-CAURD-24-000080",
+    "OCM-RETL-24-000234",
+    "OCM-RETL-25-000416",
+    "OCM-RETL-26-000504"
    ]
   },
   {
@@ -10775,36 +10781,6 @@
    ]
   },
   {
-   "brand": "Bouket",
-   "strain": "Ethanol #33",
-   "thc": 25.68,
-   "before": [
-    26.13,
-    27.06,
-    27.1,
-    28.1,
-    28.9,
-    29.2,
-    29.35,
-    30.15,
-    30.52,
-    32.44,
-    32.46,
-    33.4,
-    33.41,
-    35.4,
-    35.6,
-    35.61,
-    38.8
-   ],
-   "first": "2026-12-10",
-   "shops": [
-    "OCM-CAURD-24-000080",
-    "OCM-RETL-24-000234",
-    "OCM-RETL-26-000504"
-   ]
-  },
-  {
    "brand": "Florist Farms",
    "strain": "Garlic Thunder",
    "thc": 28.92,
@@ -10830,6 +10806,30 @@
     "OCM-RETL-24-000014",
     "OCM-RETL-25-000448",
     "OCM-RETL-26-000499"
+   ]
+  },
+  {
+   "brand": "DARK HEART",
+   "strain": "Grandma's House",
+   "thc": 30.96,
+   "before": [
+    2.26,
+    30.8,
+    30.84,
+    31.65,
+    31.83,
+    31.84,
+    31.9,
+    32.29,
+    32.3,
+    34.19,
+    34.81
+   ],
+   "first": "2026-12-10",
+   "shops": [
+    "OCM-CAURD-25-000321",
+    "OCM-RETL-25-000319",
+    "OCM-RETL-25-000450"
    ]
   },
   {
@@ -10861,6 +10861,20 @@
     "OCM-CAURD-24-000063",
     "OCM-CAURD-24-000112",
     "OCM-RETL-24-000170"
+   ]
+  },
+  {
+   "brand": "Find.",
+   "strain": "georgia pie",
+   "thc": 30.57,
+   "before": [
+    30.47
+   ],
+   "first": "2026-12-10",
+   "shops": [
+    "OCM-CAURD-24-000154",
+    "OCM-CAURD-24-000203",
+    "OCM-RETL-25-000456"
    ]
   },
   {
@@ -10905,6 +10919,23 @@
     "OCM-CAURD-26-000356",
     "OCM-RETL-24-000026",
     "OCM-RETL-24-000233"
+   ]
+  },
+  {
+   "brand": "So Dope",
+   "strain": "Harlem",
+   "thc": 26.94,
+   "before": [
+    19.23,
+    22.11,
+    22.83,
+    26.25
+   ],
+   "first": "2026-12-12",
+   "shops": [
+    "OCM-CAURD-24-000064",
+    "OCM-CAURD-24-000138",
+    "OCM-CAURD-25-000246"
    ]
   },
   {
@@ -11045,6 +11076,28 @@
    ]
   },
   {
+   "brand": "Back Home Cannabis",
+   "strain": "Northern Lights",
+   "thc": 24.18,
+   "before": [
+    24.88,
+    26.02,
+    26.12,
+    26.2,
+    28.21,
+    28.89,
+    30.12,
+    31.34,
+    31.36,
+    31.64
+   ],
+   "first": "2026-12-10",
+   "shops": [
+    "OCM-CAURD-26-000330",
+    "OCM-RETL-25-000416"
+   ]
+  },
+  {
    "brand": "Dank",
    "strain": "Sunset Sherbert",
    "thc": 32.22,
@@ -11078,19 +11131,6 @@
   },
   {
    "brand": "Smoakland",
-   "strain": "X Northern Lights",
-   "thc": 21.73,
-   "before": [
-    18.9
-   ],
-   "first": "2026-12-10",
-   "shops": [
-    "OCM-CAURD-24-000137",
-    "OCM-RETL-26-000488"
-   ]
-  },
-  {
-   "brand": "Smoakland",
    "strain": "X Strawberry Cough",
    "thc": 21.5,
    "before": [
@@ -11100,19 +11140,6 @@
    "shops": [
     "OCM-CAURD-24-000137",
     "OCM-RETL-26-000488"
-   ]
-  },
-  {
-   "brand": "Find.",
-   "strain": "georgia pie",
-   "thc": 30.57,
-   "before": [
-    30.47
-   ],
-   "first": "2026-12-10",
-   "shops": [
-    "OCM-CAURD-24-000154",
-    "OCM-RETL-25-000456"
    ]
   },
   {
@@ -11176,6 +11203,23 @@
    ]
   },
   {
+   "brand": "Top Crop",
+   "strain": "Grape Expectations",
+   "thc": 32.77,
+   "before": [
+    29.03,
+    33.17,
+    33.2,
+    33.88,
+    34.45
+   ],
+   "first": "2026-12-11",
+   "shops": [
+    "OCM-CAURD-24-000112",
+    "OCM-RETL-25-000403"
+   ]
+  },
+  {
    "brand": "Craft Cartel",
    "strain": "Kush Bubba",
    "thc": 33.01,
@@ -11186,20 +11230,6 @@
    "shops": [
     "OCM-RETL-24-000133",
     "OCM-RETL-24-000254"
-   ]
-  },
-  {
-   "brand": "Bodega Boyz",
-   "strain": "Papaya Bloom",
-   "thc": 27.41,
-   "before": [
-    24.92,
-    31.86
-   ],
-   "first": "2026-12-11",
-   "shops": [
-    "OCM-CAURD-24-000137",
-    "OCM-RETL-26-000488"
    ]
   },
   {
@@ -11246,22 +11276,6 @@
    "shops": [
     "OCM-RETL-24-000026",
     "OCM-RETL-24-000120"
-   ]
-  },
-  {
-   "brand": "So Dope",
-   "strain": "Harlem",
-   "thc": 26.94,
-   "before": [
-    19.23,
-    22.11,
-    22.83,
-    26.25
-   ],
-   "first": "2026-12-12",
-   "shops": [
-    "OCM-CAURD-24-000138",
-    "OCM-CAURD-25-000246"
    ]
   },
   {
@@ -11330,40 +11344,6 @@
    "shops": [
     "OCM-RETL-24-000003",
     "OCM-RETL-25-000416"
-   ]
-  },
-  {
-   "brand": "Untitled",
-   "strain": "Northern Lights",
-   "thc": 22.57,
-   "before": [
-    21.77,
-    23.96,
-    24.91,
-    24.94,
-    26.75,
-    27.23,
-    27.28,
-    27.33,
-    27.53,
-    28.2,
-    28.25,
-    28.37,
-    28.39,
-    28.43,
-    29.42,
-    29.45,
-    29.73,
-    29.78,
-    29.97,
-    30.2,
-    30.5,
-    32.37
-   ],
-   "first": "2026-12-13",
-   "shops": [
-    "OCM-CAURD-24-000112",
-    "OCM-RETL-25-000417"
    ]
   },
   {
@@ -11655,18 +11635,6 @@
    ]
   },
   {
-   "brand": null,
-   "strain": "Jelloz",
-   "thc": 31.78,
-   "before": [
-    31.5
-   ],
-   "first": "2026-12-10",
-   "shops": [
-    "OCM-RETL-24-000076"
-   ]
-  },
-  {
    "brand": "DARK HEART",
    "strain": "Moonbeam Gelato",
    "thc": 30.96,
@@ -11681,27 +11649,6 @@
    "first": "2026-12-10",
    "shops": [
     "OCM-CAURD-25-000321"
-   ]
-  },
-  {
-   "brand": "Back Home Cannabis",
-   "strain": "Northern Lights",
-   "thc": 24.18,
-   "before": [
-    24.88,
-    26.02,
-    26.12,
-    26.2,
-    28.21,
-    28.89,
-    30.12,
-    31.34,
-    31.36,
-    31.64
-   ],
-   "first": "2026-12-10",
-   "shops": [
-    "OCM-RETL-25-000416"
    ]
   },
   {
@@ -11763,6 +11710,18 @@
    "first": "2026-12-10",
    "shops": [
     "OCM-RETL-24-000254"
+   ]
+  },
+  {
+   "brand": "Smoakland",
+   "strain": "X Northern Lights",
+   "thc": 21.73,
+   "before": [
+    18.9
+   ],
+   "first": "2026-12-10",
+   "shops": [
+    "OCM-RETL-26-000488"
    ]
   },
   {
@@ -11868,22 +11827,6 @@
    ]
   },
   {
-   "brand": "Top Crop",
-   "strain": "Grape Expectations",
-   "thc": 32.77,
-   "before": [
-    29.03,
-    33.17,
-    33.2,
-    33.88,
-    34.45
-   ],
-   "first": "2026-12-11",
-   "shops": [
-    "OCM-CAURD-24-000112"
-   ]
-  },
-  {
    "brand": "dada",
    "strain": "Hashburger",
    "thc": 20.51,
@@ -11919,6 +11862,19 @@
    "first": "2026-12-11",
    "shops": [
     "OCM-CAURD-24-000165"
+   ]
+  },
+  {
+   "brand": "Bodega Boyz",
+   "strain": "Papaya Bloom",
+   "thc": 27.41,
+   "before": [
+    24.92,
+    31.86
+   ],
+   "first": "2026-12-11",
+   "shops": [
+    "OCM-RETL-26-000488"
    ]
   },
   {
@@ -12042,23 +11998,6 @@
    ]
   },
   {
-   "brand": "TOPCROP",
-   "strain": "GRAPE EXPECTATIONS",
-   "thc": 30.9,
-   "before": [
-    29.03,
-    32.77,
-    33.17,
-    33.2,
-    33.88,
-    34.45
-   ],
-   "first": "2026-12-12",
-   "shops": [
-    "OCM-RETL-26-000507"
-   ]
-  },
-  {
    "brand": "Grown By A Farmer",
    "strain": "Granddaddy Purple",
    "thc": 23.22,
@@ -12096,6 +12035,20 @@
    "first": "2026-12-12",
    "shops": [
     "OCM-CAURD-23-000002"
+   ]
+  },
+  {
+   "brand": "TOP CROP",
+   "strain": "LIME STREET",
+   "thc": 32.7,
+   "before": [
+    23.61,
+    27.91,
+    31.11
+   ],
+   "first": "2026-12-12",
+   "shops": [
+    "OCM-RETL-24-000133"
    ]
   },
   {
@@ -12236,22 +12189,6 @@
    ]
   },
   {
-   "brand": "TOP CROP",
-   "strain": "LIME STREET",
-   "thc": 30.73,
-   "before": [
-    23.61,
-    27.91,
-    30.36,
-    31.11,
-    32.7
-   ],
-   "first": "2026-12-13",
-   "shops": [
-    "OCM-RETL-24-000133"
-   ]
-  },
-  {
    "brand": "Hamsa",
    "strain": "Moon Gelato",
    "thc": 36.55,
@@ -12262,6 +12199,39 @@
    "first": "2026-12-13",
    "shops": [
     "OCM-CAURD-24-000075"
+   ]
+  },
+  {
+   "brand": "Untitled",
+   "strain": "Northern Lights",
+   "thc": 22.57,
+   "before": [
+    21.77,
+    23.96,
+    24.91,
+    24.94,
+    26.75,
+    27.23,
+    27.28,
+    27.33,
+    27.53,
+    28.2,
+    28.25,
+    28.37,
+    28.39,
+    28.43,
+    29.42,
+    29.45,
+    29.73,
+    29.78,
+    29.97,
+    30.2,
+    30.5,
+    32.37
+   ],
+   "first": "2026-12-13",
+   "shops": [
+    "OCM-CAURD-24-000112"
    ]
   },
   {
@@ -12441,6 +12411,16 @@
    "shops": []
   },
   {
+   "brand": null,
+   "strain": "Jelloz",
+   "thc": 31.78,
+   "before": [
+    31.5
+   ],
+   "first": "2026-12-10",
+   "shops": []
+  },
+  {
    "brand": "Grown By A Farmer",
    "strain": "Super Lemon Haze",
    "thc": 23.62,
@@ -12450,6 +12430,21 @@
     25.39
    ],
    "first": "2026-12-11",
+   "shops": []
+  },
+  {
+   "brand": "TOPCROP",
+   "strain": "GRAPE EXPECTATIONS",
+   "thc": 30.9,
+   "before": [
+    29.03,
+    32.77,
+    33.17,
+    33.2,
+    33.88,
+    34.45
+   ],
+   "first": "2026-12-12",
    "shops": []
   },
   {
@@ -12481,24 +12476,26 @@
    "shops": []
   },
   {
-   "brand": "TOP CROP",
-   "strain": "LIME STREET",
-   "thc": 32.7,
-   "before": [
-    23.61,
-    27.91,
-    31.11
-   ],
-   "first": "2026-12-12",
-   "shops": []
-  },
-  {
    "brand": "Zebu",
    "strain": "Gorilla Gas",
    "thc": 22.1,
    "before": [
     21.89,
     27.66
+   ],
+   "first": "2026-12-13",
+   "shops": []
+  },
+  {
+   "brand": "TOP CROP",
+   "strain": "LIME STREET",
+   "thc": 30.73,
+   "before": [
+    23.61,
+    27.91,
+    30.36,
+    31.11,
+    32.7
    ],
    "first": "2026-12-13",
    "shops": []
