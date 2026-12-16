@@ -114,7 +114,7 @@
     "errors": 0
   },
   "https://glennas.com": {
-    "errors": 1
+    "errors": 0
   },
   "https://www.gagefarmsny.com": {
     "errors": 0
@@ -171,7 +171,7 @@
     "errors": 0
   },
   "https://www.growingheartgreens.com": {
-    "errors": 0
+    "errors": 1
   },
   "https://www.centralprocessorsny.com": {
     "errors": 0
@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 43,
-    "blockedUntil": "2026-12-16T07:08:30.696717+00:00"
+    "errors": 44,
+    "blockedUntil": "2026-12-17T20:47:08.646954+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 46,
-    "blockedUntil": "2026-12-16T07:06:54.097406+00:00"
+    "errors": 47,
+    "blockedUntil": "2026-12-17T20:45:13.142790+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 46,
-    "blockedUntil": "2026-12-16T07:07:04.857802+00:00"
+    "errors": 47,
+    "blockedUntil": "2026-12-17T20:45:42.633960+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0

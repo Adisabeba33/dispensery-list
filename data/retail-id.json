@@ -461,6 +461,7 @@
   "HTTPS://1A4.COM/13U2YPUQ3U6EZW2OMRN2TL": "1A41203000009CE000010420",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTL2RU9X": "1A4120300000A2B000000132",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTL2S1ZH": "1A4120300000A2B000000132",
+  "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTMRERYZ": "1A4120300000A2B000000744",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTP79W5L": "1A4120300000A2B000001010",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTP7AAKP": "1A4120300000A2B000001010",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTP7LRTE": "1A4120300000A2B000001018",
@@ -470,6 +471,8 @@
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPBZZLX": "1A4120300000A2B000001089",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPGN66R": "1A4120300000A2B000001100",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPGNH1T": "1A4120300000A2B000001100",
+  "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPIU4NG": "1A4120300000A2B000001138",
+  "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPJ9BM1": "1A4120300000A2B000001143",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPJGP38": "1A4120300000A2B000001148",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPKO1DT": "1A4120300000A2B000001167",
   "HTTPS://1A4.COM/13U2YPUQ3U9LJWLTPLAN0X": "1A4120300000A2B000001177",
@@ -771,6 +774,9 @@
   "HTTPS://1A4.COM/13U2YPUQ45ALY6LTU3VV29": "1A412030000377E000000380",
   "HTTPS://1A4.COM/13U2YPUQ45ALY6LTUC2KUB": "1A412030000377E000000452",
   "HTTPS://1A4.COM/13U2YPUQ45ALY6LUB1JQIT": "1A412030000377E000004089",
+  "HTTPS://1A4.COM/13U2YPUQ488JJYT3AEFBB7": "1A4120300004396000012864",
+  "HTTPS://1A4.COM/13U2YPUQ488JJYT3AEH88Y": "1A4120300004396000012865",
+  "HTTPS://1A4.COM/13U2YPUQ488JJYT3AEWAV5": "1A4120300004396000012870",
   "HTTPS://1A4.COM/13U2YPUQ49RE3SIFIO87WM": "1A41203000049D9000000446",
   "HTTPS://1A4.COM/13U2YPUQ4CF3EN97P6TPMR": "1A41203000054C6000000091",
   "HTTPS://1A4.COM/13U2YPUQ4CF3EN97P6TSZP": "1A41203000054C6000000091",
@@ -1025,6 +1031,8 @@
   "HTTPS://1A4.COM/5LO1I9DSPWP8ZTYRUNMX": "1A4120300004396000012726",
   "HTTPS://1A4.COM/5LO1I9DSPWP8ZTYRV37S": "1A4120300004396000012775",
   "HTTPS://1A4.COM/5LO1I9DSPWP8ZTYRV3EP": "1A4120300004396000012776",
+  "HTTPS://1A4.COM/5LO1I9DSPWP8ZTYRWE8H": "1A4120300004396000012863",
+  "HTTPS://1A4.COM/5LO1I9DSPWP8ZTYRWETC": "1A4120300004396000012866",
   "HTTPS://1A4.COM/5LO1I9DSQHVEZW8E87L5": "1A41203000054C6000000086",
   "HTTPS://1A4.COM/5LO1I9DSQHVEZW8E953L": "1A41203000054C6000000130",
   "HTTPS://1A4.COM/5LO1I9DSQHVEZW8E99AL": "1A41203000054C6000000145",
@@ -2238,6 +2246,10 @@
    "found": false,
    "checked": "2026-12-06"
   },
+  "1A4120300000149000030455": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A412030000014A000001110": {
    "found": true,
    "facility": "Lifted NY Corp.",
@@ -2380,6 +2392,41 @@
    "coaFile": true,
    "checked": "2026-11-02"
   },
+  "1A412030000014A000001235": {
+   "found": true,
+   "facility": "Lifted NY Corp.",
+   "product": "Alien OG 3.5g - Indica Hybrid",
+   "strain": "Alien OG",
+   "packaged": "2026-09-29",
+   "tested": "2026-11-20",
+   "harvested": "2026-08-04",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000014A000001267",
+   "thc": 27.6142,
+   "cbd": 0.0,
+   "terpenesTotal": 0.72,
+   "terpenes": {
+    "BISABOLOL": 0.01,
+    "CARYOPHYLLENE": 0.15,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FARNESENE": 0.04,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.05,
+    "LIMONENE": 0.09,
+    "LINALOOL": 0.14,
+    "MYRCENE": 0.09,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.01,
+    "PINENE_BETA": 0.02,
+    "TERPINEOL": 0.03,
+    "TERPINOLENE": 0.02,
+    "VALENCENE": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 234420,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A412030000014A000001246": {
    "found": true,
    "facility": "Lifted NY Corp.",
@@ -2412,6 +2459,32 @@
    "labDoc": null,
    "coaFile": true,
    "checked": "2026-11-15"
+  },
+  "1A412030000014A000001275": {
+   "found": true,
+   "facility": "Lifted NY Corp.",
+   "product": "Pink Zushi 3.5",
+   "strain": "Pink Zushi",
+   "packaged": "2026-11-10",
+   "tested": "2026-11-18",
+   "harvested": "2026-09-09",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000014A000001297",
+   "thc": 30.7107,
+   "cbd": 0.0522,
+   "terpenesTotal": 0.96,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.23,
+    "FARNESENE": 0.04,
+    "HUMULENE": 0.07,
+    "LIMONENE": 0.14,
+    "LINALOOL": 0.18,
+    "MYRCENE": 0.06
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 232170,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A412030000014F000013066": {
    "found": false,
@@ -4090,6 +4163,41 @@
    "coaFile": true,
    "checked": "2026-12-06"
   },
+  "1A4120300000205000012237": {
+   "found": true,
+   "facility": "Fiorello Pharmaceuticals, Inc.",
+   "product": "Gogurtz Pre-Pack (Mixed Buds) 28g - Rythm (Hybrid)(1)",
+   "strain": "Gogurtz",
+   "packaged": "2026-11-19",
+   "tested": "2026-11-14",
+   "harvested": "2026-09-28",
+   "lab": "ACT Laboratories of New York, LLC",
+   "batchTag": "1A4120300000205000020447",
+   "thc": 37.407,
+   "cbd": 0.0,
+   "terpenesTotal": 2.9824,
+   "terpenes": {
+    "BISABOLOL": 0.0251,
+    "BORNEOL": 0.0228,
+    "CAMPHENE": 0.0215,
+    "CARYOPHYLLENE": 0.588,
+    "CARYOPHYLLENE_OXIDE": 0.0134,
+    "FARNESENE": 0.1093,
+    "FENCHOL": 0.1017,
+    "HUMULENE": 0.1429,
+    "LIMONENE": 0.8191,
+    "LINALOOL": 0.6088,
+    "MYRCENE": 0.1303,
+    "PINENE_ALPHA": 0.0784,
+    "PINENE_BETA": 0.1464,
+    "TERPINEOL": 0.0983,
+    "TERPINOLENE": 0.0076
+   },
+   "labLicense": "OCM-CPL-24-00001-L1",
+   "labDoc": 227592,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000205000012240": {
    "found": true,
    "facility": "Fiorello Pharmaceuticals, Inc.",
@@ -5109,6 +5217,10 @@
   "1A4120300000216000079113": {
    "found": false,
    "checked": "2026-11-01"
+  },
+  "1A4120300000216000079558": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000216000080514": {
    "found": false,
@@ -6438,6 +6550,54 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300000216000149838": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149882": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149883": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149884": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149885": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149886": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149887": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149888": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149891": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149892": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149893": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000216000149894": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000216000151743": {
    "found": false,
    "checked": "2026-11-17"
@@ -6466,9 +6626,17 @@
    "found": false,
    "checked": "2026-12-14"
   },
+  "1A4120300000216000154072": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000216000156284": {
    "found": false,
    "checked": "2026-12-13"
+  },
+  "1A4120300000216000156286": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000216000156997": {
    "found": false,
@@ -8543,6 +8711,33 @@
    "coaFile": true,
    "checked": "2026-12-07"
   },
+  "1A412030000022C000008642": {
+   "found": true,
+   "facility": "HM OPS, LLC",
+   "product": "Mini MART | Flower | 3.5 Gram | Super Boof | Hybrid",
+   "strain": "Super Boof",
+   "packaged": "2026-10-22",
+   "tested": "2026-10-27",
+   "harvested": "2026-09-23",
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A412030000022C000008657",
+   "thc": 26.346,
+   "cbd": 0.052,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.29,
+    "GUAIOL": 0.11,
+    "HUMULENE": 0.09,
+    "LIMONENE": 0.41,
+    "LINALOOL": 0.19,
+    "MYRCENE": 0.14,
+    "PINENE_BETA": 0.07
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 211049,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A412030000022C000008643": {
    "found": true,
    "facility": "HM OPS, LLC",
@@ -8653,6 +8848,10 @@
   "1A412030000022C000011097": {
    "found": false,
    "checked": "2026-12-07"
+  },
+  "1A412030000022C000011108": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A412030000022C000011117": {
    "found": false,
@@ -10275,6 +10474,10 @@
    "found": false,
    "checked": "2026-10-22"
   },
+  "1A412030000025A000040603": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A412030000025A000040884": {
    "found": false,
    "checked": "2026-11-09"
@@ -10431,6 +10634,42 @@
    "labDoc": null,
    "coaFile": true
   },
+  "1A412030000025D000002212": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-AL-MFIT-FLWR-14G-BSK",
+   "strain": "Biskanté",
+   "packaged": "2026-05-14",
+   "tested": "2026-05-20",
+   "harvested": "2026-02-24",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002053",
+   "thc": 27.0016,
+   "cbd": 0.0,
+   "terpenesTotal": 2.8,
+   "terpenes": {
+    "BISABOLOL": 0.17,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.72,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.1,
+    "GERANIOL": 0.16,
+    "HUMULENE": 0.31,
+    "LIMONENE": 0.66,
+    "LINALOOL": 0.24,
+    "MYRCENE": 0.13,
+    "OCIMENE": 0.02,
+    "PINENE_ALPHA": 0.06,
+    "PINENE_BETA": 0.09,
+    "TERPINEOL": 0.1,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A412030000025D000002218": {
    "found": true,
    "facility": "Etain, LLC",
@@ -10506,6 +10745,42 @@
   "1A412030000025D000002316": {
    "found": false,
    "checked": "2026-10-08"
+  },
+  "1A412030000025D000002320": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-CC-BSID-FLWR-14G-AMB",
+   "strain": "Ambrozia",
+   "packaged": "2026-05-14",
+   "tested": "2026-05-20",
+   "harvested": "2026-02-09",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002057",
+   "thc": 24.3625,
+   "cbd": 0.0,
+   "terpenesTotal": 2.57,
+   "terpenes": {
+    "BISABOLOL": 0.09,
+    "CAMPHENE": 0.02,
+    "CARYOPHYLLENE": 0.36,
+    "CARYOPHYLLENE_OXIDE": 0.02,
+    "FENCHOL": 0.17,
+    "GERANIOL": 0.08,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.82,
+    "LINALOOL": 0.33,
+    "MYRCENE": 0.05,
+    "OCIMENE": 0.09,
+    "PINENE_ALPHA": 0.09,
+    "PINENE_BETA": 0.13,
+    "TERPINEOL": 0.18,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A412030000025D000002321": {
    "found": true,
@@ -10929,6 +11204,167 @@
    "labDoc": null,
    "coaFile": true
   },
+  "1A412030000025D000002899": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-AL-MFIT-FLWR-14G-PTOG",
+   "strain": "Planetary OG",
+   "packaged": "2026-05-26",
+   "tested": "2026-06-01",
+   "harvested": "2026-03-24",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002175",
+   "thc": 25.3609,
+   "cbd": 0.0657,
+   "terpenesTotal": 2.09,
+   "terpenes": {
+    "BISABOLOL": 0.07,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.37,
+    "FENCHOL": 0.07,
+    "GERANIOL": 0.01,
+    "HUMULENE": 0.11,
+    "LIMONENE": 0.58,
+    "LINALOOL": 0.2,
+    "MYRCENE": 0.41,
+    "OCIMENE": 0.07,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.08,
+    "TERPINEOL": 0.06,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A412030000025D000002900": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-CC-BSID-FLWR-14G-BIS",
+   "strain": "Biscotti",
+   "packaged": "2026-05-26",
+   "tested": "2026-06-01",
+   "harvested": "2026-03-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002177",
+   "thc": 28.4023,
+   "cbd": 0.0706,
+   "terpenesTotal": 2.61,
+   "terpenes": {
+    "BISABOLOL": 0.17,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.86,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.06,
+    "HUMULENE": 0.25,
+    "LIMONENE": 0.64,
+    "LINALOOL": 0.17,
+    "MYRCENE": 0.2,
+    "OCIMENE": 0.02,
+    "PINENE_ALPHA": 0.05,
+    "PINENE_BETA": 0.08,
+    "TERPINEOL": 0.07,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A412030000025D000002984": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-AL-FLWR-3.5G-AA",
+   "strain": "Atomic Apple",
+   "packaged": "2026-06-15",
+   "tested": "2026-06-23",
+   "harvested": "2026-05-06",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002788",
+   "thc": 32.5271,
+   "cbd": 0.0,
+   "terpenesTotal": 2.27,
+   "terpenes": {
+    "BISABOLOL": 0.02,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.43,
+    "FENCHOL": 0.07,
+    "GUAIOL": 0.09,
+    "HUMULENE": 0.14,
+    "LIMONENE": 0.77,
+    "LINALOOL": 0.18,
+    "MYRCENE": 0.26,
+    "OCIMENE": 0.07,
+    "PINENE_ALPHA": 0.07,
+    "PINENE_BETA": 0.09,
+    "TERPINEOL": 0.06,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A412030000025D000002986": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-AL-MFIT-FLWR-14G-PMMS",
+   "strain": "Permanent Shade",
+   "packaged": "2026-05-27",
+   "tested": "2026-06-03",
+   "harvested": "2026-03-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002202",
+   "thc": 29.0146,
+   "cbd": 0.0,
+   "terpenesTotal": 2.44,
+   "terpenes": {
+    "BISABOLOL": 0.07,
+    "CARYOPHYLLENE": 0.57,
+    "FARNESENE": 0.1,
+    "FENCHOL": 0.08,
+    "HUMULENE": 0.19,
+    "LIMONENE": 0.88,
+    "LINALOOL": 0.24,
+    "PINENE_ALPHA": 0.1,
+    "PINENE_BETA": 0.12,
+    "TERPINEOL": 0.09
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A412030000025D000003027": {
+   "found": true,
+   "facility": "Etain, LLC",
+   "product": "FLU-DUAL-AL-MFIT-FLWR-14G-GEM",
+   "strain": "Gemini",
+   "packaged": "2026-05-27",
+   "tested": "2026-06-03",
+   "harvested": "2026-03-13",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A412030000025D000002199",
+   "thc": 23.9787,
+   "cbd": 0.0,
+   "terpenesTotal": 1.85,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.41,
+    "FENCHOL": 0.07,
+    "GUAIOL": 0.11,
+    "HUMULENE": 0.14,
+    "LIMONENE": 0.5,
+    "LINALOOL": 0.31,
+    "MYRCENE": 0.25,
+    "TERPINEOL": 0.06
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A412030000025F000000195": {
    "found": false,
    "checked": "2026-12-14"
@@ -11279,6 +11715,10 @@
   "1A4120300000268000035808": {
    "found": false,
    "checked": "2026-09-29"
+  },
+  "1A4120300000268000037915": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000268000038505": {
    "found": false,
@@ -12168,6 +12608,10 @@
    "found": false,
    "checked": "2026-12-07"
   },
+  "1A4120300000268000087022": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000268000087126": {
    "found": false,
    "checked": "2026-12-03"
@@ -12212,6 +12656,10 @@
    "found": false,
    "checked": "2026-12-03"
   },
+  "1A4120300000268000092490": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000268000093131": {
    "found": false,
    "checked": "2026-12-14"
@@ -12232,9 +12680,17 @@
    "found": false,
    "checked": "2026-12-06"
   },
+  "1A4120300000268000094286": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000268000094294": {
    "found": false,
    "checked": "2026-12-07"
+  },
+  "1A4120300000268000095276": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000268000095281": {
    "found": false,
@@ -12255,6 +12711,10 @@
   "1A4120300000268000095332": {
    "found": false,
    "checked": "2026-12-06"
+  },
+  "1A4120300000268000095394": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000268000095466": {
    "found": false,
@@ -12280,9 +12740,17 @@
    "found": false,
    "checked": "2026-12-14"
   },
+  "1A4120300000268000096179": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000268000097514": {
    "found": false,
    "checked": "2026-12-14"
+  },
+  "1A4120300000268000097705": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A412030000026B000000179": {
    "found": false,
@@ -16678,6 +17146,10 @@
    "found": false,
    "checked": "2026-12-14"
   },
+  "1A4120300000283000068674": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000283000068720": {
    "found": false,
    "checked": "2026-12-03"
@@ -17006,6 +17478,10 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300000283000072785": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000284000000027": {
    "found": false,
    "checked": "2026-11-13"
@@ -17126,6 +17602,10 @@
   "1A4120300000299000001071": {
    "found": false,
    "checked": "2026-12-11"
+  },
+  "1A4120300000299000001072": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A41203000002A1000000155": {
    "found": true,
@@ -18697,6 +19177,40 @@
    "found": false,
    "checked": "2026-12-11"
   },
+  "1A4120300000321000001137": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Block Monster 3.5 Gram Jar",
+   "strain": "Block Monster",
+   "packaged": "2026-03-13",
+   "tested": "2026-03-29",
+   "harvested": null,
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000001162",
+   "thc": 22.52,
+   "cbd": 0.0,
+   "terpenesTotal": 3.0508,
+   "terpenes": {
+    "BISABOLOL": 0.1141,
+    "CAMPHENE": 0.022,
+    "CARYOPHYLLENE": 0.5611,
+    "CARYOPHYLLENE_OXIDE": 0.0602,
+    "FARNESENE": 0.0773,
+    "GUAIOL": 0.0336,
+    "HUMULENE": 0.4358,
+    "LINALOOL": 0.0338,
+    "MYRCENE": 0.6102,
+    "OCIMENE": 0.2366,
+    "PHELLANDRENE": 0.2872,
+    "TERPINENE": 0.1076,
+    "TERPINOLENE": 0.1139,
+    "VALENCENE": 0.3574
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 63303,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000321000001138": {
    "found": true,
    "facility": "Nanticoke Hemp Inc",
@@ -18941,6 +19455,34 @@
    "labDoc": 113632,
    "coaFile": true
   },
+  "1A4120300000321000002053": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Animal Cookies 3.5 Gram Jar",
+   "strain": "Animal Cookies",
+   "packaged": "2026-07-21",
+   "tested": "2026-07-21",
+   "harvested": "2026-02-04",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002055",
+   "thc": 24.57,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.0308,
+    "CARYOPHYLLENE": 0.554,
+    "HUMULENE": 0.1533,
+    "LIMONENE": 0.2624,
+    "LINALOOL": 0.1143,
+    "MYRCENE": 0.0811,
+    "PINENE_ALPHA": 0.1174,
+    "PINENE_BETA": 0.0828
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": null,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000321000002160": {
    "found": true,
    "facility": "Nanticoke Hemp Inc",
@@ -19031,6 +19573,35 @@
    "labDoc": 145088,
    "coaFile": true
   },
+  "1A4120300000321000002349": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "5 Boro - Forbidden Fruit .7G Dime Bag",
+   "strain": "Forbidden Fruit",
+   "packaged": "2026-08-31",
+   "tested": "2026-07-31",
+   "harvested": "2026-03-27",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002043",
+   "thc": 26.35,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.1132,
+    "CARYOPHYLLENE": 0.5918,
+    "HUMULENE": 0.1453,
+    "LIMONENE": 0.1518,
+    "LINALOOL": 0.0921,
+    "MYRCENE": 0.0229,
+    "PINENE_ALPHA": 0.0125,
+    "PINENE_BETA": 0.022,
+    "TERPINEOL": 0.0272
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 143020,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000321000002350": {
    "found": true,
    "facility": "Nanticoke Hemp Inc",
@@ -19118,6 +19689,33 @@
    "coaFile": true,
    "checked": "2026-11-18"
   },
+  "1A4120300000321000002421": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Durban Poison 1/4 oz. Glass Jar",
+   "strain": "Durban Poison",
+   "packaged": "2026-09-09",
+   "tested": "2026-08-31",
+   "harvested": "2026-06-04",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002264",
+   "thc": 26.22,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.0656,
+    "HUMULENE": 0.0192,
+    "LIMONENE": 0.069,
+    "LINALOOL": 0.0425,
+    "MYRCENE": 0.2457,
+    "PINENE_ALPHA": 0.5157,
+    "PINENE_BETA": 0.2371
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 159710,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000321000002444": {
    "found": true,
    "facility": "Nanticoke Hemp Inc",
@@ -19203,6 +19801,34 @@
    "labDoc": 143017,
    "coaFile": true
   },
+  "1A4120300000321000002489": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Garlicane 3.5 Gram Jar",
+   "strain": "GARLICANE",
+   "packaged": "2026-09-23",
+   "tested": "2026-07-31",
+   "harvested": "2026-03-27",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002047",
+   "thc": 23.64,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.2539,
+    "HUMULENE": 0.061,
+    "LIMONENE": 0.2302,
+    "LINALOOL": 0.1469,
+    "MYRCENE": 0.0592,
+    "PINENE_ALPHA": 0.0318,
+    "PINENE_BETA": 0.0565,
+    "TERPINEOL": 0.035
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 143023,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000321000002494": {
    "found": true,
    "facility": "Nanticoke Hemp Inc",
@@ -19231,6 +19857,135 @@
    "labLicense": "OCM-CPL-24-00011-L1",
    "labDoc": 152872,
    "coaFile": true
+  },
+  "1A4120300000321000002559": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Lemon Cherry Gelato 3.5 Gram Jar",
+   "strain": "Lemon Cherry Gelato",
+   "packaged": "2026-10-02",
+   "tested": "2026-10-05",
+   "harvested": "2026-03-24",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002566",
+   "thc": 29.33,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.3552,
+    "HUMULENE": 0.0895,
+    "LIMONENE": 0.2277,
+    "LINALOOL": 0.1766,
+    "MYRCENE": 0.0431,
+    "PINENE_ALPHA": 0.0231,
+    "PINENE_BETA": 0.0446,
+    "TERPINEOL": 0.019,
+    "VALENCENE": 0.0303
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 190108,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000321000002641": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "5 Boro - Fuel Pump .7G Dime Bag",
+   "strain": "Fuel Pump",
+   "packaged": "2026-10-12",
+   "tested": "2026-10-20",
+   "harvested": "2026-03-02",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002645",
+   "thc": 26.73,
+   "cbd": 0.0,
+   "terpenesTotal": 1.4054,
+   "terpenes": {
+    "BISABOLOL": 0.0218,
+    "CARYOPHYLLENE": 0.1658,
+    "CARYOPHYLLENE_OXIDE": 0.1852,
+    "FARNESENE": 0.0587,
+    "GERANIOL": 0.0407,
+    "GUAIOL": 0.034,
+    "HUMULENE": 0.0779,
+    "LIMONENE": 0.2034,
+    "LINALOOL": 0.069,
+    "MYRCENE": 0.4723,
+    "PINENE_ALPHA": 0.0144,
+    "PINENE_BETA": 0.032,
+    "TERPINEOL": 0.03
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 203856,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000321000002827": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "5 Boro - Amnesia Haze .7G Dime Bag",
+   "strain": "Amnesia Haze",
+   "packaged": "2026-11-16",
+   "tested": "2026-09-15",
+   "harvested": "2026-06-28",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002399",
+   "thc": 25.06,
+   "cbd": 0.0,
+   "terpenesTotal": 1.5676,
+   "terpenes": {
+    "BISABOLOL": 0.0227,
+    "CARYOPHYLLENE": 0.2625,
+    "HUMULENE": 0.0775,
+    "LIMONENE": 0.0745,
+    "LINALOOL": 0.0236,
+    "MYRCENE": 0.07,
+    "PHELLANDRENE": 0.0193,
+    "PINENE_ALPHA": 0.0455,
+    "PINENE_BETA": 0.0668,
+    "TERPINENE": 0.0253,
+    "TERPINEOL": 0.0225,
+    "TERPINOLENE": 0.7649,
+    "VALENCENE": 0.0924
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 169447,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000321000002860": {
+   "found": true,
+   "facility": "Nanticoke Hemp Inc",
+   "product": "Nanticoke - Memory Loss OG 1/4 oz. Glass Jar",
+   "strain": "Memory Loss",
+   "packaged": "2026-11-18",
+   "tested": "2026-10-20",
+   "harvested": "2026-09-03",
+   "lab": "Reliable Labs, Inc.",
+   "batchTag": "1A4120300000321000002651",
+   "thc": 24.21,
+   "cbd": 0.0,
+   "terpenesTotal": 1.0621,
+   "terpenes": {
+    "BISABOLOL": 0.0239,
+    "CARYOPHYLLENE": 0.1043,
+    "FARNESENE": 0.0336,
+    "GERANIOL": 0.0261,
+    "HUMULENE": 0.0376,
+    "LIMONENE": 0.0379,
+    "LINALOOL": 0.0189,
+    "MYRCENE": 0.1779,
+    "PHELLANDRENE": 0.0201,
+    "PINENE_ALPHA": 0.0244,
+    "PINENE_BETA": 0.0466,
+    "TERPINENE": 0.0133,
+    "TERPINEOL": 0.0188,
+    "TERPINOLENE": 0.4785
+   },
+   "labLicense": "OCM-CPL-24-00011-L1",
+   "labDoc": 203861,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A412030000038D000004065": {
    "found": false,
@@ -23079,6 +23834,10 @@
    "found": false,
    "checked": "2026-11-30"
   },
+  "1A4120300000451000014141": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300000451000014142": {
    "found": false,
    "checked": "2026-11-28"
@@ -23162,6 +23921,10 @@
   "1A4120300000451000014584": {
    "found": false,
    "checked": "2026-12-14"
+  },
+  "1A4120300000451000014754": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000452000000041": {
    "found": true,
@@ -24771,6 +25534,18 @@
    "found": false,
    "checked": "2026-12-10"
   },
+  "1A41203000004B3000029103": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000004B3000029104": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000004B3000029105": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A41203000004B3000029372": {
    "found": false,
    "checked": "2026-12-16"
@@ -25724,6 +26499,10 @@
   "1A41203000004CC000030796": {
    "found": false,
    "checked": "2026-12-03"
+  },
+  "1A41203000004CC000031264": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A41203000004CD000001011": {
    "found": false,
@@ -28901,6 +29680,14 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A41203000004EB000044275": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000004EB000044277": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A41203000004EB000046473": {
    "found": false,
    "checked": "2026-12-10"
@@ -30725,6 +31512,18 @@
   "1A4120300000529000097629": {
    "found": false,
    "checked": "2026-12-15"
+  },
+  "1A4120300000529000097847": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000529000097853": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000529000097858": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000596000001287": {
    "found": true,
@@ -35985,6 +36784,10 @@
    "found": false,
    "checked": "2026-12-09"
   },
+  "1A412030000070B000081078": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A412030000070B000081187": {
    "found": false,
    "checked": "2026-12-16"
@@ -36410,6 +37213,31 @@
    "coaFile": true,
    "checked": "2026-11-25"
   },
+  "1A4120300000A2B000000744": {
+   "found": true,
+   "facility": "Capital Region Co. INC",
+   "product": "Golden Garden Flower Super Boof 3.5g(2)",
+   "strain": "Hybrid",
+   "packaged": "2026-10-09",
+   "tested": "2026-10-19",
+   "harvested": "2026-09-23",
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300000A2B000000760",
+   "thc": 27.366,
+   "cbd": 0.048,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.69,
+    "FARNESENE": 0.15,
+    "HUMULENE": 0.24,
+    "LIMONENE": 0.26,
+    "LINALOOL": 0.15
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 203176,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
   "1A4120300000A2B000001010": {
    "found": true,
    "facility": "Capital Region Co. INC",
@@ -36590,6 +37418,57 @@
    "labDoc": 56035,
    "coaFile": true,
    "checked": "2026-11-04"
+  },
+  "1A4120300000A2B000001138": {
+   "found": true,
+   "facility": "Capital Region Co. INC",
+   "product": "Golden Garden Flower Blue Lobster 3.5g",
+   "strain": "Hybrid",
+   "packaged": "2026-11-10",
+   "tested": "2026-10-19",
+   "harvested": "2026-09-23",
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300000A2B000000767",
+   "thc": 27.021,
+   "cbd": 0.049,
+   "terpenesTotal": 1.54,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.69,
+    "FARNESENE": 0.19,
+    "HUMULENE": 0.23,
+    "LIMONENE": 0.24,
+    "LINALOOL": 0.15
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 203503,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300000A2B000001143": {
+   "found": true,
+   "facility": "Capital Region Co. INC",
+   "product": "Golden Garden Flower Super Silver Haze 3.5g",
+   "strain": "Hybrid",
+   "packaged": "2026-11-11",
+   "tested": "2026-10-19",
+   "harvested": "2026-09-23",
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300000A2B000000768",
+   "thc": 28.006,
+   "cbd": 0.053,
+   "terpenesTotal": 1.5,
+   "terpenes": {
+    "BISABOLOL": 0.09,
+    "CARYOPHYLLENE": 0.67,
+    "FARNESENE": 0.12,
+    "HUMULENE": 0.22,
+    "LIMONENE": 0.23,
+    "LINALOOL": 0.16
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 203502,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A4120300000A2B000001147": {
    "found": true,
@@ -39097,6 +39976,10 @@
   "1A4120300000BBF000068081": {
    "found": false,
    "checked": "2026-11-02"
+  },
+  "1A4120300000BBF000070529": {
+   "found": false,
+   "checked": "2026-12-16"
   },
   "1A4120300000BBF000070534": {
    "found": false,
@@ -57674,6 +58557,34 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300001207000000900": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000901": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000902": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000903": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000904": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000905": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001207000000906": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300001209000002346": {
    "found": false,
    "checked": "2026-09-29"
@@ -64646,6 +65557,26 @@
    "found": false,
    "checked": "2026-11-27"
   },
+  "1A41203000016B4000007951": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000016B4000007952": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000016B4000007953": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000016B4000007958": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000016B4000007959": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A41203000016B4000008004": {
    "found": false,
    "checked": "2026-12-14"
@@ -66178,6 +67109,10 @@
    "found": false,
    "checked": "2026-09-29"
   },
+  "1A41203000018B1000052471": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A41203000018B1000052472": {
    "found": false,
    "checked": "2026-10-21"
@@ -67024,11 +67959,11 @@
   },
   "1A41203000018B1000082415": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082416": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082417": {
    "found": false,
@@ -67036,7 +67971,7 @@
   },
   "1A41203000018B1000082418": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082419": {
    "found": false,
@@ -67044,23 +67979,23 @@
   },
   "1A41203000018B1000082420": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082421": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082422": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082423": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082424": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082445": {
    "found": false,
@@ -67076,11 +68011,11 @@
   },
   "1A41203000018B1000082512": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082513": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000082819": {
    "found": false,
@@ -67156,11 +68091,11 @@
   },
   "1A41203000018B1000084782": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000084783": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000084787": {
    "found": false,
@@ -67188,15 +68123,15 @@
   },
   "1A41203000018B1000085105": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085106": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085107": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085108": {
    "found": false,
@@ -67204,31 +68139,31 @@
   },
   "1A41203000018B1000085109": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085110": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085111": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085112": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085113": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085114": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085115": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000085860": {
    "found": false,
@@ -67236,7 +68171,7 @@
   },
   "1A41203000018B1000085861": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000086353": {
    "found": false,
@@ -67332,7 +68267,7 @@
   },
   "1A41203000018B1000089689": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000089756": {
    "found": false,
@@ -67360,7 +68295,7 @@
   },
   "1A41203000018B1000090281": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000090282": {
    "found": false,
@@ -67412,7 +68347,7 @@
   },
   "1A41203000018B1000090995": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000090996": {
    "found": false,
@@ -67428,7 +68363,7 @@
   },
   "1A41203000018B1000091074": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000091404": {
    "found": false,
@@ -67604,7 +68539,7 @@
   },
   "1A41203000018B1000092504": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018B1000092505": {
    "found": false,
@@ -70694,11 +71629,11 @@
   },
   "1A41203000018BD000001004": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018BD000001007": {
    "found": false,
-   "checked": "2026-09-29"
+   "checked": "2026-12-16"
   },
   "1A41203000018BD000001206": {
    "found": false,
@@ -76429,6 +77364,38 @@
    "found": false,
    "checked": "2026-12-09"
   },
+  "1A4120300001AA1000126366": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126367": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126373": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126374": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126375": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126376": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126377": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300001AA1000126378": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300001AA1000127016": {
    "found": false,
    "checked": "2026-12-15"
@@ -80101,6 +81068,39 @@
    "labLicense": "OCM-CPL-24-00006-L1",
    "labDoc": 69149,
    "coaFile": true
+  },
+  "1A4120300001CFC000000251": {
+   "found": true,
+   "facility": "Budding Bliss Farm LLC",
+   "product": "8th jar - Trop Cherry - 3.5g",
+   "strain": "Trop Cherry",
+   "packaged": "2026-12-15",
+   "tested": "2026-12-02",
+   "harvested": "2026-11-06",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300001D6B000000034",
+   "thc": 19.9406,
+   "cbd": 0.0,
+   "terpenesTotal": 1.33,
+   "terpenes": {
+    "BISABOLOL": 0.04,
+    "CARYOPHYLLENE": 0.33,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.35,
+    "LINALOOL": 0.27,
+    "MYRCENE": 0.02,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.03,
+    "PINENE_BETA": 0.04,
+    "TERPINEOL": 0.04,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 241645,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A4120300001CFC000000361": {
    "found": false,
@@ -91214,6 +92214,26 @@
    "found": false,
    "checked": "2026-11-19"
   },
+  "1A41203000037DF000000755": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000037DF000000756": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000037DF000000757": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000037DF000000758": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
+  "1A41203000037DF000000759": {
+   "found": false,
+   "checked": "2026-12-16"
+  },
   "1A4120300003B62000000495": {
    "found": false,
    "checked": "2026-09-29"
@@ -93950,6 +94970,170 @@
    "labDoc": 161779,
    "coaFile": true,
    "checked": "2026-12-13"
+  },
+  "1A4120300004396000012863": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke | WRLD | 3.5g | Pink Clouds",
+   "strain": "Pink Clouds",
+   "packaged": "2026-12-09",
+   "tested": "2026-05-09",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000001112",
+   "thc": 30.945,
+   "cbd": 0.0,
+   "terpenesTotal": 1.11,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.18,
+    "LIMONENE": 0.24,
+    "LINALOOL": 0.38,
+    "MYRCENE": 0.26
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": null,
+   "coaFile": false,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012864": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke - WRLD - Red Zprite - 3.5g",
+   "strain": "Red Zprite",
+   "packaged": "2026-12-09",
+   "tested": "2026-04-07",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000000656",
+   "thc": 28.529,
+   "cbd": 0.0,
+   "terpenesTotal": 1.09,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.19,
+    "LIMONENE": 0.21,
+    "LINALOOL": 0.43,
+    "MYRCENE": 0.19
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 68244,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012865": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke - WRLD - Velvet Gushers - 3.5g",
+   "strain": "Velvet Gushers",
+   "packaged": "2026-12-09",
+   "tested": "2026-04-07",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000000657",
+   "thc": 31.077,
+   "cbd": 0.0,
+   "terpenesTotal": 1.22,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.2,
+    "FARNESENE": 0.07,
+    "LIMONENE": 0.23,
+    "LINALOOL": 0.46,
+    "MYRCENE": 0.2
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 68243,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012866": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke - Electric Peanut Butter Cookie - 3.5g Jars",
+   "strain": "Electric Peanut Butter Cookie",
+   "packaged": "2026-12-09",
+   "tested": "2026-03-18",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000000196",
+   "thc": 16.743,
+   "cbd": 0.0,
+   "terpenesTotal": 0.19,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.11,
+    "TERPINOLENE": 0.07
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 56146,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012868": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke | 3.5g | Jar | Zoap",
+   "strain": "Zoap",
+   "packaged": "2026-12-09",
+   "tested": "2026-06-19",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000001511",
+   "thc": 16.221,
+   "cbd": 0.0,
+   "terpenesTotal": 0.38,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.26,
+    "HUMULENE": 0.12
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 126864,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012869": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke | 3.5g | Jar | Galactic Runtz",
+   "strain": "Galactic Runtz",
+   "packaged": "2026-12-09",
+   "tested": "2026-06-19",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000001513",
+   "thc": 17.168,
+   "cbd": 0.0,
+   "terpenesTotal": 0.33,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.09,
+    "LINALOOL": 0.19
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 126756,
+   "coaFile": true,
+   "checked": "2026-12-16"
+  },
+  "1A4120300004396000012870": {
+   "found": true,
+   "facility": "Lunulata LLC",
+   "product": "Smoke | 3.5g Jars | Permanent Marker",
+   "strain": "Permanent Marker",
+   "packaged": "2026-12-09",
+   "tested": "2026-03-18",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300004396000006896",
+   "thc": 22.016,
+   "cbd": 0.0,
+   "terpenesTotal": 0.85,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.16,
+    "LIMONENE": 0.08,
+    "LINALOOL": 0.38,
+    "MYRCENE": 0.07,
+    "TERPINEOL": 0.08
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 161779,
+   "coaFile": true,
+   "checked": "2026-12-16"
   },
   "1A4120300004396000012994": {
    "found": true,
@@ -97528,10 +98712,7 @@
   "1A4120300000149000030434": "2026-12-15",
   "1A4120300000149000030437": "2026-12-15",
   "1A4120300000149000030454": "2026-12-15",
-  "1A4120300000149000030455": "2026-12-15",
   "1A412030000014A000001229": "2026-11-18",
-  "1A412030000014A000001235": "2026-12-15",
-  "1A412030000014A000001275": "2026-12-15",
   "1A412030000014E000001265": "2026-11-04",
   "1A412030000019E000113693": "2026-10-08",
   "1A412030000019E000121422": "2026-10-08",
@@ -97569,7 +98750,6 @@
   "1A4120300000205000006109": "2026-11-08",
   "1A4120300000205000006958": "2026-10-08",
   "1A4120300000205000008825": "2026-10-08",
-  "1A4120300000205000012237": "2026-12-15",
   "1A4120300000205000013760": "2026-11-19",
   "1A4120300000205000014911": "2026-11-25",
   "1A4120300000205000022115": "2026-11-12",
@@ -97676,7 +98856,6 @@
   "1A4120300000216000133670": "2026-10-08",
   "1A4120300000216000133671": "2026-10-08",
   "1A4120300000216000138785": "2026-10-08",
-  "1A4120300000216000139535": "2026-11-25",
   "1A4120300000216000144464": "2026-12-09",
   "1A4120300000216000144465": "2026-12-09",
   "1A4120300000216000144466": "2026-12-09",
@@ -97778,7 +98957,6 @@
   "1A4120300000216000156268": "2026-11-23",
   "1A4120300000216000156271": "2026-11-23",
   "1A4120300000216000156283": "2026-11-23",
-  "1A4120300000216000156286": "2026-12-15",
   "1A4120300000216000156459": "2026-11-25",
   "1A4120300000216000156460": "2026-11-25",
   "1A4120300000216000156461": "2026-11-25",
@@ -97861,7 +99039,6 @@
   "1A412030000022C000008392": "2026-12-08",
   "1A412030000022C000008594": "2026-11-08",
   "1A412030000022C000008595": "2026-11-08",
-  "1A412030000022C000008642": "2026-12-15",
   "1A412030000022C000009280": "2026-11-05",
   "1A412030000022C000009301": "2026-11-05",
   "1A412030000022C000009324": "2026-12-08",
@@ -97894,7 +99071,6 @@
   "1A412030000022C000010967": "2026-11-20",
   "1A412030000022C000010982": "2026-11-24",
   "1A412030000022C000011101": "2026-12-11",
-  "1A412030000022C000011108": "2026-12-15",
   "1A412030000022C000011123": "2026-12-11",
   "1A412030000022C000011134": "2026-12-09",
   "1A412030000022C000011220": "2026-12-11",
@@ -97930,17 +99106,10 @@
   "1A412030000025A000040636": "2026-10-08",
   "1A412030000025A000040638": "2026-10-08",
   "1A412030000025D000002185": "2026-10-08",
-  "1A412030000025D000002212": "2026-12-15",
-  "1A412030000025D000002320": "2026-12-15",
   "1A412030000025D000002352": "2026-10-08",
   "1A412030000025D000002811": "2026-10-08",
   "1A412030000025D000002896": "2026-10-08",
   "1A412030000025D000002897": "2026-10-08",
-  "1A412030000025D000002899": "2026-12-15",
-  "1A412030000025D000002900": "2026-12-15",
-  "1A412030000025D000002984": "2026-12-15",
-  "1A412030000025D000002986": "2026-12-15",
-  "1A412030000025D000003027": "2026-12-15",
   "1A4120300000268000009053": "2026-10-08",
   "1A4120300000268000013043": "2026-10-08",
   "1A4120300000268000018342": "2026-10-08",
@@ -97950,7 +99119,6 @@
   "1A4120300000268000030970": "2026-10-08",
   "1A4120300000268000030979": "2026-10-08",
   "1A4120300000268000031284": "2026-11-12",
-  "1A4120300000268000037915": "2026-12-15",
   "1A4120300000268000051962": "2026-10-08",
   "1A4120300000268000054431": "2026-11-18",
   "1A4120300000268000059131": "2026-10-08",
@@ -97988,20 +99156,13 @@
   "1A4120300000268000082975": "2026-11-12",
   "1A4120300000268000086060": "2026-11-12",
   "1A4120300000268000087021": "2026-12-08",
-  "1A4120300000268000087022": "2026-12-15",
   "1A4120300000268000087081": "2026-11-25",
   "1A4120300000268000087125": "2026-11-12",
-  "1A4120300000268000092490": "2026-12-15",
-  "1A4120300000268000094286": "2026-12-15",
   "1A4120300000268000094545": "2026-12-08",
-  "1A4120300000268000095276": "2026-12-15",
   "1A4120300000268000095344": "2026-12-08",
   "1A4120300000268000095365": "2026-12-08",
-  "1A4120300000268000095394": "2026-12-15",
   "1A4120300000268000095951": "2026-12-08",
   "1A4120300000268000095964": "2026-12-08",
-  "1A4120300000268000096179": "2026-12-15",
-  "1A4120300000268000097705": "2026-12-15",
   "1A412030000026B000000302": "2026-10-08",
   "1A412030000026B000000348": "2026-10-08",
   "1A412030000026B000000391": "2026-10-08",
@@ -98133,7 +99294,6 @@
   "1A4120300000283000067821": "2026-11-20",
   "1A4120300000283000068079": "2026-12-08",
   "1A4120300000283000068195": "2026-11-25",
-  "1A4120300000283000068674": "2026-12-15",
   "1A4120300000283000068759": "2026-11-20",
   "1A4120300000283000069114": "2026-12-08",
   "1A4120300000283000069133": "2026-11-23",
@@ -98144,7 +99304,6 @@
   "1A4120300000283000070629": "2026-12-08",
   "1A4120300000283000071000": "2026-12-08",
   "1A4120300000283000071084": "2026-12-08",
-  "1A4120300000283000072785": "2026-12-15",
   "1A4120300000294000000557": "2026-11-25",
   "1A4120300000294000001301": "2026-11-20",
   "1A4120300000294000001767": "2026-11-20",
@@ -98154,7 +99313,6 @@
   "1A4120300000294000002460": "2026-11-19",
   "1A4120300000294000002498": "2026-11-20",
   "1A4120300000294000002500": "2026-11-20",
-  "1A4120300000299000001072": "2026-12-15",
   "1A41203000002C1000025783": "2026-10-08",
   "1A41203000002C1000048966": "2026-10-08",
   "1A41203000002C1000048978": "2026-10-08",
@@ -98245,16 +99403,7 @@
   "1A41203000002C1000083424": "2026-12-08",
   "1A41203000002C1000083425": "2026-12-08",
   "1A41203000002C1000083436": "2026-12-08",
-  "1A4120300000321000001137": "2026-12-15",
-  "1A4120300000321000002053": "2026-12-15",
-  "1A4120300000321000002349": "2026-12-15",
-  "1A4120300000321000002421": "2026-12-15",
-  "1A4120300000321000002489": "2026-12-15",
-  "1A4120300000321000002559": "2026-12-15",
-  "1A4120300000321000002641": "2026-12-15",
   "1A4120300000321000002815": "2026-11-24",
-  "1A4120300000321000002827": "2026-12-15",
-  "1A4120300000321000002860": "2026-12-15",
   "1A412030000038D000004608": "2026-10-08",
   "1A412030000038D000004613": "2026-10-08",
   "1A412030000038D000004616": "2026-10-08",
@@ -98375,7 +99524,6 @@
   "1A4120300000451000014073": "2026-11-25",
   "1A4120300000451000014074": "2026-11-25",
   "1A4120300000451000014130": "2026-11-25",
-  "1A4120300000451000014141": "2026-12-15",
   "1A4120300000452000000098": "2026-10-08",
   "1A4120300000452000000102": "2026-10-08",
   "1A4120300000452000000119": "2026-10-08",
@@ -98448,7 +99596,6 @@
   "1A41203000004CC000030480": "2026-11-25",
   "1A41203000004CC000030481": "2026-11-25",
   "1A41203000004CC000030484": "2026-11-25",
-  "1A41203000004CC000031264": "2026-12-15",
   "1A41203000004D2000000841": "2026-10-08",
   "1A41203000004D2000000842": "2026-10-08",
   "1A41203000004EB000001163": "2026-10-08",
@@ -98889,7 +100036,6 @@
   "1A41203000018B1000109982": "2026-12-08",
   "1A41203000018B1000109983": "2026-12-08",
   "1A41203000018B1000109984": "2026-12-08",
-  "1A41203000018B1000109985": "2026-12-08",
   "1A41203000018B1000109986": "2026-12-08",
   "1A41203000018B1000109987": "2026-12-08",
   "1A41203000018B1000109989": "2026-12-08",
