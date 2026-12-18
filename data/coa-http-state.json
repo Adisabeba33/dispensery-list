@@ -12,7 +12,7 @@
     "errors": 0
   },
   "https://headytree.com": {
-    "errors": 1
+    "errors": 0
   },
   "https://www.hurleygrown.com": {
     "errors": 0
@@ -165,13 +165,13 @@
     "errors": 0
   },
   "https://www.sauce.house": {
-    "errors": 1
+    "errors": 0
   },
   "https://www.zoocannabisny.com": {
     "errors": 0
   },
   "https://www.growingheartgreens.com": {
-    "errors": 2
+    "errors": 0
   },
   "https://www.centralprocessorsny.com": {
     "errors": 0
@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 44,
-    "blockedUntil": "2026-12-17T20:47:08.646954+00:00"
+    "errors": 45,
+    "blockedUntil": "2026-12-19T16:53:50.026170+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -254,18 +254,18 @@
     "errors": 0
   },
   "https://stranman.com": {
-    "errors": 1
+    "errors": 0
   },
   "https://fyreny.com": {
     "errors": 0
   },
   "https://v1": {
-    "errors": 47,
-    "blockedUntil": "2026-12-17T20:45:13.142790+00:00"
+    "errors": 48,
+    "blockedUntil": "2026-12-19T16:51:54.535205+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 47,
-    "blockedUntil": "2026-12-17T20:45:42.633960+00:00"
+    "errors": 48,
+    "blockedUntil": "2026-12-19T16:52:24.069248+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
