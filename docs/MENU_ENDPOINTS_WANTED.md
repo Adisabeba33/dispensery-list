@@ -1,6 +1,6 @@
 # Магазины, которым нужен адрес меню
 
-Работающих магазинов в реестре: **348**. Обход заходит в **263**, полку отдают **244**.
+Работающих магазинов в реестре: **348**. Обход заходит в **263**, полку отдают **245**.
 
 Этот файл собирается скриптом `scripts/menu-endpoints-wanted.py` по последнему прогону — правит его не рука, а следующий запуск.
 
@@ -29,7 +29,7 @@
 
 Проверить перед коммитом: `python scripts/validate-menu-endpoints.py`.
 
-## Пусто — 19
+## Пусто — 18
 
 | Магазин | Город | Сайт | Почему пусто |
 |---|---|---|---|
@@ -43,7 +43,6 @@
 | HAPPY BUDS BROOKLYN | Brooklyn | https://www.happybudsbk.com | страница вернула ноль товаров |
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
-| House of Strains II ✳️ | Flushing | https://houseofstrains.com | прочитано 25 товаров, ни один не цветок |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
 | Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
@@ -51,18 +50,19 @@
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
 | SUMMIT CANNABIS DISPENSARY | Staten Island | https://www.thesummitny.com/shop | страница вернула ноль товаров |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
-| MECCA CANNABIS | Woodhaven | https://meccany.com | страница вернула ноль товаров |
+| MECCA CANNABIS | Woodhaven | https://meccany.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 2
+## Полка читается не до конца — 3
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 20 | 235 | https://www.newamsterdam.nyc |
-| OZ Dispensary | 88 | 152 | https://ozdispensary.com/ |
+| Leafy NYC II LLC | 19 | 294 | https://www.newamsterdam.nyc |
+| DAGGA LLC | 3 | 90 | https://justalittlehigher.com/ |
+| OZ Dispensary | 88 | 150 | https://ozdispensary.com/ |
 
 ## Сюда не ходим
 
