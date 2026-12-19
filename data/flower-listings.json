@@ -949064,7 +949064,7 @@
   {
     "listingId": "pacha-banana-purse-7-whole-flower",
     "licenseNumber": "OCM-MICR-24-000204",
-    "capturedAt": "2026-12-18T15:38:48Z",
+    "capturedAt": "2026-12-19T15:54:48Z",
     "strainNameRaw": "Banana Purse #7 Whole Flower",
     "strainNameCanonical": "Banana Purse #7",
     "brand": "Pacha",
@@ -949099,7 +949099,7 @@
         "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-18T15:38:48Z"
+        "retrievedAt": "2026-12-19T15:54:48Z"
       }
     ],
     "warnings": []
@@ -949107,7 +949107,7 @@
   {
     "listingId": "pacha-black-maple-whole-flower",
     "licenseNumber": "OCM-MICR-24-000204",
-    "capturedAt": "2026-12-18T15:38:48Z",
+    "capturedAt": "2026-12-19T15:54:48Z",
     "strainNameRaw": "Black Maple Whole Flower",
     "strainNameCanonical": "Black Maple",
     "brand": "Pacha",
@@ -949142,7 +949142,50 @@
         "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-18T15:38:48Z"
+        "retrievedAt": "2026-12-19T15:54:48Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "sp-farms-blue-lobster-1-whole-flower",
+    "licenseNumber": "OCM-MICR-24-000204",
+    "capturedAt": "2026-12-19T15:54:48Z",
+    "strainNameRaw": "Blue Lobster 1 Whole Flower",
+    "strainNameCanonical": "Blue Lobster 1",
+    "brand": "SP Farms",
+    "brandKey": "sp",
+    "lineage": "INDICA",
+    "thcPercent": null,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      28
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-19T15:54:48Z"
       }
     ],
     "warnings": []
@@ -949150,7 +949193,7 @@
   {
     "listingId": "pacha-blue-zushi-whole-flower",
     "licenseNumber": "OCM-MICR-24-000204",
-    "capturedAt": "2026-12-18T15:38:48Z",
+    "capturedAt": "2026-12-19T15:54:48Z",
     "strainNameRaw": "Blue Zushi Whole Flower",
     "strainNameCanonical": "Blue Zushi",
     "brand": "Pacha",
@@ -949185,7 +949228,7 @@
         "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-18T15:38:48Z"
+        "retrievedAt": "2026-12-19T15:54:48Z"
       }
     ],
     "warnings": []
@@ -949193,7 +949236,7 @@
   {
     "listingId": "pacha-crunch-berries-whole-flower",
     "licenseNumber": "OCM-MICR-24-000204",
-    "capturedAt": "2026-12-18T15:38:48Z",
+    "capturedAt": "2026-12-19T15:54:48Z",
     "strainNameRaw": "Crunch Berries Whole Flower",
     "strainNameCanonical": "Crunch Berries",
     "brand": "Pacha",
@@ -949228,7 +949271,50 @@
         "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-18T15:38:48Z"
+        "retrievedAt": "2026-12-19T15:54:48Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "sp-farms-diamond-breeze-whole-flower",
+    "licenseNumber": "OCM-MICR-24-000204",
+    "capturedAt": "2026-12-19T15:54:48Z",
+    "strainNameRaw": "Diamond Breeze Whole Flower",
+    "strainNameCanonical": "Diamond Breeze",
+    "brand": "SP Farms",
+    "brandKey": "sp",
+    "lineage": "HYBRID",
+    "thcPercent": null,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-19T15:54:48Z"
       }
     ],
     "warnings": []
@@ -949236,7 +949322,7 @@
   {
     "listingId": "pacha-diesel-runtz-whole-flower",
     "licenseNumber": "OCM-MICR-24-000204",
-    "capturedAt": "2026-12-18T15:38:48Z",
+    "capturedAt": "2026-12-19T15:54:48Z",
     "strainNameRaw": "Diesel Runtz Whole Flower",
     "strainNameCanonical": "Diesel Runtz",
     "brand": "Pacha",
@@ -949271,7 +949357,93 @@
         "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-18T15:38:48Z"
+        "retrievedAt": "2026-12-19T15:54:48Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "sp-farms-old-people-candy-1-whole-flower",
+    "licenseNumber": "OCM-MICR-24-000204",
+    "capturedAt": "2026-12-19T15:54:48Z",
+    "strainNameRaw": "Old People Candy 1 Whole Flower",
+    "strainNameCanonical": "Old People Candy 1",
+    "brand": "SP Farms",
+    "brandKey": "sp",
+    "lineage": "SATIVA",
+    "thcPercent": null,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      28
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-19T15:54:48Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "sp-farms-pineapple-ghost-whole-flower",
+    "licenseNumber": "OCM-MICR-24-000204",
+    "capturedAt": "2026-12-19T15:54:48Z",
+    "strainNameRaw": "Pineapple Ghost Whole Flower",
+    "strainNameCanonical": "Pineapple Ghost",
+    "brand": "SP Farms",
+    "brandKey": "sp",
+    "lineage": "HYBRID",
+    "thcPercent": null,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://www.pachadispensary.com/shop?meadowQuery=menu%3Ddelivery",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-19T15:54:48Z"
       }
     ],
     "warnings": []
