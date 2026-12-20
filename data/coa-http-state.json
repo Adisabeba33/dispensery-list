@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 45,
-    "blockedUntil": "2026-12-19T16:53:50.026170+00:00"
+    "errors": 46,
+    "blockedUntil": "2026-12-21T16:19:59.354496+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 48,
-    "blockedUntil": "2026-12-19T16:51:54.535205+00:00"
+    "errors": 49,
+    "blockedUntil": "2026-12-21T16:18:03.858209+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 48,
-    "blockedUntil": "2026-12-19T16:52:24.069248+00:00"
+    "errors": 49,
+    "blockedUntil": "2026-12-21T16:18:33.405416+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
