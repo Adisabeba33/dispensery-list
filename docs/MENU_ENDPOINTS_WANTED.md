@@ -41,9 +41,9 @@
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
 | HAPPY BUDS BROOKLYN | Brooklyn | https://www.happybudsbk.com | страница вернула ноль товаров |
+| Weedly NYC | Brooklyn | https://weedlynyc.com | страница вернула ноль товаров |
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
-| House of Strains II ✳️ | Flushing | https://houseofstrains.com | прочитано 25 товаров, ни один не цветок |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
 | Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
@@ -55,15 +55,14 @@
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 3
+## Полка читается не до конца — 2
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 20 | 282 | https://www.newamsterdam.nyc |
-| OZ Dispensary | 88 | 148 | https://ozdispensary.com/ |
-| ESH | 305 | 385 | https://esh.us |
+| Leafy NYC II LLC | 19 | 258 | https://www.newamsterdam.nyc |
+| OZ Dispensary | 89 | 147 | https://ozdispensary.com/ |
 
 ## Сюда не ходим
 
