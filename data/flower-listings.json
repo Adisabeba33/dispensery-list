@@ -1340601,9 +1340601,95 @@
     "warnings": []
   },
   {
+    "listingId": "black-rabbit-4-chem-sake",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "4 Chem Sake",
+    "strainNameCanonical": "4 Chem Sake",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 23.05,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-african-haze-11-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "African Haze #11 - Craft Small Batch",
+    "strainNameCanonical": "African Haze #11",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 22.16,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
     "listingId": "rythm-afternoon-delight-4",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Afternoon Delight #4",
     "strainNameCanonical": "Afternoon Delight #4",
     "brand": "RYTHM",
@@ -1340638,7 +1340724,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340646,7 +1340732,7 @@
   {
     "listingId": "runtz-amaretto-di-limon",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Amaretto Di Limon",
     "strainNameCanonical": "Amaretto Di Limon",
     "brand": "Runtz",
@@ -1340681,7 +1340767,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340689,7 +1340775,7 @@
   {
     "listingId": "runtz-amaretto-di-limon-mini-s",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Amaretto Di Limon - Mini's",
     "strainNameCanonical": "Amaretto Di Limon - Mini's",
     "brand": "Runtz",
@@ -1340724,7 +1340810,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340732,7 +1340818,7 @@
   {
     "listingId": "rolling-green-amaretto-sour",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Amaretto Sour",
     "strainNameCanonical": "Amaretto Sour",
     "brand": "Rolling Green",
@@ -1340767,7 +1340853,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340775,7 +1340861,7 @@
   {
     "listingId": "connected-cannabis-co-ambrozia",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Ambrozia",
     "strainNameCanonical": "Ambrozia",
     "brand": "Connected Cannabis Co",
@@ -1340810,50 +1340896,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "rythm-animal-face",
-    "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
-    "strainNameRaw": "Animal Face",
-    "strainNameCanonical": "Animal Face",
-    "brand": "RYTHM",
-    "brandKey": "rythm",
-    "lineage": "INDICA",
-    "thcPercent": 35.46,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "NONE",
-      "profile": [],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": null,
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      3.5
-    ],
-    "productUrl": null,
-    "description": null,
-    "sources": [
-      {
-        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340861,7 +1340904,7 @@
   {
     "listingId": "rythm-animal-scout",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Animal Scout",
     "strainNameCanonical": "Animal Scout",
     "brand": "RYTHM",
@@ -1340896,7 +1340939,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340904,7 +1340947,7 @@
   {
     "listingId": "alien-labs-atomic-apple",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Atomic Apple",
     "strainNameCanonical": "Atomic Apple",
     "brand": "Alien Labs",
@@ -1340940,7 +1340983,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340948,7 +1340991,7 @@
   {
     "listingId": "connected-cannabis-co-bad-apple",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Bad Apple",
     "strainNameCanonical": "Bad Apple",
     "brand": "Connected Cannabis Co",
@@ -1340983,7 +1341026,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1340991,7 +1341034,7 @@
   {
     "listingId": "alpine-agronomy-banaffy-taffy-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Banaffy Taffy - Craft Small Batch",
     "strainNameCanonical": "Banaffy Taffy",
     "brand": "Alpine Agronomy",
@@ -1341026,7 +1341069,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341034,7 +1341077,7 @@
   {
     "listingId": "the-kolektor-big-apple-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Big Apple - Craft Small Batch",
     "strainNameCanonical": "Big Apple",
     "brand": "The Kolektor",
@@ -1341069,7 +1341112,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341077,7 +1341120,7 @@
   {
     "listingId": "connected-cannabis-co-biscotti",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Biscotti",
     "strainNameCanonical": "Biscotti",
     "brand": "Connected Cannabis Co",
@@ -1341112,7 +1341155,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341120,7 +1341163,7 @@
   {
     "listingId": "alien-labs-biskant",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Biskanté",
     "strainNameCanonical": "Biskanté",
     "brand": "Alien Labs",
@@ -1341155,7 +1341198,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341163,7 +1341206,7 @@
   {
     "listingId": "alien-labs-bk-satellite",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "BK Satellite",
     "strainNameCanonical": "BK Satellite",
     "brand": "Alien Labs",
@@ -1341198,7 +1341241,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341206,7 +1341249,7 @@
   {
     "listingId": "the-kolektor-black-maple",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Black Maple",
     "strainNameCanonical": "Black Maple",
     "brand": "The Kolektor",
@@ -1341241,7 +1341284,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341249,7 +1341292,7 @@
   {
     "listingId": "doobie-labs-blue-diesel",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Blue Diesel",
     "strainNameCanonical": "Blue Diesel",
     "brand": "Doobie Labs",
@@ -1341284,7 +1341327,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341292,7 +1341335,7 @@
   {
     "listingId": "smoakland-blue-dream",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Blue Dream",
     "strainNameCanonical": "Blue Dream",
     "brand": "Smoakland",
@@ -1341327,7 +1341370,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341335,7 +1341378,7 @@
   {
     "listingId": "doobie-labs-blue-lobster",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Blue Lobster",
     "strainNameCanonical": "Blue Lobster",
     "brand": "Doobie Labs",
@@ -1341370,7 +1341413,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341378,7 +1341421,7 @@
   {
     "listingId": "bouk-t-blue-nerdz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Blue Nerdz",
     "strainNameCanonical": "Blue Nerdz",
     "brand": "Boukét",
@@ -1341413,7 +1341456,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341421,7 +1341464,7 @@
   {
     "listingId": "rolling-green-blue-nerdz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Blue Nerdz",
     "strainNameCanonical": "Blue Nerdz",
     "brand": "Rolling Green",
@@ -1341456,50 +1341499,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "major-blueberriez-craft-small-batch",
-    "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
-    "strainNameRaw": "BlueberrieZ - Craft Small Batch",
-    "strainNameCanonical": "BlueberrieZ",
-    "brand": "Major",
-    "brandKey": "major",
-    "lineage": "HYBRID",
-    "thcPercent": 29.72,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "NONE",
-      "profile": [],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": null,
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      3.5
-    ],
-    "productUrl": null,
-    "description": null,
-    "sources": [
-      {
-        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341507,7 +1341507,7 @@
   {
     "listingId": "alien-labs-brainwash",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Brainwash",
     "strainNameCanonical": "Brainwash",
     "brand": "Alien Labs",
@@ -1341542,7 +1341542,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341550,7 +1341550,7 @@
   {
     "listingId": "rythm-brownie-points",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Brownie Points",
     "strainNameCanonical": "Brownie Points",
     "brand": "RYTHM",
@@ -1341585,7 +1341585,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341593,7 +1341593,7 @@
   {
     "listingId": "rythm-brownie-scout",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Brownie Scout",
     "strainNameCanonical": "Brownie Scout",
     "brand": "RYTHM",
@@ -1341628,7 +1341628,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341636,7 +1341636,7 @@
   {
     "listingId": "super-dope-bubblegum-popperz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Bubblegum Popperz",
     "strainNameCanonical": "Bubblegum Popperz",
     "brand": "Super Dope",
@@ -1341671,7 +1341671,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341679,7 +1341679,7 @@
   {
     "listingId": "major-candy-blues-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Candy Blues - Craft Small Batch",
     "strainNameCanonical": "Candy Blues",
     "brand": "Major",
@@ -1341714,7 +1341714,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341722,7 +1341722,7 @@
   {
     "listingId": "voice-of-the-plant-chemdawg-x-rainbow-beltz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Chemdawg x Rainbow Beltz",
     "strainNameCanonical": "Chemdawg x Rainbow Beltz",
     "brand": "Voice Of The Plant",
@@ -1341757,7 +1341757,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341765,7 +1341765,7 @@
   {
     "listingId": "craft-cartel-chemlato",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Chemlato",
     "strainNameCanonical": "Chemlato",
     "brand": "Craft Cartel",
@@ -1341800,7 +1341800,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341808,7 +1341808,7 @@
   {
     "listingId": "rythm-cherry-maui-wowie",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Cherry Maui Wowie",
     "strainNameCanonical": "Cherry Maui Wowie",
     "brand": "RYTHM",
@@ -1341843,7 +1341843,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341851,7 +1341851,7 @@
   {
     "listingId": "super-dope-cherry-popperz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Cherry Popperz",
     "strainNameCanonical": "Cherry Popperz",
     "brand": "Super Dope",
@@ -1341886,7 +1341886,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341894,7 +1341894,7 @@
   {
     "listingId": "hurley-grown-chivo",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Chivo",
     "strainNameCanonical": "Chivo",
     "brand": "Hurley Grown",
@@ -1341929,7 +1341929,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341937,7 +1341937,7 @@
   {
     "listingId": "claybourne-cobra-kush-gold-cuts",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Cobra Kush - Gold Cuts",
     "strainNameCanonical": "Cobra Kush - Gold Cuts",
     "brand": "Claybourne",
@@ -1341972,7 +1341972,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1341980,7 +1341980,7 @@
   {
     "listingId": "alien-labs-cosmic-cereal",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Cosmic Cereal",
     "strainNameCanonical": "Cosmic Cereal",
     "brand": "Alien Labs",
@@ -1342015,7 +1342015,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342023,7 +1342023,7 @@
   {
     "listingId": "the-mechanic-farm-crunch-berries",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Crunch Berries",
     "strainNameCanonical": "Crunch Berries",
     "brand": "The Mechanic Farm",
@@ -1342058,7 +1342058,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342066,7 +1342066,7 @@
   {
     "listingId": "the-mechanic-farm-d-lish",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "D-Lish",
     "strainNameCanonical": "D-Lish",
     "brand": "The Mechanic Farm",
@@ -1342101,7 +1342101,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342109,7 +1342109,7 @@
   {
     "listingId": "wizard-trees-dark-matter",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Dark Matter",
     "strainNameCanonical": "Dark Matter",
     "brand": "Wizard Trees",
@@ -1342144,7 +1342144,93 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-dingo",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Dingo",
+    "strainNameCanonical": "Dingo",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 21.51,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-dirty-taxi-1-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Dirty Taxi #1 - Craft Small Batch",
+    "strainNameCanonical": "Dirty Taxi #1",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 29.5,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342152,7 +1342238,7 @@
   {
     "listingId": "runtz-ether",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Ether",
     "strainNameCanonical": "Ether",
     "brand": "Runtz",
@@ -1342187,7 +1342273,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342195,7 +1342281,7 @@
   {
     "listingId": "botanist-gary-payton",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gary Payton",
     "strainNameCanonical": "Gary Payton",
     "brand": "Botanist",
@@ -1342230,7 +1342316,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342238,7 +1342324,7 @@
   {
     "listingId": "claybourne-gas-plant-gold-cuts",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gas Plant - Gold Cuts",
     "strainNameCanonical": "Gas Plant - Gold Cuts",
     "brand": "Claybourne",
@@ -1342273,7 +1342359,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342281,7 +1342367,7 @@
   {
     "listingId": "connected-cannabis-co-gascotti",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gascotti",
     "strainNameCanonical": "Gascotti",
     "brand": "Connected Cannabis Co",
@@ -1342316,7 +1342402,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342324,7 +1342410,7 @@
   {
     "listingId": "voice-of-the-plant-gello-gelato",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gello Gelato",
     "strainNameCanonical": "Gello Gelato",
     "brand": "Voice Of The Plant",
@@ -1342359,7 +1342445,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342367,7 +1342453,7 @@
   {
     "listingId": "sensei-gelly-banger-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gelly Banger - Craft Small Batch",
     "strainNameCanonical": "Gelly Banger",
     "brand": "Sensei",
@@ -1342402,7 +1342488,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342410,7 +1342496,7 @@
   {
     "listingId": "connected-cannabis-co-gelonade",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Gelonade",
     "strainNameCanonical": "Gelonade",
     "brand": "Connected Cannabis Co",
@@ -1342445,7 +1342531,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342453,7 +1342539,7 @@
   {
     "listingId": "smoakland-girl-scout-cookies",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Girl Scout Cookies",
     "strainNameCanonical": "Girl Scout Cookies",
     "brand": "Smoakland",
@@ -1342488,7 +1342574,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342496,7 +1342582,7 @@
   {
     "listingId": "electraleaf-godzilla-glue",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Godzilla Glue",
     "strainNameCanonical": "Godzilla Glue",
     "brand": "Electraleaf",
@@ -1342531,7 +1342617,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342539,7 +1342625,7 @@
   {
     "listingId": "rythm-graham-cracker",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Graham Cracker",
     "strainNameCanonical": "Graham Cracker",
     "brand": "RYTHM",
@@ -1342574,7 +1342660,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342582,7 +1342668,7 @@
   {
     "listingId": "rythm-granny-candy",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Granny Candy",
     "strainNameCanonical": "Granny Candy",
     "brand": "RYTHM",
@@ -1342617,7 +1342703,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342625,7 +1342711,7 @@
   {
     "listingId": "good-green-grape-bubblegum",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Grape Bubblegum",
     "strainNameCanonical": "Grape Bubblegum",
     "brand": "Good Green",
@@ -1342660,7 +1342746,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342668,7 +1342754,7 @@
   {
     "listingId": "preferred-gardens-grape-cake",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Grape Cake",
     "strainNameCanonical": "Grape Cake",
     "brand": "Preferred Gardens",
@@ -1342703,7 +1342789,50 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-haley-s-comet-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Haley's Comet - Craft Small Batch",
+    "strainNameCanonical": "Haley's Comet",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 28.01,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342711,7 +1342840,7 @@
   {
     "listingId": "sensei-haze",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Haze",
     "strainNameCanonical": "Haze",
     "brand": "Sensei",
@@ -1342746,7 +1342875,50 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-hazel-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Hazel - Craft Small Batch",
+    "strainNameCanonical": "Hazel",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 23.27,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342754,7 +1342926,7 @@
   {
     "listingId": "kings-queens-highball",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Highball",
     "strainNameCanonical": "Highball",
     "brand": "Kings & Queens",
@@ -1342789,7 +1342961,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342797,7 +1342969,7 @@
   {
     "listingId": "hurley-grown-honey-bun-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Honey Bun - Craft Small Batch",
     "strainNameCanonical": "Honey Bun",
     "brand": "Hurley Grown",
@@ -1342832,7 +1343004,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342840,7 +1343012,7 @@
   {
     "listingId": "bouk-t-hot-sauce",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Hot Sauce",
     "strainNameCanonical": "Hot Sauce",
     "brand": "Boukét",
@@ -1342875,7 +1343047,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342883,7 +1343055,7 @@
   {
     "listingId": "major-jawbreaker-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Jawbreaker - Craft Small Batch",
     "strainNameCanonical": "Jawbreaker",
     "brand": "Major",
@@ -1342918,50 +1343090,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "good-green-jet-fuel-og",
-    "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
-    "strainNameRaw": "Jet Fuel OG",
-    "strainNameCanonical": "Jet Fuel OG",
-    "brand": "Good Green",
-    "brandKey": "goodgreen",
-    "lineage": "HYBRID",
-    "thcPercent": 29.7,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "NONE",
-      "profile": [],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": null,
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      28
-    ],
-    "productUrl": null,
-    "description": null,
-    "sources": [
-      {
-        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1342969,7 +1343098,7 @@
   {
     "listingId": "alpine-agronomy-john-truffolta-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "John Truffolta - Craft Small Batch",
     "strainNameCanonical": "John Truffolta",
     "brand": "Alpine Agronomy",
@@ -1343004,7 +1343133,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343012,7 +1343141,7 @@
   {
     "listingId": "major-kerosene-cream-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Kerosene Cream - Craft Small Batch",
     "strainNameCanonical": "Kerosene Cream",
     "brand": "Major",
@@ -1343047,7 +1343176,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343055,7 +1343184,7 @@
   {
     "listingId": "khalifa-kush-khalifa-kush",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Khalifa Kush",
     "strainNameCanonical": "Khalifa Kush",
     "brand": "Khalifa Kush",
@@ -1343090,7 +1343219,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343098,7 +1343227,7 @@
   {
     "listingId": "alien-labs-kryptochronic",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "KryptoChronic",
     "strainNameCanonical": "KryptoChronic",
     "brand": "Alien Labs",
@@ -1343133,7 +1343262,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343141,7 +1343270,7 @@
   {
     "listingId": "craft-cartel-kush-bubba",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Kush Bubba",
     "strainNameCanonical": "Kush Bubba",
     "brand": "Craft Cartel",
@@ -1343176,7 +1343305,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343184,7 +1343313,7 @@
   {
     "listingId": "rythm-l-orange",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "L'Orange",
     "strainNameCanonical": "L'Orange",
     "brand": "RYTHM",
@@ -1343219,7 +1343348,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343227,7 +1343356,7 @@
   {
     "listingId": "hurley-grown-lemon-cherry-sherbert-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lemon Cherry Sherbert - Craft Small Batch",
     "strainNameCanonical": "Lemon Cherry Sherbert",
     "brand": "Hurley Grown",
@@ -1343262,7 +1343391,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343270,7 +1343399,7 @@
   {
     "listingId": "herb-lemon-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lemon OG",
     "strainNameCanonical": "Lemon OG",
     "brand": "HERB",
@@ -1343305,7 +1343434,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343313,7 +1343442,7 @@
   {
     "listingId": "knack-lemon-zest",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lemon Zest",
     "strainNameCanonical": "Lemon Zest",
     "brand": "Knack",
@@ -1343348,7 +1343477,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343356,7 +1343485,7 @@
   {
     "listingId": "major-limesickle-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Limesickle - Craft Small Batch",
     "strainNameCanonical": "Limesickle",
     "brand": "Major",
@@ -1343391,7 +1343520,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343399,7 +1343528,7 @@
   {
     "listingId": "alpine-agronomy-lituya-bay-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lituya Bay - Craft Small Batch",
     "strainNameCanonical": "Lituya Bay",
     "brand": "Alpine Agronomy",
@@ -1343434,7 +1343563,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343442,7 +1343571,7 @@
   {
     "listingId": "a1-ducksauce-lotus-bomb",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lotus Bomb",
     "strainNameCanonical": "Lotus Bomb",
     "brand": "A1 Ducksauce",
@@ -1343477,7 +1343606,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343485,7 +1343614,7 @@
   {
     "listingId": "alpine-agronomy-lucifer-s-lunch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lucifer's Lunch",
     "strainNameCanonical": "Lucifer's Lunch",
     "brand": "Alpine Agronomy",
@@ -1343520,7 +1343649,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343528,7 +1343657,7 @@
   {
     "listingId": "knack-lunar-eclipse",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Lunar Eclipse",
     "strainNameCanonical": "Lunar Eclipse",
     "brand": "Knack",
@@ -1343563,7 +1343692,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343571,7 +1343700,7 @@
   {
     "listingId": "craft-cartel-mac",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "MAC",
     "strainNameCanonical": "MAC",
     "brand": "Craft Cartel",
@@ -1343606,7 +1343735,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343614,7 +1343743,7 @@
   {
     "listingId": "major-magic-marker-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Magic Marker - Craft Small Batch",
     "strainNameCanonical": "Magic Marker",
     "brand": "Major",
@@ -1343649,7 +1343778,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343657,7 +1343786,7 @@
   {
     "listingId": "runtz-mega-wellness-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Mega Wellness OG",
     "strainNameCanonical": "Mega Wellness OG",
     "brand": "Runtz",
@@ -1343692,7 +1343821,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343700,7 +1343829,7 @@
   {
     "listingId": "super-dope-mega-z-dark",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Mega Z Dark",
     "strainNameCanonical": "Mega Z Dark",
     "brand": "Super Dope",
@@ -1343735,7 +1343864,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343743,7 +1343872,7 @@
   {
     "listingId": "super-dope-mega-z-red",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Mega Z Red",
     "strainNameCanonical": "Mega Z Red",
     "brand": "Super Dope",
@@ -1343778,7 +1343907,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343786,7 +1343915,7 @@
   {
     "listingId": "botanist-millionare-4",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Millionare #4",
     "strainNameCanonical": "Millionare #4",
     "brand": "Botanist",
@@ -1343821,7 +1343950,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343829,7 +1343958,7 @@
   {
     "listingId": "grocery-moon-gelato",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Moon Gelato",
     "strainNameCanonical": "Moon Gelato",
     "brand": "Grocery",
@@ -1343864,7 +1343993,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343872,7 +1344001,7 @@
   {
     "listingId": "electraleaf-moonbow",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Moonbow",
     "strainNameCanonical": "Moonbow",
     "brand": "Electraleaf",
@@ -1343907,7 +1344036,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343915,7 +1344044,7 @@
   {
     "listingId": "good-green-mystic-mint",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Mystic Mint",
     "strainNameCanonical": "Mystic Mint",
     "brand": "Good Green",
@@ -1343950,7 +1344079,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1343958,7 +1344087,7 @@
   {
     "listingId": "kings-queens-neon-flamingo",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Neon Flamingo",
     "strainNameCanonical": "Neon Flamingo",
     "brand": "Kings & Queens",
@@ -1343993,7 +1344122,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344001,7 +1344130,7 @@
   {
     "listingId": "a1-ducksauce-ni-hao",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Ni-Hao",
     "strainNameCanonical": "Ni-Hao",
     "brand": "A1 Ducksauce",
@@ -1344036,7 +1344165,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344044,7 +1344173,7 @@
   {
     "listingId": "kings-queens-nitro-cookie",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Nitro Cookie",
     "strainNameCanonical": "Nitro Cookie",
     "brand": "Kings & Queens",
@@ -1344079,7 +1344208,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344087,7 +1344216,7 @@
   {
     "listingId": "runtz-obama-runtz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Obama Runtz",
     "strainNameCanonical": "Obama Runtz",
     "brand": "Runtz",
@@ -1344122,7 +1344251,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344130,7 +1344259,7 @@
   {
     "listingId": "royal-genetics-ogkb-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "OGKB - Craft Small Batch",
     "strainNameCanonical": "OGKB",
     "brand": "Royal Genetics",
@@ -1344165,7 +1344294,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344173,7 +1344302,7 @@
   {
     "listingId": "doobie-labs-opal",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Opal",
     "strainNameCanonical": "Opal",
     "brand": "Doobie Labs",
@@ -1344208,7 +1344337,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344216,7 +1344345,7 @@
   {
     "listingId": "claybourne-paradise-pomelo-gold-cuts",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Paradise Pomelo - Gold Cuts",
     "strainNameCanonical": "Paradise Pomelo - Gold Cuts",
     "brand": "Claybourne",
@@ -1344251,7 +1344380,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344259,7 +1344388,7 @@
   {
     "listingId": "super-dope-party-popperz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Party Popperz",
     "strainNameCanonical": "Party Popperz",
     "brand": "Super Dope",
@@ -1344294,7 +1344423,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344302,7 +1344431,7 @@
   {
     "listingId": "alpine-agronomy-permanent-chimera",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Permanent Chimera",
     "strainNameCanonical": "Permanent Chimera",
     "brand": "Alpine Agronomy",
@@ -1344337,7 +1344466,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344345,7 +1344474,7 @@
   {
     "listingId": "connected-cannabis-co-permanent-marker",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Permanent Marker",
     "strainNameCanonical": "Permanent Marker",
     "brand": "Connected Cannabis Co",
@@ -1344380,7 +1344509,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344388,7 +1344517,7 @@
   {
     "listingId": "rolling-green-permanent-marker",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Permanent Marker",
     "strainNameCanonical": "Permanent Marker",
     "brand": "Rolling Green",
@@ -1344423,7 +1344552,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344431,7 +1344560,7 @@
   {
     "listingId": "kings-queens-pink-passionfruit",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Pink Passionfruit",
     "strainNameCanonical": "Pink Passionfruit",
     "brand": "Kings & Queens",
@@ -1344466,7 +1344595,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344474,7 +1344603,7 @@
   {
     "listingId": "runtz-pluto",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Pluto",
     "strainNameCanonical": "Pluto",
     "brand": "Runtz",
@@ -1344509,7 +1344638,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344517,7 +1344646,7 @@
   {
     "listingId": "botanist-rainbow-belts",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Rainbow Belts",
     "strainNameCanonical": "Rainbow Belts",
     "brand": "Botanist",
@@ -1344552,7 +1344681,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344560,7 +1344689,7 @@
   {
     "listingId": "botanist-rainbow-runtz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Rainbow Runtz",
     "strainNameCanonical": "Rainbow Runtz",
     "brand": "Botanist",
@@ -1344595,7 +1344724,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344603,7 +1344732,7 @@
   {
     "listingId": "smoakland-rainbow-zkz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Rainbow ZKZ",
     "strainNameCanonical": "Rainbow ZKZ",
     "brand": "Smoakland",
@@ -1344638,7 +1344767,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344646,7 +1344775,7 @@
   {
     "listingId": "doobie-labs-red-rum",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Red Rum",
     "strainNameCanonical": "Red Rum",
     "brand": "Doobie Labs",
@@ -1344681,7 +1344810,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344689,7 +1344818,7 @@
   {
     "listingId": "bouk-t-rose-gold-runtz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Rose Gold Runtz",
     "strainNameCanonical": "Rose Gold Runtz",
     "brand": "Boukét",
@@ -1344724,7 +1344853,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344732,7 +1344861,7 @@
   {
     "listingId": "the-mechanic-farm-rs11",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "RS11",
     "strainNameCanonical": "RS11",
     "brand": "The Mechanic Farm",
@@ -1344767,7 +1344896,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344775,7 +1344904,7 @@
   {
     "listingId": "major-sherbacio-gelato-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sherbacio Gelato - Craft Small Batch",
     "strainNameCanonical": "Sherbacio Gelato",
     "brand": "Major",
@@ -1344810,7 +1344939,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344818,7 +1344947,7 @@
   {
     "listingId": "runtz-sherbanger-mini-s",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sherbanger - Mini's",
     "strainNameCanonical": "Sherbanger - Mini's",
     "brand": "Runtz",
@@ -1344853,21 +1344982,21 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
   },
   {
-    "listingId": "bouk-t-snow-day",
+    "listingId": "black-rabbit-skunk-dog-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
-    "strainNameRaw": "Snow Day",
-    "strainNameCanonical": "Snow Day",
-    "brand": "Boukét",
-    "brandKey": "bouket",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Skunk Dog - Craft Small Batch",
+    "strainNameCanonical": "Skunk Dog",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
     "lineage": "HYBRID",
-    "thcPercent": 27.29,
+    "thcPercent": 29.04,
     "cbdPercent": null,
     "totalCannabinoidsPercent": null,
     "terpenes": {
@@ -1344887,7 +1345016,7 @@
     "expiresWithinDays": null,
     "inStock": true,
     "availableSizesGrams": [
-      7
+      3.5
     ],
     "productUrl": null,
     "description": null,
@@ -1344896,7 +1345025,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344904,7 +1345033,7 @@
   {
     "listingId": "umamii-soap",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "SOAP",
     "strainNameCanonical": "SOAP",
     "brand": "Umamii",
@@ -1344939,7 +1345068,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344947,7 +1345076,7 @@
   {
     "listingId": "runtz-sour-diesel",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sour Diesel",
     "strainNameCanonical": "Sour Diesel",
     "brand": "Runtz",
@@ -1344983,7 +1345112,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1344991,7 +1345120,7 @@
   {
     "listingId": "kings-queens-sour-riot",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sour Riot",
     "strainNameCanonical": "Sour Riot",
     "brand": "Kings & Queens",
@@ -1345026,50 +1345155,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "bouk-t-sour-summit",
-    "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
-    "strainNameRaw": "Sour Summit",
-    "strainNameCanonical": "Sour Summit",
-    "brand": "Boukét",
-    "brandKey": "bouket",
-    "lineage": "SATIVA",
-    "thcPercent": 32.23,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "NONE",
-      "profile": [],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": null,
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      7
-    ],
-    "productUrl": null,
-    "description": null,
-    "sources": [
-      {
-        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345077,7 +1345163,7 @@
   {
     "listingId": "grocery-stardawg",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Stardawg",
     "strainNameCanonical": "Stardawg",
     "brand": "Grocery",
@@ -1345112,7 +1345198,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345120,7 +1345206,7 @@
   {
     "listingId": "higher-vibrations-sugar-daddy",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sugar Daddy",
     "strainNameCanonical": "Sugar Daddy",
     "brand": "Higher Vibrations",
@@ -1345155,7 +1345241,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345163,7 +1345249,7 @@
   {
     "listingId": "kings-queens-sunnyside-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sunnyside OG",
     "strainNameCanonical": "Sunnyside OG",
     "brand": "Kings & Queens",
@@ -1345198,7 +1345284,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345206,7 +1345292,7 @@
   {
     "listingId": "doobie-labs-sunset-sherbert",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Sunset Sherbert",
     "strainNameCanonical": "Sunset Sherbert",
     "brand": "Doobie Labs",
@@ -1345241,7 +1345327,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345249,7 +1345335,7 @@
   {
     "listingId": "sensei-super-lemon-nasty",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Super Lemon Nasty",
     "strainNameCanonical": "Super Lemon Nasty",
     "brand": "Sensei",
@@ -1345284,7 +1345370,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345292,7 +1345378,7 @@
   {
     "listingId": "runtz-super-runtz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Super Runtz",
     "strainNameCanonical": "Super Runtz",
     "brand": "Runtz",
@@ -1345327,7 +1345413,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345335,7 +1345421,7 @@
   {
     "listingId": "smoakland-super-silver-haze",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Super Silver Haze",
     "strainNameCanonical": "Super Silver Haze",
     "brand": "Smoakland",
@@ -1345370,7 +1345456,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345378,7 +1345464,7 @@
   {
     "listingId": "sensei-supervillian-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Supervillian - Craft Small Batch",
     "strainNameCanonical": "Supervillian",
     "brand": "Sensei",
@@ -1345413,7 +1345499,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345421,7 +1345507,7 @@
   {
     "listingId": "bouk-t-tahoe-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Tahoe OG",
     "strainNameCanonical": "Tahoe OG",
     "brand": "Boukét",
@@ -1345456,7 +1345542,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345464,7 +1345550,7 @@
   {
     "listingId": "major-teflon-don-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Teflon Don - Craft Small Batch",
     "strainNameCanonical": "Teflon Don",
     "brand": "Major",
@@ -1345499,7 +1345585,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345507,7 +1345593,7 @@
   {
     "listingId": "craft-cartel-the-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "The OG",
     "strainNameCanonical": "The OG",
     "brand": "Craft Cartel",
@@ -1345542,7 +1345628,50 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-tishie-fishie-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Tishie Fishie - Craft Small Batch",
+    "strainNameCanonical": "Tishie Fishie",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 25.06,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345550,7 +1345679,7 @@
   {
     "listingId": "a1-ducksauce-tokyo-drift",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Tokyo Drift",
     "strainNameCanonical": "Tokyo Drift",
     "brand": "A1 Ducksauce",
@@ -1345585,7 +1345714,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345593,7 +1345722,7 @@
   {
     "listingId": "connected-cannabis-co-tropical-z",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Tropical Z",
     "strainNameCanonical": "Tropical Z",
     "brand": "Connected Cannabis Co",
@@ -1345628,7 +1345757,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345636,7 +1345765,7 @@
   {
     "listingId": "knack-twice-baked",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Twice Baked",
     "strainNameCanonical": "Twice Baked",
     "brand": "Knack",
@@ -1345671,7 +1345800,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345679,7 +1345808,7 @@
   {
     "listingId": "major-uptown-haze-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Uptown Haze - Craft Small Batch",
     "strainNameCanonical": "Uptown Haze",
     "brand": "Major",
@@ -1345714,7 +1345843,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345722,7 +1345851,7 @@
   {
     "listingId": "preferred-gardens-verzace-bx",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Verzace BX",
     "strainNameCanonical": "Verzace BX",
     "brand": "Preferred Gardens",
@@ -1345757,7 +1345886,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345765,7 +1345894,7 @@
   {
     "listingId": "rolling-green-vice-city",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Vice City",
     "strainNameCanonical": "Vice City",
     "brand": "Rolling Green",
@@ -1345800,7 +1345929,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345808,7 +1345937,7 @@
   {
     "listingId": "voice-of-the-plant-vop-kush",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "VOP Kush",
     "strainNameCanonical": "VOP Kush",
     "brand": "Voice Of The Plant",
@@ -1345843,7 +1345972,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345851,7 +1345980,7 @@
   {
     "listingId": "smoakland-watermelon-og",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Watermelon OG",
     "strainNameCanonical": "Watermelon OG",
     "brand": "Smoakland",
@@ -1345886,7 +1346015,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345894,7 +1346023,7 @@
   {
     "listingId": "smoakland-wedding-cake",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Wedding Cake",
     "strainNameCanonical": "Wedding Cake",
     "brand": "Smoakland",
@@ -1345929,7 +1346058,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345937,7 +1346066,7 @@
   {
     "listingId": "hurley-grown-white-runtz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "White Runtz",
     "strainNameCanonical": "White Runtz",
     "brand": "Hurley Grown",
@@ -1345972,7 +1346101,50 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "black-rabbit-wing-wang-sour-diesel-craft-small-batch",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Wing Wang Sour Diesel - Craft Small Batch",
+    "strainNameCanonical": "Wing Wang Sour Diesel",
+    "brand": "Black Rabbit",
+    "brandKey": "blackrabbit",
+    "lineage": "HYBRID",
+    "thcPercent": 23.37,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1345980,7 +1346152,7 @@
   {
     "listingId": "botanist-wizard-jewel",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Wizard Jewel",
     "strainNameCanonical": "Wizard Jewel",
     "brand": "Botanist",
@@ -1346015,7 +1346187,50 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "a1-ducksauce-wok",
+    "licenseNumber": "OCM-RETL-24-000254",
+    "capturedAt": "2026-12-21T19:28:24Z",
+    "strainNameRaw": "Wok",
+    "strainNameCanonical": "Wok",
+    "brand": "A1 Ducksauce",
+    "brandKey": "a1ducksauce",
+    "lineage": "HYBRID",
+    "thcPercent": 32.13,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "NONE",
+      "profile": [],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": null,
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": null,
+    "description": null,
+    "sources": [
+      {
+        "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346023,7 +1346238,7 @@
   {
     "listingId": "rolling-green-woreozzz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "WOreozzz",
     "strainNameCanonical": "WOreozzz",
     "brand": "Rolling Green",
@@ -1346058,7 +1346273,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346066,7 +1346281,7 @@
   {
     "listingId": "alien-labs-xj-13",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "XJ-13",
     "strainNameCanonical": "XJ-13",
     "brand": "Alien Labs",
@@ -1346101,7 +1346316,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346109,7 +1346324,7 @@
   {
     "listingId": "royal-genetics-yuzu-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Yuzu - Craft Small Batch",
     "strainNameCanonical": "Yuzu",
     "brand": "Royal Genetics",
@@ -1346144,7 +1346359,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346152,7 +1346367,7 @@
   {
     "listingId": "the-mechanic-farm-z-marker",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Z Marker",
     "strainNameCanonical": "Z Marker",
     "brand": "The Mechanic Farm",
@@ -1346187,7 +1346402,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346195,7 +1346410,7 @@
   {
     "listingId": "hurley-grown-zeclair-craft-small-batch",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Zeclair - Craft Small Batch",
     "strainNameCanonical": "Zeclair",
     "brand": "Hurley Grown",
@@ -1346230,7 +1346445,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346238,7 +1346453,7 @@
   {
     "listingId": "electraleaf-zoap",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Zoap",
     "strainNameCanonical": "Zoap",
     "brand": "Electraleaf",
@@ -1346273,7 +1346488,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
@@ -1346281,7 +1346496,7 @@
   {
     "listingId": "botanist-zourz",
     "licenseNumber": "OCM-RETL-24-000254",
-    "capturedAt": "2026-12-20T15:16:56Z",
+    "capturedAt": "2026-12-21T19:28:24Z",
     "strainNameRaw": "Zourz",
     "strainNameCanonical": "Zourz",
     "brand": "Botanist",
@@ -1346316,7 +1346531,7 @@
         "url": "https://thedailygreennyc.com/categories/flower/?category=flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-20T15:16:56Z"
+        "retrievedAt": "2026-12-21T19:28:24Z"
       }
     ],
     "warnings": []
