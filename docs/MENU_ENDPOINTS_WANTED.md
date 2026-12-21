@@ -35,19 +35,19 @@
 |---|---|---|---|
 | Proud New York Cannabis LLC | ASTORIA | https://proudnewyork.com | страница вернула ноль товаров |
 | HIGH CITY CANNABIS LLC | Astoria | https://www.highcityny.com | страница вернула ноль товаров |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 90 товаров, ни один не цветок |
 | BK Exotic | Brooklyn | http://www.brooklynexotic.com | страница вернула ноль товаров |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
 | HAPPY BUDS BROOKLYN | Brooklyn | https://www.happybudsbk.com | страница вернула ноль товаров |
-| Weedly NYC | Brooklyn | https://weedlynyc.com | страница вернула ноль товаров |
+| Weedly NYC | Brooklyn | https://weedlynyc.com | страница не открылась |
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
 | Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
-| 581 Realty CRD LLC | Springfield Gardens | https://cannabisonconduit.com | robots.txt запрещает — **не трогать** |
+| 581 Realty CRD LLC | Springfield Gardens | https://cannabisonconduit.com | ссылку на меню не нашли |
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
 | SUMMIT CANNABIS DISPENSARY | Staten Island | https://www.thesummitny.com/shop | ссылку на меню не нашли |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
@@ -55,14 +55,15 @@
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 2
+## Полка читается не до конца — 3
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 19 | 258 | https://www.newamsterdam.nyc |
-| OZ Dispensary | 89 | 147 | https://ozdispensary.com/ |
+| Leafy NYC II LLC | 19 | 239 | https://www.newamsterdam.nyc |
+| Matawana | 17 | 25 | https://matawanany.com |
+| Society House | 70 | 73 | https://www.societyhousebk.com/ |
 
 ## Сюда не ходим
 
@@ -70,11 +71,11 @@
 - **0** магазинов держат меню на Leafly или Weedmaps. Это чужая витрина, а не витрина магазина, и читать её мы не будем — адрес такого меню в файл добавлять не нужно.
 - **9** магазинов не имеют сайта в реестре; см. `docs/MISSING_WEBSITES.md`. Найдётся сайт — магазин сам попадёт в обход.
 - **7** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
-  - High Tidez CI — Brooklyn, https://hightidezci.com
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
   - Kushie — Forest Hills, https://kushieny.com
   - CannaBees — Maspeth, https://cannabeesdispensary.com
   - Good Company — New York, https://goodcompanyshop.com
+  - Sky High Club LLC — New York, https://www.skyhighclubnyc.com
   - Green Land Retail LLC — Staten Island, https://greenlandny.com
 
