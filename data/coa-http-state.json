@@ -159,7 +159,7 @@
     "errors": 0
   },
   "https://pynns.com": {
-    "errors": 0
+    "errors": 1
   },
   "https://www.niagaracannabiscompany.com": {
     "errors": 0
@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 46,
-    "blockedUntil": "2026-12-21T16:19:59.354496+00:00"
+    "errors": 47,
+    "blockedUntil": "2026-12-22T19:46:21.266126+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -232,8 +232,8 @@
     "errors": 0
   },
   "https://thetraptotable.com": {
-    "errors": 0,
-    "blockedUntil": "2026-11-13T00:49:41.158414+00:00"
+    "errors": 5,
+    "blockedUntil": "2026-12-22T19:40:53.404446+00:00"
   },
   "https://highpeaks.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 49,
-    "blockedUntil": "2026-12-21T16:18:03.858209+00:00"
+    "errors": 50,
+    "blockedUntil": "2026-12-22T19:43:52.697261+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 49,
-    "blockedUntil": "2026-12-21T16:18:33.405416+00:00"
+    "errors": 50,
+    "blockedUntil": "2026-12-22T19:44:57.260068+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
