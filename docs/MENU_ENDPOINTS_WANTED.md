@@ -35,13 +35,13 @@
 |---|---|---|---|
 | Proud New York Cannabis LLC | ASTORIA | https://proudnewyork.com | страница вернула ноль товаров |
 | HIGH CITY CANNABIS LLC | Astoria | https://www.highcityny.com | страница вернула ноль товаров |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 90 товаров, ни один не цветок |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
 | BK Exotic | Brooklyn | http://www.brooklynexotic.com | страница вернула ноль товаров |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
 | Green Room Dispensary LLC | Brooklyn | https://greenroomny.com | страница вернула ноль товаров |
 | HAPPY BUDS BROOKLYN | Brooklyn | https://www.happybudsbk.com | страница вернула ноль товаров |
-| Weedly NYC | Brooklyn | https://weedlynyc.com | страница не открылась |
+| Weedly NYC | Brooklyn | https://weedlynyc.com | страница вернула ноль товаров |
 | Empire Plant Services Holdings LLC | Farmingdale | https://www.theartisttree.com/farmingdale-dispensary/ | страница вернула ноль товаров |
 | FLUSHING CANNABIS CO | Flushing | https://flushingcannabis.com | ссылку на меню не нашли |
 | LYFE | Long Island City | https://lyfeastoria.com/ | страница вернула ноль товаров |
@@ -61,9 +61,9 @@
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 19 | 239 | https://www.newamsterdam.nyc |
-| Matawana | 17 | 25 | https://matawanany.com |
-| Society House | 70 | 73 | https://www.societyhousebk.com/ |
+| Leafy NYC II LLC | 14 | 271 | https://www.newamsterdam.nyc |
+| JUST A LITTLE HIGHER MURRAY HILL | 7 | 101 | https://justalittlehigher.com |
+| OZ Dispensary | 89 | 145 | https://ozdispensary.com/ |
 
 ## Сюда не ходим
 
