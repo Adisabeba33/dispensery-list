@@ -35,7 +35,7 @@
 |---|---|---|---|
 | Proud New York Cannabis LLC | ASTORIA | https://proudnewyork.com | страница вернула ноль товаров |
 | HIGH CITY CANNABIS LLC | Astoria | https://www.highcityny.com | страница вернула ноль товаров |
-| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 112 товаров, ни один не цветок |
+| Just a Little Higher Briarwood ✳️ | Briarwood | https://justalittlehigher.com/ | прочитано 132 товаров, ни один не цветок |
 | BK Exotic | Brooklyn | http://www.brooklynexotic.com | страница вернула ноль товаров |
 | Caffiend LLC ✳️ | Brooklyn | https://thebushwicknyc.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 | Cannabis Kingdom Inc. | Brooklyn | https://www.bkgrass.com | страница вернула ноль товаров |
@@ -55,15 +55,16 @@
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 3
+## Полка читается не до конца — 4
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 14 | 271 | https://www.newamsterdam.nyc |
-| JUST A LITTLE HIGHER MURRAY HILL | 7 | 101 | https://justalittlehigher.com |
-| OZ Dispensary | 89 | 145 | https://ozdispensary.com/ |
+| Leafy NYC II LLC | 14 | 289 | https://www.newamsterdam.nyc |
+| JUST A LITTLE HIGHER MURRAY HILL | 7 | 100 | https://justalittlehigher.com |
+| OZ Dispensary | 90 | 146 | https://ozdispensary.com/ |
+| DAGGA LLC | 3 | 71 | https://justalittlehigher.com/ |
 
 ## Сюда не ходим
 
