@@ -1217743,7 +1217743,7 @@
   {
     "listingId": "connected-ambrozia-b-sides",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Ambrozia - B-Sides",
     "strainNameCanonical": "Ambrozia",
     "brand": "Connected",
@@ -1217814,7 +1217814,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1217822,7 +1217822,7 @@
   {
     "listingId": "revert-animal-face",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Animal Face",
     "strainNameCanonical": "Animal Face",
     "brand": "Revert",
@@ -1217878,7 +1217878,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1217886,7 +1217886,7 @@
   {
     "listingId": "aeterna-apple-fritter",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Apple Fritter",
     "strainNameCanonical": "Apple Fritter",
     "brand": "Aeterna",
@@ -1217952,7 +1217952,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1217960,7 +1217960,7 @@
   {
     "listingId": "budd-apple-fritter-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Apple Fritter - Premium Flower",
     "strainNameCanonical": "Apple Fritter",
     "brand": "Budd",
@@ -1218041,7 +1218041,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218049,7 +1218049,7 @@
   {
     "listingId": "woodstock-apple-pie",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Apple Pie",
     "strainNameCanonical": "Apple Pie",
     "brand": "Woodstock",
@@ -1218120,7 +1218120,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218128,7 +1218128,7 @@
   {
     "listingId": "mintz-apple-tartz",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Apple Tartz",
     "strainNameCanonical": "Apple Tartz",
     "brand": "Mintz",
@@ -1218220,7 +1218220,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218228,7 +1218228,7 @@
   {
     "listingId": "alien-labs-atomic-apple",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Atomic Apple",
     "strainNameCanonical": "Atomic Apple",
     "brand": "Alien Labs",
@@ -1218314,81 +1218314,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "alien-labs-atomic-apple-misfits",
-    "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
-    "strainNameRaw": "Atomic Apple - Misfits",
-    "strainNameCanonical": "Atomic Apple",
-    "brand": "Alien Labs",
-    "brandKey": "alien",
-    "lineage": "HYBRID",
-    "thcPercent": 24.46,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "MENU_LISTING",
-      "profile": [
-        {
-          "name": "CARYOPHYLLENE",
-          "rawName": null,
-          "percent": 0.29
-        },
-        {
-          "name": "MYRCENE",
-          "rawName": null,
-          "percent": 0.13
-        },
-        {
-          "name": "GUAIOL",
-          "rawName": null,
-          "percent": 0.08
-        },
-        {
-          "name": "HUMULENE",
-          "rawName": null,
-          "percent": 0.1
-        },
-        {
-          "name": "LIMONENE",
-          "rawName": null,
-          "percent": 0.46
-        },
-        {
-          "name": "LINALOOL",
-          "rawName": null,
-          "percent": 0.14
-        }
-      ],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": "THC:24.46|CARYOPHYLLENE:0.29|GUAIOL:0.08|HUMULENE:0.1|LIMONENE:0.46|LINALOOL:0.14|MYRCENE:0.13",
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      14
-    ],
-    "productUrl": "https://starlifedispensary.com/shop/alien-labs/alien-labs-atomic-apple-misfits-flower-14g",
-    "description": null,
-    "sources": [
-      {
-        "url": "https://starlifedispensary.com/shop/categories/flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218396,7 +1218322,7 @@
   {
     "listingId": "sugar-treez-baby-yoda",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Baby Yoda",
     "strainNameCanonical": "Baby Yoda",
     "brand": "Sugar Treez",
@@ -1218457,7 +1218383,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218465,77 +1218391,57 @@
   {
     "listingId": "connected-bad-apple",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Bad Apple",
     "strainNameCanonical": "Bad Apple",
     "brand": "Connected",
     "brandKey": "connected",
     "lineage": "HYBRID",
-    "thcPercent": null,
+    "thcPercent": 36.2,
     "cbdPercent": null,
     "totalCannabinoidsPercent": null,
     "terpenes": {
       "source": "MENU_LISTING",
       "profile": [
         {
-          "name": "PINENE_ALPHA",
-          "rawName": null,
-          "percent": 0.06
-        },
-        {
           "name": "CARYOPHYLLENE",
           "rawName": null,
-          "percent": 0.36
+          "percent": 0.64
         },
         {
           "name": "MYRCENE",
           "rawName": null,
-          "percent": 0.13
+          "percent": 0.29
         },
         {
           "name": "PINENE_BETA",
           "rawName": null,
-          "percent": 0.09
+          "percent": 0.15
         },
         {
           "name": "BISABOLOL",
           "rawName": null,
-          "percent": 0.03
-        },
-        {
-          "name": "CARYOPHYLLENE_OXIDE",
-          "rawName": null,
-          "percent": 0.01
+          "percent": 0.08
         },
         {
           "name": "GUAIOL",
           "rawName": null,
-          "percent": 0.08
+          "percent": 0.14
         },
         {
           "name": "HUMULENE",
           "rawName": null,
-          "percent": 0.11
+          "percent": 0.18
         },
         {
           "name": "LIMONENE",
           "rawName": null,
-          "percent": 0.63
+          "percent": 0.94
         },
         {
           "name": "LINALOOL",
           "rawName": null,
-          "percent": 0.16
-        },
-        {
-          "name": "OCIMENE",
-          "rawName": null,
-          "percent": 0.05
-        },
-        {
-          "name": "TERPINOLENE",
-          "rawName": null,
-          "percent": 0.01
+          "percent": 0.25
         }
       ],
       "totalPercent": null,
@@ -1218544,7 +1218450,7 @@
       "coaUrl": null,
       "referenceStrain": null
     },
-    "labPanelKey": null,
+    "labPanelKey": "THC:36.2|BISABOLOL:0.08|CARYOPHYLLENE:0.64|GUAIOL:0.14|HUMULENE:0.18|LIMONENE:0.94|LINALOOL:0.25|MYRCENE:0.29|PINENE_BETA:0.15",
     "packageIds": null,
     "harvestedOn": null,
     "packagedOn": null,
@@ -1218561,7 +1218467,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218569,7 +1218475,7 @@
   {
     "listingId": "claybourne-co-banana-sherbet-classic-cuts",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Banana Sherbet Classic Cuts",
     "strainNameCanonical": "Banana Sherbet Classic Cuts",
     "brand": "Claybourne Co",
@@ -1218655,7 +1218561,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218663,7 +1218569,7 @@
   {
     "listingId": "willie-s-reserve-berry-og",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Berry OG",
     "strainNameCanonical": "Berry OG",
     "brand": "Willie's Reserve",
@@ -1218724,7 +1218630,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218732,7 +1218638,7 @@
   {
     "listingId": "the-botanist-billionaire",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Billionaire",
     "strainNameCanonical": "Billionaire",
     "brand": "The Botanist",
@@ -1218823,7 +1218729,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218831,7 +1218737,7 @@
   {
     "listingId": "connected-biscotti",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Biscotti",
     "strainNameCanonical": "Biscotti",
     "brand": "Connected",
@@ -1218917,7 +1218823,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218925,7 +1218831,7 @@
   {
     "listingId": "rolling-green-biscotti",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Biscotti",
     "strainNameCanonical": "Biscotti",
     "brand": "Rolling Green",
@@ -1218991,7 +1218897,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1218999,7 +1218905,7 @@
   {
     "listingId": "connected-biscotti-b-sides",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Biscotti - B-Sides",
     "strainNameCanonical": "Biscotti",
     "brand": "Connected",
@@ -1219065,7 +1218971,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219073,7 +1218979,7 @@
   {
     "listingId": "house-of-sacci-biscotti-pancakes",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Biscotti Pancakes",
     "strainNameCanonical": "Biscotti Pancakes",
     "brand": "House of Sacci",
@@ -1219160,7 +1219066,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219168,7 +1219074,7 @@
   {
     "listingId": "alien-labs-bk-satellite",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "BK Satellite",
     "strainNameCanonical": "BK Satellite",
     "brand": "Alien Labs",
@@ -1219264,7 +1219170,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219272,7 +1219178,7 @@
   {
     "listingId": "mintz-blackberry-kush",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blackberry Kush",
     "strainNameCanonical": "Blackberry Kush",
     "brand": "Mintz",
@@ -1219343,7 +1219249,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219351,7 +1219257,7 @@
   {
     "listingId": "leal-blood-cherry-littles",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blood Cherry - Littles",
     "strainNameCanonical": "Blood Cherry - Littles",
     "brand": "Leal",
@@ -1219422,7 +1219328,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219430,7 +1219336,7 @@
   {
     "listingId": "revert-blue-dream",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blue Dream",
     "strainNameCanonical": "Blue Dream",
     "brand": "Revert",
@@ -1219491,7 +1219397,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219499,7 +1219405,7 @@
   {
     "listingId": "noizey-blue-dream",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blue Dream",
     "strainNameCanonical": "Blue Dream",
     "brand": "NoiZey",
@@ -1219555,7 +1219461,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219563,7 +1219469,7 @@
   {
     "listingId": "untitled-blue-dream-small-buds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blue Dream - Small Buds",
     "strainNameCanonical": "Blue Dream",
     "brand": "Untitled",
@@ -1219619,7 +1219525,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219627,7 +1219533,7 @@
   {
     "listingId": "woodstock-blue-gorilla",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blue Gorilla",
     "strainNameCanonical": "Blue Gorilla",
     "brand": "Woodstock",
@@ -1219683,7 +1219589,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219691,7 +1219597,7 @@
   {
     "listingId": "golden-garden-blue-zushi",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blue Zushi",
     "strainNameCanonical": "Blue Zushi",
     "brand": "Golden Garden",
@@ -1219752,7 +1219658,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219760,7 +1219666,7 @@
   {
     "listingId": "sp-farms-blueberry-muffin",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Blueberry Muffin",
     "strainNameCanonical": "Blueberry Muffin",
     "brand": "SP Farms",
@@ -1219846,7 +1219752,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219854,7 +1219760,7 @@
   {
     "listingId": "alien-labs-brain-wash",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Brain Wash",
     "strainNameCanonical": "Brain Wash",
     "brand": "Alien Labs",
@@ -1219920,7 +1219826,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1219928,7 +1219834,7 @@
   {
     "listingId": "alien-labs-brain-wash-misfits",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Brain Wash - Misfits",
     "strainNameCanonical": "Brain Wash",
     "brand": "Alien Labs",
@@ -1219994,7 +1219900,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220002,7 +1219908,7 @@
   {
     "listingId": "mintz-bruce-banner",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Bruce Banner",
     "strainNameCanonical": "Bruce Banner",
     "brand": "Mintz",
@@ -1220093,7 +1219999,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220101,7 +1220007,7 @@
   {
     "listingId": "the-botanist-candy-margy",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Candy Margy",
     "strainNameCanonical": "Candy Margy",
     "brand": "The Botanist",
@@ -1220197,7 +1220103,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220205,7 +1220111,7 @@
   {
     "listingId": "flor-candy-rush",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Candy Rush",
     "strainNameCanonical": "Candy Rush",
     "brand": "Flor",
@@ -1220261,7 +1220167,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220269,7 +1220175,7 @@
   {
     "listingId": "high-peaks-candyland-kush",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Candyland Kush",
     "strainNameCanonical": "Candyland Kush",
     "brand": "High Peaks",
@@ -1220355,7 +1220261,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220363,7 +1220269,7 @@
   {
     "listingId": "heady-tree-category-five",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Category Five",
     "strainNameCanonical": "Category Five",
     "brand": "Heady Tree",
@@ -1220429,7 +1220335,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220437,7 +1220343,7 @@
   {
     "listingId": "alchemy-pure-cel-ray",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cel Ray",
     "strainNameCanonical": "Cel Ray",
     "brand": "Alchemy Pure",
@@ -1220523,7 +1220429,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220531,7 +1220437,7 @@
   {
     "listingId": "untitled-cheetah-piss-small-buds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cheetah Piss - Small Buds",
     "strainNameCanonical": "Cheetah Piss",
     "brand": "Untitled",
@@ -1220597,7 +1220503,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220605,7 +1220511,7 @@
   {
     "listingId": "rythm-cherry-maui-wowie",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cherry Maui Wowie",
     "strainNameCanonical": "Cherry Maui Wowie",
     "brand": "Rythm",
@@ -1220691,7 +1220597,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220699,7 +1220605,7 @@
   {
     "listingId": "bouket-cherry-paloma",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cherry Paloma",
     "strainNameCanonical": "Cherry Paloma",
     "brand": "Bouket",
@@ -1220790,7 +1220696,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220798,7 +1220704,7 @@
   {
     "listingId": "revert-cherry-swirl",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cherry Swirl",
     "strainNameCanonical": "Cherry Swirl",
     "brand": "Revert",
@@ -1220833,7 +1220739,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220841,7 +1220747,7 @@
   {
     "listingId": "woodstock-cherry-tart",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cherry Tart",
     "strainNameCanonical": "Cherry Tart",
     "brand": "Woodstock",
@@ -1220907,7 +1220813,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220915,7 +1220821,7 @@
   {
     "listingId": "budd-cinnamon-milk",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cinnamon Milk",
     "strainNameCanonical": "Cinnamon Milk",
     "brand": "Budd",
@@ -1220986,7 +1220892,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1220994,7 +1220900,7 @@
   {
     "listingId": "out-east-canna-clementine",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Clementine",
     "strainNameCanonical": "Clementine",
     "brand": "Out East Canna",
@@ -1221050,71 +1220956,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "battenkill-buds-cobra-cabana-premium-flower",
-    "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
-    "strainNameRaw": "Cobra Cabana - Premium Flower",
-    "strainNameCanonical": "Cobra Cabana",
-    "brand": "Battenkill Buds",
-    "brandKey": "battenkillbuds",
-    "lineage": "INDICA_DOMINANT",
-    "thcPercent": null,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "MENU_LISTING",
-      "profile": [
-        {
-          "name": "CARYOPHYLLENE",
-          "rawName": null,
-          "percent": 0.17
-        },
-        {
-          "name": "MYRCENE",
-          "rawName": null,
-          "percent": 0.18
-        },
-        {
-          "name": "HUMULENE",
-          "rawName": null,
-          "percent": 0.05
-        },
-        {
-          "name": "LIMONENE",
-          "rawName": null,
-          "percent": 0.3
-        }
-      ],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": null,
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      3.5
-    ],
-    "productUrl": "https://starlifedispensary.com/shop/battenkill-buds/battenkill-buds-cobra-cabana-premium-flower-35g",
-    "description": null,
-    "sources": [
-      {
-        "url": "https://starlifedispensary.com/shop/categories/flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221122,7 +1220964,7 @@
   {
     "listingId": "claybourne-co-cobra-kush-gold-cuts",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cobra Kush Gold Cuts",
     "strainNameCanonical": "Cobra Kush Gold Cuts",
     "brand": "Claybourne Co",
@@ -1221203,7 +1221045,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221211,7 +1221053,7 @@
   {
     "listingId": "alien-labs-cosmic-cereal-misfits",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Cosmic Cereal - Misfits",
     "strainNameCanonical": "Cosmic Cereal",
     "brand": "Alien Labs",
@@ -1221292,7 +1221134,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221300,7 +1221142,7 @@
   {
     "listingId": "revert-crumble-cake",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Crumble Cake",
     "strainNameCanonical": "Crumble Cake",
     "brand": "Revert",
@@ -1221335,7 +1221177,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221343,7 +1221185,7 @@
   {
     "listingId": "dada-dada-exotics-drip-n-dots",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Dada Exotics - Drip N Dots",
     "strainNameCanonical": "Drip N Dots",
     "brand": "Dada",
@@ -1221399,7 +1221241,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221407,7 +1221249,7 @@
   {
     "listingId": "dada-dada-exotics-peach-ringz",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Dada Exotics - Peach Ringz",
     "strainNameCanonical": "Peach Ringz",
     "brand": "Dada",
@@ -1221463,7 +1221305,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221471,7 +1221313,7 @@
   {
     "listingId": "dada-dada-exotics-warheadz",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Dada Exotics - Warheadz",
     "strainNameCanonical": "Warheadz",
     "brand": "Dada",
@@ -1221527,7 +1221369,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221535,7 +1221377,7 @@
   {
     "listingId": "bouket-dark-matter-og",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Dark Matter OG",
     "strainNameCanonical": "Dark Matter OG",
     "brand": "Bouket",
@@ -1221621,7 +1221463,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221629,7 +1221471,7 @@
   {
     "listingId": "house-of-sacci-devil-s-drip",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Devil's Drip",
     "strainNameCanonical": "Devil's Drip",
     "brand": "House of Sacci",
@@ -1221706,7 +1221548,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221714,7 +1221556,7 @@
   {
     "listingId": "sp-farms-diamond-breeze",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "DIamond Breeze",
     "strainNameCanonical": "DIamond Breeze",
     "brand": "SP Farms",
@@ -1221795,7 +1221637,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221803,7 +1221645,7 @@
   {
     "listingId": "alchemy-pure-double-og-sour",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Double OG Sour",
     "strainNameCanonical": "Double OG Sour",
     "brand": "Alchemy Pure",
@@ -1221894,7 +1221736,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221902,7 +1221744,7 @@
   {
     "listingId": "honest-pharm-co-double-runtz",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Double Runtz",
     "strainNameCanonical": "Double Runtz",
     "brand": "Honest Pharm Co",
@@ -1221953,7 +1221795,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1221961,7 +1221803,7 @@
   {
     "listingId": "claybourne-co-durban-poison-classic-cuts",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Durban Poison Classic Cuts",
     "strainNameCanonical": "Durban Poison Classic Cuts",
     "brand": "Claybourne Co",
@@ -1222052,7 +1221894,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222060,7 +1221902,7 @@
   {
     "listingId": "sp-farms-durbana",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Durbana",
     "strainNameCanonical": "Durbana",
     "brand": "SP Farms",
@@ -1222136,7 +1221978,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222144,7 +1221986,7 @@
   {
     "listingId": "leal-east-side-og-littles",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "East Side OG - Littles",
     "strainNameCanonical": "East Side OG - Littles",
     "brand": "Leal",
@@ -1222215,7 +1222057,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222223,7 +1222065,7 @@
   {
     "listingId": "1937-fever-dream",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Fever Dream",
     "strainNameCanonical": "Fever Dream",
     "brand": "1937",
@@ -1222314,7 +1222156,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222322,7 +1222164,7 @@
   {
     "listingId": "revert-forbidden-kush",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Forbidden Kush",
     "strainNameCanonical": "Forbidden Kush",
     "brand": "Revert",
@@ -1222357,7 +1222199,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222365,7 +1222207,7 @@
   {
     "listingId": "leal-fortune-cookie",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Fortune Cookie",
     "strainNameCanonical": "Fortune Cookie",
     "brand": "Leal",
@@ -1222431,7 +1222273,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222439,7 +1222281,7 @@
   {
     "listingId": "knack-fruit-stripez",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Fruit Stripez",
     "strainNameCanonical": "Fruit Stripez",
     "brand": "Knack",
@@ -1222520,7 +1222362,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222528,7 +1222370,7 @@
   {
     "listingId": "the-botanist-gary-payton",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gary Payton",
     "strainNameCanonical": "Gary Payton",
     "brand": "The Botanist",
@@ -1222604,7 +1222446,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222612,7 +1222454,7 @@
   {
     "listingId": "claybourne-co-gas-plant-gold-cuts",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gas Plant Gold Cuts",
     "strainNameCanonical": "Gas Plant Gold Cuts",
     "brand": "Claybourne Co",
@@ -1222683,7 +1222525,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222691,7 +1222533,7 @@
   {
     "listingId": "the-botanist-gasoline-lollipop",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gasoline Lollipop",
     "strainNameCanonical": "Gasoline Lollipop",
     "brand": "The Botanist",
@@ -1222782,7 +1222624,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222790,7 +1222632,7 @@
   {
     "listingId": "knack-gelato-sunset",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gelato Sunset",
     "strainNameCanonical": "Gelato Sunset",
     "brand": "Knack",
@@ -1222851,7 +1222693,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222859,7 +1222701,7 @@
   {
     "listingId": "alien-labs-gemini-misfits",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gemini - Misfits",
     "strainNameCanonical": "Gemini",
     "brand": "Alien Labs",
@@ -1222925,7 +1222767,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222933,7 +1222775,7 @@
   {
     "listingId": "suspect-georgia-pie",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Georgia Pie",
     "strainNameCanonical": "Georgia Pie",
     "brand": "Suspect",
@@ -1222989,7 +1222831,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1222997,7 +1222839,7 @@
   {
     "listingId": "connected-ghost-og",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Ghost OG",
     "strainNameCanonical": "Ghost OG",
     "brand": "Connected",
@@ -1223083,7 +1222925,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223091,7 +1222933,7 @@
   {
     "listingId": "lion-order-giraffe-head",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Giraffe Head",
     "strainNameCanonical": "Giraffe Head",
     "brand": "Lion Order",
@@ -1223147,7 +1222989,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223155,7 +1222997,7 @@
   {
     "listingId": "mintz-glitter-bomb",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Glitter Bomb",
     "strainNameCanonical": "Glitter Bomb",
     "brand": "Mintz",
@@ -1223226,7 +1223068,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223234,7 +1223076,7 @@
   {
     "listingId": "bouket-glitter-bomb",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Glitter Bomb",
     "strainNameCanonical": "Glitter Bomb",
     "brand": "Bouket",
@@ -1223320,7 +1223162,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223328,7 +1223170,7 @@
   {
     "listingId": "revert-godfather-og",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Godfather OG",
     "strainNameCanonical": "Godfather OG",
     "brand": "Revert",
@@ -1223394,7 +1223236,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223402,7 +1223244,7 @@
   {
     "listingId": "revert-golden-pineapple",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Golden Pineapple",
     "strainNameCanonical": "Golden Pineapple",
     "brand": "Revert",
@@ -1223468,7 +1223310,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223476,7 +1223318,7 @@
   {
     "listingId": "knack-golden-ring",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Golden Ring",
     "strainNameCanonical": "Golden Ring",
     "brand": "Knack",
@@ -1223552,7 +1223394,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223560,7 +1223402,7 @@
   {
     "listingId": "leal-gorilla-zkittlez",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Gorilla Zkittlez",
     "strainNameCanonical": "Gorilla Zkittlez",
     "brand": "Leal",
@@ -1223656,7 +1223498,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223664,7 +1223506,7 @@
   {
     "listingId": "untitled-granddaddy-purple-small-buds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Granddaddy Purple - Small Buds",
     "strainNameCanonical": "Granddaddy Purple",
     "brand": "Untitled",
@@ -1223720,7 +1223562,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223728,7 +1223570,7 @@
   {
     "listingId": "alchemy-pure-grape-bubblegum",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Grape Bubblegum",
     "strainNameCanonical": "Grape Bubblegum",
     "brand": "Alchemy Pure",
@@ -1223815,7 +1223657,81 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "electraleaf-grape-gas",
+    "licenseNumber": "OCM-RETL-24-000159",
+    "capturedAt": "2026-12-24T17:11:22Z",
+    "strainNameRaw": "Grape Gas",
+    "strainNameCanonical": "Grape Gas",
+    "brand": "Electraleaf",
+    "brandKey": "electraleaf",
+    "lineage": "HYBRID",
+    "thcPercent": 21.64,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "MENU_LISTING",
+      "profile": [
+        {
+          "name": "CARYOPHYLLENE",
+          "rawName": null,
+          "percent": 0.42
+        },
+        {
+          "name": "BISABOLOL",
+          "rawName": null,
+          "percent": 0.06
+        },
+        {
+          "name": "HUMULENE",
+          "rawName": null,
+          "percent": 0.17
+        },
+        {
+          "name": "LIMONENE",
+          "rawName": null,
+          "percent": 0.19
+        },
+        {
+          "name": "LINALOOL",
+          "rawName": null,
+          "percent": 0.15
+        },
+        {
+          "name": "TERPINOLENE",
+          "rawName": null,
+          "percent": 0.07
+        }
+      ],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": "THC:21.64|BISABOLOL:0.06|CARYOPHYLLENE:0.42|HUMULENE:0.17|LIMONENE:0.19|LINALOOL:0.15|TERPINOLENE:0.07",
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": "https://starlifedispensary.com/shop/electraleaf/electraleaf-grape-gas-flower-35g",
+    "description": null,
+    "sources": [
+      {
+        "url": "https://starlifedispensary.com/shop/categories/flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223823,7 +1223739,7 @@
   {
     "listingId": "revert-green-crack",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Green Crack",
     "strainNameCanonical": "Green Crack",
     "brand": "Revert",
@@ -1223879,7 +1223795,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223887,7 +1223803,7 @@
   {
     "listingId": "untitled-green-crack-small-buds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Green Crack - Small Buds",
     "strainNameCanonical": "Green Crack",
     "brand": "Untitled",
@@ -1223943,7 +1223859,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1223951,7 +1223867,7 @@
   {
     "listingId": "sp-farms-head-hunter",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Head Hunter",
     "strainNameCanonical": "Head Hunter",
     "brand": "SP Farms",
@@ -1224027,7 +1223943,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224035,7 +1223951,7 @@
   {
     "listingId": "major-hippie-crasher",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Hippie Crasher",
     "strainNameCanonical": "Hippie Crasher",
     "brand": "Major",
@@ -1224106,7 +1224022,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224114,7 +1224030,7 @@
   {
     "listingId": "honest-pharm-co-honest-pharm-chemdawg",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Honest Pharm - Chemdawg",
     "strainNameCanonical": "Chemdawg",
     "brand": "Honest Pharm Co",
@@ -1224165,7 +1224081,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224173,7 +1224089,7 @@
   {
     "listingId": "honest-pharm-co-honest-pharm-peaches-cream-punch",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Honest Pharm - Peaches & Cream Punch",
     "strainNameCanonical": "Peaches & Cream Punch",
     "brand": "Honest Pharm Co",
@@ -1224244,7 +1224160,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224252,7 +1224168,7 @@
   {
     "listingId": "honest-pharm-co-honest-pharm-peanut-butter-muffin",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Honest Pharm - Peanut Butter Muffin",
     "strainNameCanonical": "Peanut Butter Muffin",
     "brand": "Honest Pharm Co",
@@ -1224323,7 +1224239,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224331,7 +1224247,7 @@
   {
     "listingId": "alchemy-pure-hooch",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Hooch",
     "strainNameCanonical": "Hooch",
     "brand": "Alchemy Pure",
@@ -1224422,7 +1224338,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224430,7 +1224346,7 @@
   {
     "listingId": "high-peaks-horchata",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Horchata",
     "strainNameCanonical": "Horchata",
     "brand": "High Peaks",
@@ -1224506,7 +1224422,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224514,7 +1224430,7 @@
   {
     "listingId": "bouket-hot-sauce",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Hot Sauce",
     "strainNameCanonical": "Hot Sauce",
     "brand": "Bouket",
@@ -1224605,7 +1224521,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224613,7 +1224529,7 @@
   {
     "listingId": "revert-ice-cream-cake",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Ice Cream Cake",
     "strainNameCanonical": "Ice Cream Cake",
     "brand": "Revert",
@@ -1224674,7 +1224590,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224682,7 +1224598,7 @@
   {
     "listingId": "alchemy-pure-island-mountain-headband",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Island Mountain Headband",
     "strainNameCanonical": "Island Mountain Headband",
     "brand": "Alchemy Pure",
@@ -1224763,7 +1224679,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224771,7 +1224687,7 @@
   {
     "listingId": "willie-s-reserve-jack-herer",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jack Herer",
     "strainNameCanonical": "Jack Herer",
     "brand": "Willie's Reserve",
@@ -1224827,7 +1224743,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224835,7 +1224751,7 @@
   {
     "listingId": "bouket-jackknife",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jackknife",
     "strainNameCanonical": "Jackknife",
     "brand": "Bouket",
@@ -1224901,7 +1224817,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1224909,7 +1224825,7 @@
   {
     "listingId": "rythm-jacks-delight",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jacks Delight",
     "strainNameCanonical": "Jacks Delight",
     "brand": "Rythm",
@@ -1225005,7 +1224921,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225013,7 +1224929,7 @@
   {
     "listingId": "major-jawbreaker-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jawbreaker - Premium Flower",
     "strainNameCanonical": "Jawbreaker",
     "brand": "Major",
@@ -1225074,7 +1224990,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225082,7 +1224998,7 @@
   {
     "listingId": "rec-roots-jelly-factory",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jelly Factory",
     "strainNameCanonical": "Jelly Factory",
     "brand": "Rec Roots",
@@ -1225153,7 +1225069,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225161,7 +1225077,7 @@
   {
     "listingId": "aeterna-jelly-rancher",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Jelly Rancher",
     "strainNameCanonical": "Jelly Rancher",
     "brand": "Aeterna",
@@ -1225232,7 +1225148,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225240,7 +1225156,7 @@
   {
     "listingId": "breakfast-connections-juicy-fruit",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Juicy Fruit",
     "strainNameCanonical": "Juicy Fruit",
     "brand": "Breakfast Connections",
@@ -1225336,7 +1225252,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225344,7 +1225260,7 @@
   {
     "listingId": "revert-kush-mints",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Kush Mints",
     "strainNameCanonical": "Kush Mints",
     "brand": "Revert",
@@ -1225405,7 +1225321,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225413,7 +1225329,7 @@
   {
     "listingId": "rythm-l-orange",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "L'Orange",
     "strainNameCanonical": "L'Orange",
     "brand": "Rythm",
@@ -1225494,7 +1225410,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225502,7 +1225418,7 @@
   {
     "listingId": "budd-lemon-cherry-gelato-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Lemon Cherry Gelato - Premium Flower",
     "strainNameCanonical": "Lemon Cherry Gelato",
     "brand": "Budd",
@@ -1225583,7 +1225499,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225591,7 +1225507,7 @@
   {
     "listingId": "sugar-treez-lemon-cherry-popper",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Lemon Cherry Popper",
     "strainNameCanonical": "Lemon Cherry Popper",
     "brand": "Sugar Treez",
@@ -1225647,7 +1225563,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225655,7 +1225571,7 @@
   {
     "listingId": "revert-lemon-drop",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Lemon Drop",
     "strainNameCanonical": "Lemon Drop",
     "brand": "Revert",
@@ -1225690,7 +1225606,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225698,7 +1225614,7 @@
   {
     "listingId": "major-limesickle",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Limesickle",
     "strainNameCanonical": "Limesickle",
     "brand": "Major",
@@ -1225754,7 +1225670,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225762,7 +1225678,7 @@
   {
     "listingId": "leal-macaroon",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Macaroon",
     "strainNameCanonical": "Macaroon",
     "brand": "Leal",
@@ -1225843,7 +1225759,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225851,7 +1225767,7 @@
   {
     "listingId": "breakfast-connections-maple-pancakes",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Maple Pancakes",
     "strainNameCanonical": "Maple Pancakes",
     "brand": "Breakfast Connections",
@@ -1225917,7 +1225833,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225925,7 +1225841,7 @@
   {
     "listingId": "ruby-farms-maui-waui",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Maui Waui",
     "strainNameCanonical": "Maui Waui",
     "brand": "Ruby Farms",
@@ -1225986,7 +1225902,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1225994,7 +1225910,7 @@
   {
     "listingId": "noizey-maui-wowie",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Maui Wowie",
     "strainNameCanonical": "Maui Wowie",
     "brand": "NoiZey",
@@ -1226050,7 +1225966,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226058,7 +1225974,7 @@
   {
     "listingId": "golden-garden-melted-strawberries",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Melted Strawberries",
     "strainNameCanonical": "Melted Strawberries",
     "brand": "Golden Garden",
@@ -1226119,7 +1226035,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226127,7 +1226043,7 @@
   {
     "listingId": "synergy-mochi",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Mochi",
     "strainNameCanonical": "Mochi",
     "brand": "Synergy",
@@ -1226208,7 +1226124,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226216,7 +1226132,7 @@
   {
     "listingId": "house-of-sacci-momochi",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Momochi",
     "strainNameCanonical": "Momochi",
     "brand": "House of Sacci",
@@ -1226282,7 +1226198,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226290,7 +1226206,7 @@
   {
     "listingId": "ruby-farms-moroccan-cherry",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Moroccan Cherry",
     "strainNameCanonical": "Moroccan Cherry",
     "brand": "Ruby Farms",
@@ -1226341,7 +1226257,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226349,13 +1226265,13 @@
   {
     "listingId": "revert-northern-lights",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Northern Lights",
     "strainNameCanonical": "Northern Lights",
     "brand": "Revert",
     "brandKey": "revert",
     "lineage": "INDICA",
-    "thcPercent": 24.67,
+    "thcPercent": 26.85,
     "cbdPercent": null,
     "totalCannabinoidsPercent": null,
     "terpenes": {
@@ -1226384,7 +1226300,7 @@
         {
           "name": "BISABOLOL",
           "rawName": null,
-          "percent": 0.14
+          "percent": 0.09
         },
         {
           "name": "CARYOPHYLLENE_OXIDE",
@@ -1226428,7 +1226344,7 @@
       "coaUrl": null,
       "referenceStrain": null
     },
-    "labPanelKey": "THC:24.67|BISABOLOL:0.14|CARYOPHYLLENE:0.53|CARYOPHYLLENE_OXIDE:0.03|HUMULENE:0.24|LIMONENE:0.71|LINALOOL:0.06|MYRCENE:0.37|NEROLIDOL:0.01|OCIMENE:0.13|PINENE_ALPHA:0.08|PINENE_BETA:0.11|TERPINOLENE:0.01",
+    "labPanelKey": "THC:26.85|BISABOLOL:0.09|CARYOPHYLLENE:0.53|CARYOPHYLLENE_OXIDE:0.03|HUMULENE:0.24|LIMONENE:0.71|LINALOOL:0.06|MYRCENE:0.37|NEROLIDOL:0.01|OCIMENE:0.13|PINENE_ALPHA:0.08|PINENE_BETA:0.11|TERPINOLENE:0.01",
     "packageIds": null,
     "harvestedOn": null,
     "packagedOn": null,
@@ -1226445,7 +1226361,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226453,7 +1226369,7 @@
   {
     "listingId": "revert-nyc-confidential",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "NYC Confidential",
     "strainNameCanonical": "NYC Confidential",
     "brand": "Revert",
@@ -1226509,7 +1226425,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226517,7 +1226433,7 @@
   {
     "listingId": "sp-farms-old-people-candy",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Old People Candy",
     "strainNameCanonical": "Old People Candy",
     "brand": "SP Farms",
@@ -1226583,7 +1226499,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226591,7 +1226507,7 @@
   {
     "listingId": "lion-order-orangutan",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Orangutan",
     "strainNameCanonical": "Orangutan",
     "brand": "Lion Order",
@@ -1226682,7 +1226598,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226690,7 +1226606,7 @@
   {
     "listingId": "mintz-papaya-cake",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Papaya Cake",
     "strainNameCanonical": "Papaya Cake",
     "brand": "Mintz",
@@ -1226761,7 +1226677,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226769,7 +1226685,7 @@
   {
     "listingId": "woodstock-picasso-moon",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Picasso Moon",
     "strainNameCanonical": "Picasso Moon",
     "brand": "Woodstock",
@@ -1226835,7 +1226751,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226843,7 +1226759,7 @@
   {
     "listingId": "suspect-pineapple-express",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Pineapple Express",
     "strainNameCanonical": "Pineapple Express",
     "brand": "Suspect",
@@ -1226899,7 +1226815,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226907,7 +1226823,7 @@
   {
     "listingId": "sp-farms-pineapple-ghost",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Pineapple Ghost",
     "strainNameCanonical": "Pineapple Ghost",
     "brand": "SP Farms",
@@ -1226988,7 +1226904,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1226996,7 +1226912,7 @@
   {
     "listingId": "revert-pineapple-haze",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Pineapple Haze",
     "strainNameCanonical": "Pineapple Haze",
     "brand": "Revert",
@@ -1227052,7 +1226968,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227060,7 +1226976,7 @@
   {
     "listingId": "rolling-green-pop-rocks",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Pop Rocks",
     "strainNameCanonical": "Pop Rocks",
     "brand": "Rolling Green",
@@ -1227121,7 +1227037,176 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "house-of-sacci-porto-leche",
+    "licenseNumber": "OCM-RETL-24-000159",
+    "capturedAt": "2026-12-24T17:11:22Z",
+    "strainNameRaw": "Porto Leche",
+    "strainNameCanonical": "Porto Leche",
+    "brand": "House of Sacci",
+    "brandKey": "houseofsacci",
+    "lineage": "INDICA",
+    "thcPercent": 25.11,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "MENU_LISTING",
+      "profile": [
+        {
+          "name": "CARYOPHYLLENE",
+          "rawName": null,
+          "percent": 0.33
+        },
+        {
+          "name": "MYRCENE",
+          "rawName": null,
+          "percent": 0.1
+        },
+        {
+          "name": "PINENE_BETA",
+          "rawName": null,
+          "percent": 0.04
+        },
+        {
+          "name": "BISABOLOL",
+          "rawName": null,
+          "percent": 0.08
+        },
+        {
+          "name": "HUMULENE",
+          "rawName": null,
+          "percent": 0.12
+        },
+        {
+          "name": "LIMONENE",
+          "rawName": null,
+          "percent": 0.24
+        },
+        {
+          "name": "LINALOOL",
+          "rawName": null,
+          "percent": 0.09
+        },
+        {
+          "name": "OCIMENE",
+          "rawName": null,
+          "percent": 0.05
+        }
+      ],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": "THC:25.11|BISABOLOL:0.08|CARYOPHYLLENE:0.33|HUMULENE:0.12|LIMONENE:0.24|LINALOOL:0.09|MYRCENE:0.1|OCIMENE:0.05|PINENE_BETA:0.04",
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      3.5
+    ],
+    "productUrl": "https://starlifedispensary.com/shop/house-of-sacci/house-of-sacci-porto-leche-flower-35g",
+    "description": null,
+    "sources": [
+      {
+        "url": "https://starlifedispensary.com/shop/categories/flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-24T17:11:22Z"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "listingId": "house-of-sacci-puffin-z",
+    "licenseNumber": "OCM-RETL-24-000159",
+    "capturedAt": "2026-12-24T17:11:22Z",
+    "strainNameRaw": "Puffin Z",
+    "strainNameCanonical": "Puffin Z",
+    "brand": "House of Sacci",
+    "brandKey": "houseofsacci",
+    "lineage": "SATIVA",
+    "thcPercent": 28.25,
+    "cbdPercent": null,
+    "totalCannabinoidsPercent": null,
+    "terpenes": {
+      "source": "MENU_LISTING",
+      "profile": [
+        {
+          "name": "PINENE_ALPHA",
+          "rawName": null,
+          "percent": 0.03
+        },
+        {
+          "name": "CARYOPHYLLENE",
+          "rawName": null,
+          "percent": 0.08
+        },
+        {
+          "name": "MYRCENE",
+          "rawName": null,
+          "percent": 0.04
+        },
+        {
+          "name": "PINENE_BETA",
+          "rawName": null,
+          "percent": 0.04
+        },
+        {
+          "name": "BISABOLOL",
+          "rawName": null,
+          "percent": 0.02
+        },
+        {
+          "name": "HUMULENE",
+          "rawName": null,
+          "percent": 0.03
+        },
+        {
+          "name": "LIMONENE",
+          "rawName": null,
+          "percent": 0.2
+        },
+        {
+          "name": "LINALOOL",
+          "rawName": null,
+          "percent": 0.15
+        }
+      ],
+      "totalPercent": null,
+      "labName": null,
+      "testedOn": null,
+      "coaUrl": null,
+      "referenceStrain": null
+    },
+    "labPanelKey": "THC:28.25|BISABOLOL:0.02|CARYOPHYLLENE:0.08|HUMULENE:0.03|LIMONENE:0.2|LINALOOL:0.15|MYRCENE:0.04|PINENE_ALPHA:0.03|PINENE_BETA:0.04",
+    "packageIds": null,
+    "harvestedOn": null,
+    "packagedOn": null,
+    "expiresOn": null,
+    "expiresWithinDays": null,
+    "inStock": true,
+    "availableSizesGrams": [
+      0.7,
+      3.5
+    ],
+    "productUrl": "https://starlifedispensary.com/shop/house-of-sacci/house-of-sacci-puffin-z-flower-07g",
+    "description": null,
+    "sources": [
+      {
+        "url": "https://starlifedispensary.com/shop/categories/flower",
+        "label": "Shop menu",
+        "type": "MENU_PLATFORM",
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227129,7 +1227214,7 @@
   {
     "listingId": "knack-purple-brulee",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Purple Brulee",
     "strainNameCanonical": "Purple Brulee",
     "brand": "Knack",
@@ -1227185,7 +1227270,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227193,7 +1227278,7 @@
   {
     "listingId": "major-purple-diesel-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Purple Diesel - Premium Flower",
     "strainNameCanonical": "Purple Diesel",
     "brand": "Major",
@@ -1227259,7 +1227344,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227267,7 +1227352,7 @@
   {
     "listingId": "rec-roots-purple-push-pop",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Purple Push Pop",
     "strainNameCanonical": "Purple Push Pop",
     "brand": "Rec Roots",
@@ -1227338,7 +1227423,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227346,7 +1227431,7 @@
   {
     "listingId": "bouket-rainbow-gelatti",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Rainbow Gelatti",
     "strainNameCanonical": "Rainbow Gelatti",
     "brand": "Bouket",
@@ -1227437,7 +1227522,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227445,7 +1227530,7 @@
   {
     "listingId": "budd-raspberry-froyo",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Raspberry Froyo",
     "strainNameCanonical": "Raspberry Froyo",
     "brand": "Budd",
@@ -1227521,7 +1227606,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227529,7 +1227614,7 @@
   {
     "listingId": "house-of-sacci-rs11",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "RS11",
     "strainNameCanonical": "RS11",
     "brand": "House of Sacci",
@@ -1227599,7 +1227684,7 @@
         {
           "name": "TERPINENE",
           "rawName": null,
-          "percent": 0.08
+          "percent": 0.15
         },
         {
           "name": "TERPINOLENE",
@@ -1227613,7 +1227698,7 @@
       "coaUrl": null,
       "referenceStrain": null
     },
-    "labPanelKey": "THC:23.32|BISABOLOL:0.02|CARYOPHYLLENE:0.47|CARYOPHYLLENE_OXIDE:0.28|GUAIOL:0.22|HUMULENE:0.13|LIMONENE:0.55|LINALOOL:0.27|MYRCENE:0.08|OCIMENE:0.17|PINENE_ALPHA:0.06|PINENE_BETA:0.08|TERPINENE:0.08|TERPINOLENE:0.15",
+    "labPanelKey": "THC:23.32|BISABOLOL:0.02|CARYOPHYLLENE:0.47|CARYOPHYLLENE_OXIDE:0.28|GUAIOL:0.22|HUMULENE:0.13|LIMONENE:0.55|LINALOOL:0.27|MYRCENE:0.08|OCIMENE:0.17|PINENE_ALPHA:0.06|PINENE_BETA:0.08|TERPINENE:0.15|TERPINOLENE:0.15",
     "packageIds": null,
     "harvestedOn": null,
     "packagedOn": null,
@@ -1227630,7 +1227715,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227638,7 +1227723,7 @@
   {
     "listingId": "knack-ruby-violet",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Ruby Violet",
     "strainNameCanonical": "Ruby Violet",
     "brand": "Knack",
@@ -1227694,7 +1227779,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227702,7 +1227787,7 @@
   {
     "listingId": "alchemy-pure-saffron",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Saffron",
     "strainNameCanonical": "Saffron",
     "brand": "Alchemy Pure",
@@ -1227793,7 +1227878,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227801,7 +1227886,7 @@
   {
     "listingId": "knack-secret-meetings",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Secret Meetings",
     "strainNameCanonical": "Secret Meetings",
     "brand": "Knack",
@@ -1227862,7 +1227947,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227870,7 +1227955,7 @@
   {
     "listingId": "house-of-sacci-sherbadelic",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Sherbadelic",
     "strainNameCanonical": "Sherbadelic",
     "brand": "House of Sacci",
@@ -1227941,7 +1228026,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1227949,7 +1228034,7 @@
   {
     "listingId": "bouket-snow-day",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Snow Day",
     "strainNameCanonical": "Snow Day",
     "brand": "Bouket",
@@ -1228035,7 +1228120,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228043,7 +1228128,7 @@
   {
     "listingId": "sp-farms-sour-diesel",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Sour Diesel",
     "strainNameCanonical": "Sour Diesel",
     "brand": "SP Farms",
@@ -1228119,7 +1228204,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228127,7 +1228212,7 @@
   {
     "listingId": "heady-tree-sour-diesel",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Sour Diesel",
     "strainNameCanonical": "Sour Diesel",
     "brand": "Heady Tree",
@@ -1228198,7 +1228283,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228206,7 +1228291,7 @@
   {
     "listingId": "untitled-sour-diesel-small-buds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Sour Diesel - Small Buds",
     "strainNameCanonical": "Sour Diesel",
     "brand": "Untitled",
@@ -1228277,7 +1228362,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228285,7 +1228370,7 @@
   {
     "listingId": "revert-sour-glue",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Sour Glue",
     "strainNameCanonical": "Sour Glue",
     "brand": "Revert",
@@ -1228320,7 +1228405,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228328,7 +1228413,7 @@
   {
     "listingId": "alchemy-pure-space-panda",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Space Panda",
     "strainNameCanonical": "Space Panda",
     "brand": "Alchemy Pure",
@@ -1228424,7 +1228509,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228432,7 +1228517,7 @@
   {
     "listingId": "revert-strawberry-amnesia",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Strawberry Amnesia",
     "strainNameCanonical": "Strawberry Amnesia",
     "brand": "Revert",
@@ -1228498,7 +1228583,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228506,7 +1228591,7 @@
   {
     "listingId": "akron-bloom-strawberry-blonde-og",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Strawberry Blonde OG",
     "strainNameCanonical": "Strawberry Blonde OG",
     "brand": "Akron Bloom",
@@ -1228582,7 +1228667,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228590,7 +1228675,7 @@
   {
     "listingId": "breakfast-connections-strawberry-diesel",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Strawberry Diesel",
     "strainNameCanonical": "Strawberry Diesel",
     "brand": "Breakfast Connections",
@@ -1228646,91 +1228731,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "listingId": "leal-super-boof",
-    "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
-    "strainNameRaw": "Super Boof",
-    "strainNameCanonical": "Super Boof",
-    "brand": "Leal",
-    "brandKey": "leal",
-    "lineage": "HYBRID",
-    "thcPercent": 31.66,
-    "cbdPercent": null,
-    "totalCannabinoidsPercent": null,
-    "terpenes": {
-      "source": "MENU_LISTING",
-      "profile": [
-        {
-          "name": "PINENE_ALPHA",
-          "rawName": null,
-          "percent": 0.02
-        },
-        {
-          "name": "CARYOPHYLLENE",
-          "rawName": null,
-          "percent": 0.84
-        },
-        {
-          "name": "MYRCENE",
-          "rawName": null,
-          "percent": 0.12
-        },
-        {
-          "name": "PINENE_BETA",
-          "rawName": null,
-          "percent": 0.03
-        },
-        {
-          "name": "BISABOLOL",
-          "rawName": null,
-          "percent": 0.19
-        },
-        {
-          "name": "HUMULENE",
-          "rawName": null,
-          "percent": 0.28
-        },
-        {
-          "name": "LIMONENE",
-          "rawName": null,
-          "percent": 0.19
-        },
-        {
-          "name": "LINALOOL",
-          "rawName": null,
-          "percent": 0.07
-        }
-      ],
-      "totalPercent": null,
-      "labName": null,
-      "testedOn": null,
-      "coaUrl": null,
-      "referenceStrain": null
-    },
-    "labPanelKey": "THC:31.66|BISABOLOL:0.19|CARYOPHYLLENE:0.84|HUMULENE:0.28|LIMONENE:0.19|LINALOOL:0.07|MYRCENE:0.12|PINENE_ALPHA:0.02|PINENE_BETA:0.03",
-    "packageIds": null,
-    "harvestedOn": null,
-    "packagedOn": null,
-    "expiresOn": null,
-    "expiresWithinDays": null,
-    "inStock": true,
-    "availableSizesGrams": [
-      28
-    ],
-    "productUrl": "https://starlifedispensary.com/shop/leal/leal-super-boof-flower-28g",
-    "description": null,
-    "sources": [
-      {
-        "url": "https://starlifedispensary.com/shop/categories/flower",
-        "label": "Shop menu",
-        "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228738,7 +1228739,7 @@
   {
     "listingId": "golden-garden-super-boof",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Boof",
     "strainNameCanonical": "Super Boof",
     "brand": "Golden Garden",
@@ -1228794,7 +1228795,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228802,7 +1228803,7 @@
   {
     "listingId": "battenkill-buds-super-buff-chapstick-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Buff Chapstick - Premium Flower",
     "strainNameCanonical": "Super Buff Chapstick",
     "brand": "Battenkill Buds",
@@ -1228853,7 +1228854,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228861,13 +1228862,13 @@
   {
     "listingId": "revert-super-diesel",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Diesel",
     "strainNameCanonical": "Super Diesel",
     "brand": "Revert",
     "brandKey": "revert",
     "lineage": "SATIVA",
-    "thcPercent": 26.85,
+    "thcPercent": 27.38,
     "cbdPercent": null,
     "totalCannabinoidsPercent": null,
     "terpenes": {
@@ -1228886,7 +1228887,7 @@
         {
           "name": "MYRCENE",
           "rawName": null,
-          "percent": 0.37
+          "percent": 0.18
         },
         {
           "name": "PINENE_BETA",
@@ -1228940,7 +1228941,7 @@
       "coaUrl": null,
       "referenceStrain": null
     },
-    "labPanelKey": "THC:26.85|BISABOLOL:0.14|CARYOPHYLLENE:0.53|CARYOPHYLLENE_OXIDE:0.03|HUMULENE:0.24|LIMONENE:0.71|LINALOOL:0.21|MYRCENE:0.37|NEROLIDOL:0.01|OCIMENE:0.13|PINENE_ALPHA:0.08|PINENE_BETA:0.11|TERPINOLENE:0.01",
+    "labPanelKey": "THC:27.38|BISABOLOL:0.14|CARYOPHYLLENE:0.53|CARYOPHYLLENE_OXIDE:0.03|HUMULENE:0.24|LIMONENE:0.71|LINALOOL:0.21|MYRCENE:0.18|NEROLIDOL:0.01|OCIMENE:0.13|PINENE_ALPHA:0.08|PINENE_BETA:0.11|TERPINOLENE:0.01",
     "packageIds": null,
     "harvestedOn": null,
     "packagedOn": null,
@@ -1228957,7 +1228958,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1228965,7 +1228966,7 @@
   {
     "listingId": "noizey-super-glue",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Glue",
     "strainNameCanonical": "Super Glue",
     "brand": "NoiZey",
@@ -1229021,7 +1229022,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229029,7 +1229030,7 @@
   {
     "listingId": "synergy-super-lemon-haze",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Lemon Haze",
     "strainNameCanonical": "Super Lemon Haze",
     "brand": "Synergy",
@@ -1229095,7 +1229096,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229103,7 +1229104,7 @@
   {
     "listingId": "budd-super-lemon-haze-tops-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Lemon Haze (Tops) - Premium Flower",
     "strainNameCanonical": "Super Lemon Haze (Tops)",
     "brand": "Budd",
@@ -1229164,7 +1229165,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229172,7 +1229173,7 @@
   {
     "listingId": "golden-garden-super-silver-haze",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Silver Haze",
     "strainNameCanonical": "Super Silver Haze",
     "brand": "Golden Garden",
@@ -1229233,7 +1229234,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229241,7 +1229242,7 @@
   {
     "listingId": "claybourne-co-super-silver-haze-classic-cuts",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Super Silver Haze Classic Cuts",
     "strainNameCanonical": "Super Silver Haze Classic Cuts",
     "brand": "Claybourne Co",
@@ -1229312,7 +1229313,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229320,7 +1229321,7 @@
   {
     "listingId": "rythm-taffy-twist-popcorn-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Taffy Twist - Popcorn Flower",
     "strainNameCanonical": "Taffy Twist",
     "brand": "Rythm",
@@ -1229396,7 +1229397,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229404,7 +1229405,7 @@
   {
     "listingId": "1937-tamarind-blaze",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Tamarind Blaze",
     "strainNameCanonical": "Tamarind Blaze",
     "brand": "1937",
@@ -1229490,7 +1229491,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229498,7 +1229499,7 @@
   {
     "listingId": "major-teflon-don-premium-flower",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Teflon Don - Premium Flower",
     "strainNameCanonical": "Teflon Don",
     "brand": "Major",
@@ -1229559,7 +1229560,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229567,7 +1229568,7 @@
   {
     "listingId": "knack-third-eye",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Third Eye",
     "strainNameCanonical": "Third Eye",
     "brand": "Knack",
@@ -1229643,7 +1229644,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229651,7 +1229652,7 @@
   {
     "listingId": "house-of-sacci-trop-cherry",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Trop Cherry",
     "strainNameCanonical": "Trop Cherry",
     "brand": "House of Sacci",
@@ -1229727,7 +1229728,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229735,7 +1229736,7 @@
   {
     "listingId": "knack-tropical-treats",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Tropical Treats",
     "strainNameCanonical": "Tropical Treats",
     "brand": "Knack",
@@ -1229797,7 +1229798,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229805,7 +1229806,7 @@
   {
     "listingId": "flor-truffaloha",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Truffaloha",
     "strainNameCanonical": "Truffaloha",
     "brand": "Flor",
@@ -1229861,7 +1229862,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229869,7 +1229870,7 @@
   {
     "listingId": "knack-twice-baked",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Twice Baked",
     "strainNameCanonical": "Twice Baked",
     "brand": "Knack",
@@ -1229935,7 +1229936,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1229943,7 +1229944,7 @@
   {
     "listingId": "ruby-farms-uk-cheese",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "UK Cheese",
     "strainNameCanonical": "UK Cheese",
     "brand": "Ruby Farms",
@@ -1230039,7 +1230040,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230047,7 +1230048,7 @@
   {
     "listingId": "rolling-green-vice-city",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Vice City",
     "strainNameCanonical": "Vice City",
     "brand": "Rolling Green",
@@ -1230143,7 +1230144,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230151,7 +1230152,7 @@
   {
     "listingId": "voice-of-the-plant-vop-chem-dog-x-rainbow-beltz",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "VOP - Chem Dog x Rainbow Beltz",
     "strainNameCanonical": "Chem Dog x Rainbow Beltz",
     "brand": "Voice of the Plant",
@@ -1230237,7 +1230238,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230245,7 +1230246,7 @@
   {
     "listingId": "voice-of-the-plant-vop-gelato",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "VOP - Gelato",
     "strainNameCanonical": "Gelato",
     "brand": "Voice of the Plant",
@@ -1230311,7 +1230312,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230319,7 +1230320,7 @@
   {
     "listingId": "voice-of-the-plant-vop-lemon-cherry-sherbert",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "VOP - Lemon Cherry Sherbert",
     "strainNameCanonical": "Lemon Cherry Sherbert",
     "brand": "Voice of the Plant",
@@ -1230395,7 +1230396,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230403,7 +1230404,7 @@
   {
     "listingId": "voice-of-the-plant-vop-super-runtz-x-sherbanger",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "VOP - Super Runtz x Sherbanger",
     "strainNameCanonical": "Super Runtz x Sherbanger",
     "brand": "Voice of the Plant",
@@ -1230479,7 +1230480,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230487,13 +1230488,13 @@
   {
     "listingId": "house-of-sacci-white-diamonds",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "White Diamonds",
     "strainNameCanonical": "White Diamonds",
     "brand": "House of Sacci",
     "brandKey": "houseofsacci",
     "lineage": "SATIVA",
-    "thcPercent": 29.15,
+    "thcPercent": 21.68,
     "cbdPercent": null,
     "totalCannabinoidsPercent": null,
     "terpenes": {
@@ -1230502,42 +1230503,42 @@
         {
           "name": "PINENE_ALPHA",
           "rawName": null,
-          "percent": 0.04
+          "percent": 0.02
         },
         {
           "name": "CARYOPHYLLENE",
           "rawName": null,
-          "percent": 0.34
+          "percent": 0.31
         },
         {
           "name": "MYRCENE",
           "rawName": null,
-          "percent": 0.07
+          "percent": 0.1
         },
         {
           "name": "PINENE_BETA",
           "rawName": null,
-          "percent": 0.07
+          "percent": 0.05
         },
         {
           "name": "BISABOLOL",
           "rawName": null,
-          "percent": 0.02
+          "percent": 0.03
         },
         {
           "name": "HUMULENE",
           "rawName": null,
-          "percent": 0.17
+          "percent": 0.15
         },
         {
           "name": "LIMONENE",
           "rawName": null,
-          "percent": 0.4
+          "percent": 0.35
         },
         {
           "name": "LINALOOL",
           "rawName": null,
-          "percent": 0.07
+          "percent": 0.08
         }
       ],
       "totalPercent": null,
@@ -1230546,7 +1230547,7 @@
       "coaUrl": null,
       "referenceStrain": null
     },
-    "labPanelKey": "THC:29.15|BISABOLOL:0.02|CARYOPHYLLENE:0.34|HUMULENE:0.17|LIMONENE:0.4|LINALOOL:0.07|MYRCENE:0.07|PINENE_ALPHA:0.04|PINENE_BETA:0.07",
+    "labPanelKey": "THC:21.68|BISABOLOL:0.03|CARYOPHYLLENE:0.31|HUMULENE:0.15|LIMONENE:0.35|LINALOOL:0.08|MYRCENE:0.1|PINENE_ALPHA:0.02|PINENE_BETA:0.05",
     "packageIds": null,
     "harvestedOn": null,
     "packagedOn": null,
@@ -1230563,7 +1230564,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230571,7 +1230572,7 @@
   {
     "listingId": "the-botanist-wizard-jewel",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Wizard Jewel",
     "strainNameCanonical": "Wizard Jewel",
     "brand": "The Botanist",
@@ -1230652,7 +1230653,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230660,7 +1230661,7 @@
   {
     "listingId": "alien-labs-xj-13-misfits",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "XJ-13 - Misfits",
     "strainNameCanonical": "XJ-13",
     "brand": "Alien Labs",
@@ -1230756,7 +1230757,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230764,7 +1230765,7 @@
   {
     "listingId": "lion-order-young-gong",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Young Gong",
     "strainNameCanonical": "Young Gong",
     "brand": "Lion Order",
@@ -1230830,7 +1230831,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230838,7 +1230839,7 @@
   {
     "listingId": "suspect-zkittlez",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Zkittlez",
     "strainNameCanonical": "Zkittlez",
     "brand": "Suspect",
@@ -1230904,7 +1230905,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
@@ -1230912,7 +1230913,7 @@
   {
     "listingId": "out-east-canna-zour-banana",
     "licenseNumber": "OCM-RETL-24-000159",
-    "capturedAt": "2026-12-23T17:12:39Z",
+    "capturedAt": "2026-12-24T17:11:22Z",
     "strainNameRaw": "Zour Banana",
     "strainNameCanonical": "Zour Banana",
     "brand": "Out East Canna",
@@ -1230968,7 +1230969,7 @@
         "url": "https://starlifedispensary.com/shop/categories/flower",
         "label": "Shop menu",
         "type": "MENU_PLATFORM",
-        "retrievedAt": "2026-12-23T17:12:39Z"
+        "retrievedAt": "2026-12-24T17:11:22Z"
       }
     ],
     "warnings": []
