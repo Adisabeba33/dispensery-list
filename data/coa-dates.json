@@ -7,7 +7,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://mcpikefarms.com/certificates-of-analysis/"
   },
@@ -10986,6 +10986,44 @@
      "TERPINOLENE": 0.0
     }
    }
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/24658.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-03-24",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "7fc87033f9e678a6b5e4649169bfd65e98e539eaed5b59e2909cf9e3b407054f",
+   "docType": "lab-coa",
+   "sampleId": "20260324-1OFF-010",
+   "batchTag": "1O-8F-R26-SHRB2",
+   "lotNumber": "1O-8F-R26-SHRB2",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "1O-8F-R26-SHRB2",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000062",
+    "thc": 28.48,
+    "totalTerpenes": 0.81,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.16,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.0,
+     "LIMONENE": 0.26,
+     "LINALOOL": 0.24,
+     "MYRCENE": 0.14,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/24658.pdf",
+   "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/24670.pdf": {
    "lab": "Green Analytics",
@@ -25231,7 +25269,38 @@
    "sampled": "2026-05-23",
    "sampledFrom": "sampled",
    "packaged": null,
-   "harvested": null
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "0bc8793916516b744162d0352101fe32d57ebeb2d58e310018636ab7c2038e1c",
+   "docType": "lab-coa",
+   "sampleId": "AL60523005-007",
+   "batchTag": "P-FDWF282026-820A",
+   "lotNumber": null,
+   "metrcTag": "1A412030000026D000010285",
+   "panel": {
+    "lab": "Kaycha",
+    "name": null,
+    "matrix": "flower",
+    "licence": null,
+    "thc": 26.92,
+    "totalTerpenes": 1.64,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.64,
+     "FARNESENE": 0.05,
+     "HUMULENE": 0.3,
+     "LIMONENE": 0.25,
+     "LINALOOL": 0.24,
+     "MYRCENE": 0.16,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/32872.pdf",
+   "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/32874.pdf": {
    "lab": "Kaycha",
@@ -30099,6 +30168,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/35402.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/35404.pdf": {
+   "lab": "Kaycha",
+   "sampled": "2026-07-02",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "04323c5e18547c7f43e1eeadd644107788524b839f3b5197475f9590f9bf56d1",
+   "docType": "lab-coa",
+   "sampleId": "AL60703009-006",
+   "batchTag": "F3-T-61526",
+   "lotNumber": null,
+   "metrcTag": "1A41203000054C6000000093",
+   "panel": {
+    "lab": "Kaycha",
+    "name": "Tide",
+    "matrix": "flower",
+    "licence": null,
+    "thc": 21.9,
+    "totalTerpenes": 2.21,
+    "terpenes": {
+     "PINENE_ALPHA": 0.03,
+     "PINENE_BETA": 0.04,
+     "BISABOLOL": 0.17,
+     "CARYOPHYLLENE": 0.76,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.26,
+     "LIMONENE": 0.34,
+     "LINALOOL": 0.43,
+     "MYRCENE": 0.03,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/35404.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/35416.pdf": {
@@ -66559,6 +66666,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44096.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44097.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-03-10",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "126dc25584283dff97e2c30a5cbdd16682efb16b984b0ecfe0d19189835a1d99",
+   "docType": "lab-coa",
+   "sampleId": "2603RLI0275-1417",
+   "batchTag": "MACA-007-FL1",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Macaroon",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000031",
+    "thc": 26.4,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.04,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.34,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.47,
+     "LIMONENE": 0.0,
+     "LINALOOL": 0.05,
+     "MYRCENE": 0.0,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.05
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44097.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/44101.pdf": {
    "lab": "DRS",
    "sampled": "2026-11-17",
@@ -66595,6 +66740,82 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44101.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44102.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-11-24",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "5d8609ffe57acf5cb93c1a1590ee3bc20fa63db7d56775b7838c1555c219e641",
+   "docType": "lab-coa",
+   "sampleId": "2611RLI1276-6500",
+   "batchTag": "FCFU-028-FL1",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "First Class Funk",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000031",
+    "thc": 30.96,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.04,
+     "PINENE_BETA": 0.07,
+     "BISABOLOL": 0.11,
+     "CARYOPHYLLENE": 0.93,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.47,
+     "LIMONENE": 0.48,
+     "LINALOOL": 0.16,
+     "MYRCENE": 0.21,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44102.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44112.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-11-17",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "22c40c6b8aadd68db7d58357ab086a52226b612b7f324bef1572e148f504e11d",
+   "docType": "lab-coa",
+   "sampleId": "2611RLI1238-6271",
+   "batchTag": "SUBO-028-FL5",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Super Boof",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000031",
+    "thc": 31.66,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.02,
+     "PINENE_BETA": 0.03,
+     "BISABOLOL": 0.19,
+     "CARYOPHYLLENE": 0.84,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.28,
+     "LIMONENE": 0.19,
+     "LINALOOL": 0.07,
+     "MYRCENE": 0.12,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44112.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/44259.pdf": {
@@ -68267,6 +68488,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44875.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44876.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-11-20",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "7e953b03b952954ba62c011b853f953e1f7b2974c1be20e8546282ebc6aed5a2",
+   "docType": "lab-coa",
+   "sampleId": "20261120-HMOF-006",
+   "batchTag": "MM0294",
+   "lotNumber": "MM0294",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Mini MART | Flower | 3.5 Gram | Sour Donut | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 30.57,
+    "totalTerpenes": 1.45,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.08,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.43,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.13,
+     "LIMONENE": 0.44,
+     "LINALOOL": 0.27,
+     "MYRCENE": 0.09,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44876.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/44887.pdf": {
@@ -99154,7 +99413,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://thetraptotable.com/grape-gas/"
   },
@@ -215294,7 +215553,7 @@
    "sampledFrom": null,
    "packaged": null,
    "harvested": null,
-   "unread": "host-stopped-for-24h",
+   "unread": "URLError",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://www.urbanxtracts.com/authenticity-chain"
   },
