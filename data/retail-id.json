@@ -1054,6 +1054,7 @@
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XN39": "1A4120300001D71000000058",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XRTL": "1A4120300001D71000000070",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XVK2": "1A4120300001D71000000083",
+  "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XVRK": "1A4120300001D71000000084",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XWQP": "1A4120300001D71000000089",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XY4H": "1A4120300001D71000000090",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K5XY4M": "1A4120300001D71000000090",
@@ -1076,6 +1077,7 @@
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K68U13": "1A4120300001D71000000850",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K68U18": "1A4120300001D71000000850",
   "HTTPS://1A4.COM/5LO1I9DSOLPRC7K68U88": "1A4120300001D71000000851",
+  "HTTPS://1A4.COM/5LO1I9DSOLPRC7K6K16O": "1A4120300001D71000001049",
   "HTTPS://1A4.COM/5LO1I9DSOLT822C15WSW": "1A4120300001D85000000426",
   "HTTPS://1A4.COM/5LO1I9DSONIW1HB726MM": "1A4120300001EE9000000051",
   "HTTPS://1A4.COM/5LO1I9DSONIW1HB739QF": "1A4120300001EE9000000117",
@@ -2486,6 +2488,10 @@
    "found": false,
    "checked": "2026-12-20"
   },
+  "1A4120300000149000031233": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000149000031234": {
    "found": false,
    "checked": "2026-12-21"
@@ -2955,6 +2961,10 @@
    "found": false,
    "checked": "2026-09-29"
   },
+  "1A412030000019E000141215": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A412030000019E000141314": {
    "found": false,
    "checked": "2026-10-31"
@@ -3294,6 +3304,10 @@
   "1A412030000019E000246967": {
    "found": false,
    "checked": "2026-12-14"
+  },
+  "1A412030000019E000246968": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A412030000019E000246969": {
    "found": false,
@@ -6342,6 +6356,10 @@
    "found": false,
    "checked": "2026-09-29"
   },
+  "1A4120300000216000130915": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000216000132429": {
    "found": false,
    "checked": "2026-11-05"
@@ -6830,6 +6848,10 @@
    "found": false,
    "checked": "2026-11-15"
   },
+  "1A4120300000216000148169": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000216000148259": {
    "found": false,
    "checked": "2026-12-25"
@@ -7206,6 +7228,10 @@
    "found": false,
    "checked": "2026-12-03"
   },
+  "1A4120300000216000162424": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000216000163461": {
    "found": false,
    "checked": "2026-11-01"
@@ -7388,7 +7414,7 @@
   },
   "1A4120300000216000166208": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000216000166209": {
    "found": false,
@@ -7396,7 +7422,7 @@
   },
   "1A4120300000216000166210": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000216000166211": {
    "found": false,
@@ -7829,6 +7855,10 @@
   "1A4120300000216000183029": {
    "found": false,
    "checked": "2026-12-13"
+  },
+  "1A4120300000216000183033": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000216000183147": {
    "found": false,
@@ -9409,6 +9439,10 @@
    "found": false,
    "checked": "2026-12-03"
   },
+  "1A412030000022C000010008": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A412030000022C000010018": {
    "found": false,
    "checked": "2026-12-07"
@@ -9416,6 +9450,10 @@
   "1A412030000022C000010030": {
    "found": false,
    "checked": "2026-12-03"
+  },
+  "1A412030000022C000010047": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A412030000022C000010985": {
    "found": false,
@@ -12152,9 +12190,21 @@
    "found": false,
    "checked": "2026-11-28"
   },
+  "1A412030000025F000000212": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A412030000025F000000227": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000260000000985": {
    "found": false,
    "checked": "2026-11-28"
+  },
+  "1A4120300000260000000986": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000263000003157": {
    "found": true,
@@ -12578,6 +12628,10 @@
   "1A4120300000268000041029": {
    "found": false,
    "checked": "2026-09-29"
+  },
+  "1A4120300000268000042653": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000268000042654": {
    "found": false,
@@ -13587,6 +13641,10 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300000268000095395": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000268000095396": {
    "found": false,
    "checked": "2026-12-21"
@@ -13670,6 +13728,10 @@
   "1A4120300000268000099581": {
    "found": false,
    "checked": "2026-12-26"
+  },
+  "1A4120300000268000099756": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000268000099757": {
    "found": false,
@@ -18284,6 +18346,10 @@
    "found": false,
    "checked": "2026-12-21"
   },
+  "1A4120300000283000068889": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000068898": {
    "found": false,
    "checked": "2026-11-17"
@@ -18463,6 +18529,10 @@
   "1A4120300000283000070715": {
    "found": false,
    "checked": "2026-12-20"
+  },
+  "1A4120300000283000070794": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000283000070800": {
    "found": false,
@@ -18672,6 +18742,10 @@
    "found": false,
    "checked": "2026-12-20"
   },
+  "1A4120300000283000071981": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000072059": {
    "found": false,
    "checked": "2026-12-20"
@@ -18696,6 +18770,10 @@
    "found": false,
    "checked": "2026-12-11"
   },
+  "1A4120300000283000072213": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000072232": {
    "found": false,
    "checked": "2026-12-20"
@@ -18708,13 +18786,53 @@
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300000283000072456": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072670": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072672": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072710": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072767": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000072785": {
    "found": false,
    "checked": "2026-12-16"
   },
+  "1A4120300000283000072915": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072936": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000072999": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000073010": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000073031": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A4120300000283000073033": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000283000073069": {
    "found": false,
@@ -18728,13 +18846,37 @@
    "found": false,
    "checked": "2026-12-26"
   },
+  "1A4120300000283000073160": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000073170": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000073173": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000073250": {
    "found": false,
    "checked": "2026-12-22"
   },
+  "1A4120300000283000073304": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000073345": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000073389": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A4120300000283000073484": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000283000073493": {
    "found": false,
@@ -18752,6 +18894,10 @@
    "found": false,
    "checked": "2026-12-27"
   },
+  "1A4120300000283000073623": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000073625": {
    "found": false,
    "checked": "2026-12-22"
@@ -18768,9 +18914,17 @@
    "found": false,
    "checked": "2026-12-26"
   },
+  "1A4120300000283000074196": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000283000074528": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A4120300000283000074582": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000283000074696": {
    "found": false,
@@ -18779,6 +18933,14 @@
   "1A4120300000283000074866": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A4120300000283000074943": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000283000075108": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000284000000027": {
    "found": false,
@@ -19130,6 +19292,10 @@
   "1A41203000002C1000035492": {
    "found": false,
    "checked": "2026-09-29"
+  },
+  "1A41203000002C1000037716": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A41203000002C1000039630": {
    "found": false,
@@ -25542,6 +25708,10 @@
    "found": false,
    "checked": "2026-12-20"
   },
+  "1A4120300000451000014145": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000451000014146": {
    "found": false,
    "checked": "2026-12-14"
@@ -26557,7 +26727,7 @@
   },
   "1A4120300000454000002802": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000454000002803": {
    "found": false,
@@ -26565,7 +26735,7 @@
   },
   "1A4120300000454000002804": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000454000002834": {
    "found": false,
@@ -27409,6 +27579,22 @@
   "1A41203000004B3000029105": {
    "found": false,
    "checked": "2026-12-16"
+  },
+  "1A41203000004B3000029335": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A41203000004B3000029336": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A41203000004B3000029337": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A41203000004B3000029338": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A41203000004B3000029372": {
    "found": false,
@@ -31519,6 +31705,10 @@
   "1A41203000004EB000041216": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A41203000004EB000041220": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A41203000004EB000041221": {
    "found": false,
@@ -36675,7 +36865,7 @@
   },
   "1A4120300000641000231688": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000641000231814": {
    "found": false,
@@ -37473,6 +37663,18 @@
    "found": false,
    "checked": "2026-11-21"
   },
+  "1A4120300000641000316496": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000641000316497": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000641000316498": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000641000319327": {
    "found": false,
    "checked": "2026-12-03"
@@ -38107,11 +38309,11 @@
   },
   "1A4120300000641000369358": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000641000369359": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000641000369360": {
    "found": false,
@@ -38119,7 +38321,7 @@
   },
   "1A4120300000641000369361": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000641000369362": {
    "found": false,
@@ -38485,6 +38687,10 @@
    "found": false,
    "checked": "2026-12-25"
   },
+  "1A4120300000641000423793": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000641000424856": {
    "found": false,
    "checked": "2026-11-24"
@@ -38620,6 +38826,10 @@
   "1A4120300000641000443613": {
    "found": false,
    "checked": "2026-12-25"
+  },
+  "1A4120300000641000445561": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000641000453876": {
    "found": false,
@@ -42916,6 +43126,10 @@
    "found": false,
    "checked": "2026-12-23"
   },
+  "1A4120300000BBF000074079": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000BBF000074327": {
    "found": false,
    "checked": "2026-12-23"
@@ -42927,6 +43141,18 @@
   "1A4120300000BBF000076946": {
    "found": false,
    "checked": "2026-12-23"
+  },
+  "1A4120300000BBF000076957": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000BBF000077576": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000BBF000077649": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000BD8000000546": {
    "found": true,
@@ -45377,11 +45603,11 @@
   },
   "1A4120300000C1E000122157": {
    "found": false,
-   "checked": "2026-10-04"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000122159": {
    "found": false,
-   "checked": "2026-10-04"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000122161": {
    "found": false,
@@ -45801,7 +46027,7 @@
   },
   "1A4120300000C1E000128452": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000128453": {
    "found": false,
@@ -45809,11 +46035,11 @@
   },
   "1A4120300000C1E000128454": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000128455": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000128538": {
    "found": false,
@@ -46157,7 +46383,7 @@
   },
   "1A4120300000C1E000134159": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000135217": {
    "found": false,
@@ -47935,6 +48161,14 @@
    "found": false,
    "checked": "2026-11-17"
   },
+  "1A4120300000C1E000169696": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1E000169702": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1E000169734": {
    "found": false,
    "checked": "2026-11-16"
@@ -48487,17 +48721,49 @@
    "found": false,
    "checked": "2026-12-23"
   },
+  "1A4120300000C1E000181492": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1E000181494": {
    "found": false,
    "checked": "2026-12-27"
+  },
+  "1A4120300000C1E000181496": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1E000181498": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1E000181500": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000181502": {
    "found": false,
    "checked": "2026-12-27"
   },
+  "1A4120300000C1E000181504": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1E000181506": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1E000181508": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1E000181510": {
    "found": false,
    "checked": "2026-12-27"
+  },
+  "1A4120300000C1E000181511": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000182248": {
    "found": false,
@@ -48738,6 +49004,10 @@
   "1A4120300000C1E000186882": {
    "found": false,
    "checked": "2026-12-07"
+  },
+  "1A4120300000C1E000187760": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1E000187918": {
    "found": false,
@@ -50345,6 +50615,36 @@
    "found": false,
    "checked": "2026-11-24"
   },
+  "1A4120300000C1F000033004": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Classic Cuts - Large Bud - 3.5g - Indoor Super Silver Haze",
+   "strain": "Super Silver Haze",
+   "packaged": "2026-10-02",
+   "tested": "2026-10-08",
+   "harvested": "2026-09-14",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036012",
+   "thc": 24.9887,
+   "cbd": 0.0719,
+   "terpenesTotal": null,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.3,
+    "FENCHOL": 0.01,
+    "HUMULENE": 0.1,
+    "LIMONENE": 0.19,
+    "LINALOOL": 0.04,
+    "MYRCENE": 0.81,
+    "PINENE_ALPHA": 0.01,
+    "PINENE_BETA": 0.04,
+    "TERPINEOL": 0.01,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 194133,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000033015": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -51710,6 +52010,37 @@
    "coaFile": true,
    "checked": "2026-10-29"
   },
+  "1A4120300000C1F000033212": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor GMO",
+   "strain": "GMO",
+   "packaged": "2026-10-06",
+   "tested": "2026-10-12",
+   "harvested": "2026-09-21",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036061",
+   "thc": 32.996,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.06,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.49,
+    "FENCHOL": 0.04,
+    "HUMULENE": 0.21,
+    "LIMONENE": 0.66,
+    "LINALOOL": 0.06,
+    "MYRCENE": 0.73,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.09,
+    "TERPINEOL": 0.04
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 197047,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000033213": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -51907,6 +52238,60 @@
    "labDoc": null,
    "coaFile": true,
    "checked": "2026-12-12"
+  },
+  "1A4120300000C1F000033233": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Craft Cartel - Large Bud - 3.5g - Indoor Kush Bubba",
+   "strain": "Kush Bubba",
+   "packaged": "2026-11-03",
+   "tested": "2026-11-08",
+   "harvested": "2026-10-12",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036371",
+   "thc": 33.0136,
+   "cbd": 0.0,
+   "terpenesTotal": 1.529,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.187,
+    "FARNESENE": 0.056,
+    "FENCHOL": 0.049,
+    "HUMULENE": 0.053,
+    "LIMONENE": 0.383,
+    "LINALOOL": 0.345,
+    "MYRCENE": 0.272,
+    "PINENE_BETA": 0.064,
+    "TERPINEOL": 0.054
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 221806,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000033236": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Bouket - Small Bud - 7g - Indoor Cherry Paloma",
+   "strain": "Cherry Paloma",
+   "packaged": "2026-11-02",
+   "tested": "2026-11-08",
+   "harvested": "2026-10-12",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036367",
+   "thc": 27.1364,
+   "cbd": 0.0,
+   "terpenesTotal": 0.893,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.171,
+    "HUMULENE": 0.05,
+    "LIMONENE": 0.261,
+    "LINALOOL": 0.203,
+    "PINENE_BETA": 0.04
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 221805,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000034002": {
    "found": true,
@@ -52232,6 +52617,37 @@
    "coaFile": true,
    "checked": "2026-11-30"
   },
+  "1A4120300000C1F000034898": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor King Louis OG",
+   "strain": "King Louis OG",
+   "packaged": "2026-10-07",
+   "tested": "2026-10-03",
+   "harvested": "2026-09-09",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036082",
+   "thc": 28.1694,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.02,
+    "CARYOPHYLLENE": 0.31,
+    "FENCHOL": 0.03,
+    "GUAIOL": 0.07,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.58,
+    "LINALOOL": 0.16,
+    "MYRCENE": 0.69,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.08,
+    "TERPINEOL": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 199765,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000034923": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -52350,6 +52766,39 @@
    "labDoc": 227584,
    "coaFile": true,
    "checked": "2026-12-12"
+  },
+  "1A4120300000C1F000035067": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "REDO - Large Bud - 3.5g - Indoor Cheese Cake",
+   "strain": "Cheese Cake",
+   "packaged": "2026-11-20",
+   "tested": "2026-11-20",
+   "harvested": "2026-10-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033322",
+   "thc": 31.6422,
+   "cbd": 0.0,
+   "terpenesTotal": 1.82,
+   "terpenes": {
+    "BISABOLOL": 0.04,
+    "CARYOPHYLLENE": 0.38,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.13,
+    "LIMONENE": 0.4,
+    "LINALOOL": 0.23,
+    "MYRCENE": 0.42,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.03,
+    "PINENE_BETA": 0.06,
+    "TERPINEOL": 0.04,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 234427,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000035074": {
    "found": true,
@@ -52518,6 +52967,32 @@
    "coaFile": true,
    "checked": "2026-12-15"
   },
+  "1A4120300000C1F000035114": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 28g - Indoor Sour Riot",
+   "strain": "Sour Riot",
+   "packaged": "2026-12-02",
+   "tested": "2026-12-02",
+   "harvested": "2026-10-15",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033386",
+   "thc": 27.3951,
+   "cbd": 0.0,
+   "terpenesTotal": 1.55,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.104,
+    "HUMULENE": 0.04,
+    "LINALOOL": 0.051,
+    "MYRCENE": 0.952,
+    "OCIMENE": 0.26,
+    "PINENE_ALPHA": 0.048
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 241640,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000035116": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -52574,6 +53049,37 @@
    "labDoc": 241642,
    "coaFile": true,
    "checked": "2026-12-12"
+  },
+  "1A4120300000C1F000035134": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 14g - Indoor Fuel Injection",
+   "strain": "Fuel Injection",
+   "packaged": "2026-12-07",
+   "tested": "2026-12-07",
+   "harvested": "2026-10-08",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033402",
+   "thc": 27.6993,
+   "cbd": 0.0799,
+   "terpenesTotal": 1.507,
+   "terpenes": {
+    "BISABOLOL": 0.044,
+    "CARYOPHYLLENE": 0.222,
+    "FENCHOL": 0.05,
+    "GUAIOL": 0.064,
+    "HUMULENE": 0.086,
+    "LIMONENE": 0.427,
+    "MYRCENE": 0.267,
+    "OCIMENE": 0.057,
+    "PINENE_ALPHA": 0.085,
+    "PINENE_BETA": 0.093,
+    "TERPINEOL": 0.048
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 246703,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000036244": {
    "found": true,
@@ -52809,6 +53315,36 @@
    "coaFile": true,
    "checked": "2026-12-02"
   },
+  "1A4120300000C1F000036518": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Mule Fuel",
+   "strain": "Mule Fuel",
+   "packaged": "2026-11-24",
+   "tested": "2026-11-23",
+   "harvested": "2026-10-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033340",
+   "thc": 30.2124,
+   "cbd": 0.072,
+   "terpenesTotal": 1.95,
+   "terpenes": {
+    "BISABOLOL": 0.03,
+    "CARYOPHYLLENE": 0.12,
+    "FENCHOL": 0.02,
+    "HUMULENE": 0.04,
+    "LIMONENE": 0.19,
+    "MYRCENE": 1.16,
+    "PINENE_ALPHA": 0.24,
+    "PINENE_BETA": 0.12,
+    "TERPINEOL": 0.02,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 235186,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000036528": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -52878,6 +53414,40 @@
    "coaFile": true,
    "checked": "2026-12-12"
   },
+  "1A4120300000C1F000036532": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Bouket - Small Bud - 7g - Indoor Banana Kush",
+   "strain": "Banana Kush",
+   "packaged": "2026-11-24",
+   "tested": "2026-11-23",
+   "harvested": "2026-11-02",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033336",
+   "thc": 27.9047,
+   "cbd": 0.0613,
+   "terpenesTotal": 1.58,
+   "terpenes": {
+    "BISABOLOL": 0.02,
+    "CARYOPHYLLENE": 0.21,
+    "FENCHOL": 0.01,
+    "HUMULENE": 0.06,
+    "LIMONENE": 0.15,
+    "LINALOOL": 0.02,
+    "MYRCENE": 0.17,
+    "OCIMENE": 0.17,
+    "PHELLANDRENE": 0.02,
+    "PINENE_ALPHA": 0.06,
+    "PINENE_BETA": 0.09,
+    "TERPINENE": 0.02,
+    "TERPINEOL": 0.03,
+    "TERPINOLENE": 0.52
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 235190,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000036545": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -52907,6 +53477,63 @@
    "labDoc": null,
    "coaFile": true,
    "checked": "2026-12-12"
+  },
+  "1A4120300000C1F000036557": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 14g - Indoor Milk bone",
+   "strain": "Milk bone",
+   "packaged": "2026-12-03",
+   "tested": "2026-12-02",
+   "harvested": "2026-10-08",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036560",
+   "thc": 32.5986,
+   "cbd": 0.0,
+   "terpenesTotal": 2.044,
+   "terpenes": {
+    "BISABOLOL": 0.075,
+    "CARYOPHYLLENE": 0.54,
+    "FENCHOL": 0.051,
+    "HUMULENE": 0.226,
+    "LIMONENE": 0.481,
+    "LINALOOL": 0.106,
+    "MYRCENE": 0.34,
+    "PINENE_BETA": 0.074,
+    "TERPINEOL": 0.047
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 243458,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036562": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Kush Cake",
+   "strain": "Kush Cake",
+   "packaged": "2026-12-03",
+   "tested": "2026-12-11",
+   "harvested": "2026-10-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036563",
+   "thc": 31.7972,
+   "cbd": 0.0,
+   "terpenesTotal": 1.47,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.4,
+    "FARNESENE": 0.06,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.32,
+    "LINALOOL": 0.18,
+    "MYRCENE": 0.17,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.06
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248410,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000036592": {
    "found": true,
@@ -52941,6 +53568,325 @@
    "labDoc": 245759,
    "coaFile": true,
    "checked": "2026-12-17"
+  },
+  "1A4120300000C1F000036602": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Grapefruit Romulan",
+   "strain": "Grapefruit Romulan",
+   "packaged": "2026-12-07",
+   "tested": "2026-12-05",
+   "harvested": "2026-10-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033426",
+   "thc": 29.9504,
+   "cbd": 0.0833,
+   "terpenesTotal": 1.285,
+   "terpenes": {
+    "BISABOLOL": 0.005,
+    "CARYOPHYLLENE": 0.192,
+    "FARNESENE": 0.063,
+    "HUMULENE": 0.074,
+    "LIMONENE": 0.044,
+    "LINALOOL": 0.038,
+    "MYRCENE": 0.837,
+    "PINENE_ALPHA": 0.004,
+    "PINENE_BETA": 0.015,
+    "VALENCENE": 0.005
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 246234,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036627": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Gold Cuts - Large Bud - 3.5g - Indoor Paradise Pomelo",
+   "strain": "Paradise Pomelo",
+   "packaged": "2026-12-09",
+   "tested": "2026-12-03",
+   "harvested": "2026-10-26",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036628",
+   "thc": 28.4706,
+   "cbd": 0.0822,
+   "terpenesTotal": 1.058,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.168,
+    "FARNESENE": 0.056,
+    "HUMULENE": 0.065,
+    "LIMONENE": 0.049,
+    "MYRCENE": 0.637
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 247582,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036639": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Brunch Club",
+   "strain": "Brunch Club",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-10",
+   "harvested": "2026-11-02",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033434",
+   "thc": 24.0538,
+   "cbd": 0.0,
+   "terpenesTotal": 1.48,
+   "terpenes": {
+    "BISABOLOL": 0.07,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.36,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.06,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.35,
+    "LINALOOL": 0.16,
+    "MYRCENE": 0.07,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.1,
+    "PINENE_BETA": 0.09,
+    "TERPINEOL": 0.05,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248340,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036649": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Bouket - Small Bud - 7g - Indoor Hot Sauce",
+   "strain": "Hot Sauce",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-10",
+   "harvested": "2026-11-02",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000036672",
+   "thc": 28.6407,
+   "cbd": 0.0,
+   "terpenesTotal": 1.59,
+   "terpenes": {
+    "BISABOLOL": 0.04,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.27,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.08,
+    "LIMONENE": 0.46,
+    "LINALOOL": 0.37,
+    "MYRCENE": 0.16,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.03,
+    "PINENE_BETA": 0.06,
+    "TERPINEOL": 0.03,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248830,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036658": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 28g - Indoor Shark Attack",
+   "strain": "Shark Attack",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-11",
+   "harvested": "2026-11-10",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033456",
+   "thc": 27.3203,
+   "cbd": 0.0,
+   "terpenesTotal": 1.34,
+   "terpenes": {
+    "BISABOLOL": 0.09,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.2,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.04,
+    "LIMONENE": 0.37,
+    "LINALOOL": 0.16,
+    "MYRCENE": 0.11,
+    "OCIMENE": 0.02,
+    "PINENE_ALPHA": 0.18,
+    "PINENE_BETA": 0.12,
+    "TERPINEOL": 0.03
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248099,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036662": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 28g - Indoor Sunset Kush",
+   "strain": "Sunset Kush",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-11",
+   "harvested": "2026-11-17",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033464",
+   "thc": 27.7149,
+   "cbd": 0.0,
+   "terpenesTotal": 1.68,
+   "terpenes": {
+    "BISABOLOL": 0.02,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.38,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FARNESENE": 0.04,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.44,
+    "LINALOOL": 0.24,
+    "MYRCENE": 0.25,
+    "PINENE_ALPHA": 0.03,
+    "PINENE_BETA": 0.06,
+    "TERPINEOL": 0.03,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248271,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036664": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 14g - Indoor Delta Kush",
+   "strain": "Delta Kush",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-11",
+   "harvested": "2026-11-10",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033477",
+   "thc": 27.5297,
+   "cbd": 0.0,
+   "terpenesTotal": 1.88,
+   "terpenes": {
+    "BISABOLOL": 0.04,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.36,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FENCHOL": 0.04,
+    "HUMULENE": 0.11,
+    "LIMONENE": 0.41,
+    "LINALOOL": 0.22,
+    "MYRCENE": 0.52,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.07,
+    "TERPINEOL": 0.04,
+    "VALENCENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248374,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036680": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Bouket - Small Bud - 7g - Indoor High Torque",
+   "strain": "High Torque",
+   "packaged": "2026-12-14",
+   "tested": "2026-12-11",
+   "harvested": "2026-11-17",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033480",
+   "thc": 28.3582,
+   "cbd": 0.0,
+   "terpenesTotal": 2.01,
+   "terpenes": {
+    "BISABOLOL": 0.05,
+    "CARYOPHYLLENE": 0.14,
+    "HUMULENE": 0.04,
+    "LIMONENE": 0.15,
+    "MYRCENE": 1.18,
+    "PINENE_ALPHA": 0.31,
+    "PINENE_BETA": 0.12,
+    "VALENCENE": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248458,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036699": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Kings & Queens - Large Bud - 28g - Indoor Snake Bite",
+   "strain": "Snake Bite",
+   "packaged": "2026-12-15",
+   "tested": "2026-12-14",
+   "harvested": "2026-11-17",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033473",
+   "thc": 31.5052,
+   "cbd": 0.0738,
+   "terpenesTotal": 1.98,
+   "terpenes": {
+    "BISABOLOL": 0.01,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.55,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FARNESENE": 0.07,
+    "FENCHOL": 0.03,
+    "HUMULENE": 0.18,
+    "LIMONENE": 0.44,
+    "LINALOOL": 0.25,
+    "MYRCENE": 0.28,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.07,
+    "TERPINEOL": 0.03,
+    "TERPINOLENE": 0.01
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 248864,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
+  "1A4120300000C1F000036707": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Bouket - Small Bud - 7g - Indoor Thai Orchid",
+   "strain": "Thai Orchid",
+   "packaged": "2026-12-15",
+   "tested": "2026-12-14",
+   "harvested": "2026-11-17",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000033488",
+   "thc": 30.2197,
+   "cbd": 0.0984,
+   "terpenesTotal": 1.66,
+   "terpenes": {
+    "BISABOLOL": 0.01,
+    "CARYOPHYLLENE": 0.4,
+    "CARYOPHYLLENE_OXIDE": 0.01,
+    "FARNESENE": 0.06,
+    "FENCHOL": 0.01,
+    "HUMULENE": 0.13,
+    "LIMONENE": 0.16,
+    "LINALOOL": 0.04,
+    "MYRCENE": 0.76,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.01,
+    "PINENE_BETA": 0.03,
+    "TERPINEOL": 0.01,
+    "VALENCENE": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 249007,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000038076": {
    "found": false,
@@ -53846,6 +54792,37 @@
    "coaFile": true,
    "checked": "2026-12-02"
   },
+  "1A4120300000C1F000044412": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Banana Sherbet",
+   "strain": "Banana Sherbert",
+   "packaged": "2026-09-28",
+   "tested": "2026-10-03",
+   "harvested": "2026-09-09",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000020949",
+   "thc": 26.2557,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.01,
+    "CARYOPHYLLENE": 0.26,
+    "FENCHOL": 0.04,
+    "GUAIOL": 0.08,
+    "HUMULENE": 0.08,
+    "LIMONENE": 0.52,
+    "LINALOOL": 0.32,
+    "MYRCENE": 0.21,
+    "PINENE_ALPHA": 0.03,
+    "PINENE_BETA": 0.07,
+    "TERPINEOL": 0.04
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 188386,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300000C1F000044413": {
    "found": true,
    "facility": "Vireo Health of New York, LLC",
@@ -54732,6 +55709,32 @@
    "labLicense": "OCM-CPL-24-00006-L1",
    "labDoc": 167592,
    "coaFile": true
+  },
+  "1A4120300000C1F000044597": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Wedding Cake",
+   "strain": "Wedding Cake",
+   "packaged": "2026-09-09",
+   "tested": "2026-09-14",
+   "harvested": "2026-08-17",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000020663",
+   "thc": 27.5554,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.041,
+    "CARYOPHYLLENE": 0.423,
+    "HUMULENE": 0.12,
+    "LIMONENE": 0.255,
+    "LINALOOL": 0.181,
+    "MYRCENE": 0.28
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 167596,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000044598": {
    "found": true,
@@ -56429,6 +57432,42 @@
    "labLicense": "OCM-CPL-24-00006-L1",
    "labDoc": 147790,
    "coaFile": true
+  },
+  "1A4120300000C1F000044886": {
+   "found": true,
+   "facility": "Vireo Health of New York, LLC",
+   "product": "Claybourne Premium - Small Bud - 14g - Indoor Kush Cake",
+   "strain": "Kush Cake",
+   "packaged": "2026-07-31",
+   "tested": "2026-07-30",
+   "harvested": "2026-06-02",
+   "lab": "Kaycha Labs NY",
+   "batchTag": "1A4120300000C1F000034657",
+   "thc": 34.3107,
+   "cbd": 0.0,
+   "terpenesTotal": null,
+   "terpenes": {
+    "BISABOLOL": 0.01,
+    "CAMPHENE": 0.01,
+    "CARYOPHYLLENE": 0.48,
+    "CARYOPHYLLENE_OXIDE": 0.02,
+    "FARNESENE": 0.06,
+    "FENCHOL": 0.04,
+    "HUMULENE": 0.15,
+    "LIMONENE": 0.41,
+    "LINALOOL": 0.22,
+    "MYRCENE": 0.22,
+    "OCIMENE": 0.01,
+    "PINENE_ALPHA": 0.04,
+    "PINENE_BETA": 0.07,
+    "TERPINEOL": 0.04,
+    "TERPINOLENE": 0.01,
+    "VALENCENE": 0.02
+   },
+   "labLicense": "OCM-CPL-24-00006-L1",
+   "labDoc": 144372,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300000C1F000044897": {
    "found": true,
@@ -58954,6 +59993,10 @@
    "found": false,
    "checked": "2026-12-02"
   },
+  "1A4120300000D7F000025035": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300000D7F000025042": {
    "found": false,
    "checked": "2026-11-08"
@@ -59692,7 +60735,7 @@
   },
   "1A4120300000D7F000052661": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300000D7F000052751": {
    "found": false,
@@ -60841,23 +61884,23 @@
   },
   "1A412030000100F000003614": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A412030000100F000003615": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A412030000100F000003616": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A412030000100F000003617": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A412030000100F000003618": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A412030000100F000003817": {
    "found": false,
@@ -63227,6 +64270,10 @@
   "1A41203000012CA000027177": {
    "found": false,
    "checked": "2026-11-22"
+  },
+  "1A41203000012CA000028124": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A41203000012CA000029211": {
    "found": false,
@@ -72679,7 +73726,7 @@
   },
   "1A41203000018B1000092330": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A41203000018B1000092419": {
    "found": false,
@@ -76813,6 +77860,14 @@
   "1A412030000191B000016117": {
    "found": false,
    "checked": "2026-11-19"
+  },
+  "1A412030000191B000016602": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A412030000191B000016603": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A412030000191B000016733": {
    "found": false,
@@ -81785,7 +82840,7 @@
   },
   "1A4120300001AA1000105514": {
    "found": false,
-   "checked": "2026-10-04"
+   "checked": "2026-12-28"
   },
   "1A4120300001AA1000105515": {
    "found": false,
@@ -81793,7 +82848,7 @@
   },
   "1A4120300001AA1000105516": {
    "found": false,
-   "checked": "2026-10-04"
+   "checked": "2026-12-28"
   },
   "1A4120300001AA1000105517": {
    "found": false,
@@ -82183,6 +83238,10 @@
    "labDoc": 70003,
    "coaFile": true,
    "checked": "2026-11-25"
+  },
+  "1A4120300001AA1000110560": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300001AA1000110561": {
    "found": false,
@@ -83176,6 +84235,25 @@
    "labLicense": null,
    "labDoc": null,
    "coaFile": false
+  },
+  "1A4120300001AFD000002197": {
+   "found": true,
+   "facility": "Excelsior Legacy LLC",
+   "product": "Synergy Cherries - 5g(1)",
+   "strain": "Cherries",
+   "packaged": "2026-03-25",
+   "tested": null,
+   "harvested": null,
+   "lab": null,
+   "batchTag": null,
+   "thc": null,
+   "cbd": null,
+   "terpenesTotal": null,
+   "terpenes": {},
+   "labLicense": null,
+   "labDoc": null,
+   "coaFile": false,
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000002256": {
    "found": true,
@@ -85001,7 +86079,7 @@
   },
   "1A4120300001AFD000008098": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000008099": {
    "found": false,
@@ -85017,15 +86095,15 @@
   },
   "1A4120300001AFD000008204": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000008205": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000008206": {
    "found": false,
-   "checked": "2026-10-03"
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000008227": {
    "found": false,
@@ -85358,6 +86436,10 @@
   "1A4120300001AFD000010400": {
    "found": false,
    "checked": "2026-11-24"
+  },
+  "1A4120300001AFD000010428": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A4120300001AFD000010906": {
    "found": false,
@@ -87141,6 +88223,41 @@
    "coaFile": false,
    "checked": "2026-12-12"
   },
+  "1A4120300001D71000000084": {
+   "found": true,
+   "facility": "pioneer plant tech",
+   "product": "2 Gram Purple P Dropper",
+   "strain": "Blueberry Muffin",
+   "packaged": "2026-03-03",
+   "tested": "2026-02-04",
+   "harvested": null,
+   "lab": "Analytical Testing Center of Central New York",
+   "batchTag": "1A4120300001D71000000049",
+   "thc": 23.3,
+   "cbd": 0.051,
+   "terpenesTotal": 2.437,
+   "terpenes": {
+    "BISABOLOL": 0.0679,
+    "CAMPHENE": 0.0101,
+    "CARYOPHYLLENE": 0.3673,
+    "CARYOPHYLLENE_OXIDE": 0.0152,
+    "FARNESENE": 0.0435,
+    "FENCHOL": 0.0286,
+    "GUAIOL": 0.0675,
+    "HUMULENE": 0.2772,
+    "LIMONENE": 0.3898,
+    "LINALOOL": 0.0974,
+    "MYRCENE": 0.819,
+    "PINENE_ALPHA": 0.0296,
+    "PINENE_BETA": 0.0645,
+    "TERPINEOL": 0.0319,
+    "VALENCENE": 0.1275
+   },
+   "labLicense": "OCM-CPL-24-00008-L1",
+   "labDoc": null,
+   "coaFile": false,
+   "checked": "2026-12-28"
+  },
   "1A4120300001D71000000089": {
    "found": true,
    "facility": "pioneer plant tech",
@@ -87752,6 +88869,33 @@
    "labDoc": 154891,
    "coaFile": true,
    "checked": "2026-12-25"
+  },
+  "1A4120300001D71000001049": {
+   "found": true,
+   "facility": "pioneer plant tech",
+   "product": "Sour Cindy 2G",
+   "strain": "Guava",
+   "packaged": "2026-12-26",
+   "tested": "2026-08-21",
+   "harvested": null,
+   "lab": "Green Analytics NY, LLC",
+   "batchTag": "1A4120300001D71000000293",
+   "thc": 20.291,
+   "cbd": 0.0,
+   "terpenesTotal": 2.03,
+   "terpenes": {
+    "BISABOLOL": 0.08,
+    "CARYOPHYLLENE": 0.75,
+    "GUAIOL": 0.12,
+    "HUMULENE": 0.23,
+    "LIMONENE": 0.29,
+    "LINALOOL": 0.08,
+    "MYRCENE": 0.49
+   },
+   "labLicense": "OCM-CPL-24-00013-L1",
+   "labDoc": 154892,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300001D72000001564": {
    "found": false,
@@ -88829,7 +89973,7 @@
   },
   "1A4120300001DCF000009767": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300001DCF000009768": {
    "found": false,
@@ -88837,11 +89981,11 @@
   },
   "1A4120300001DCF000009769": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300001DCF000009770": {
    "found": false,
-   "checked": "2026-10-02"
+   "checked": "2026-12-28"
   },
   "1A4120300001DCF000009895": {
    "found": false,
@@ -89282,6 +90426,40 @@
    "coaFile": true,
    "checked": "2026-12-12"
   },
+  "1A4120300001E1D000004100": {
+   "found": true,
+   "facility": "Jenny's Baked at Home Company, LLC",
+   "product": "Jenny's Jars-3.5g Bohemian Gold",
+   "strain": "Bohemian Gold",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-10",
+   "harvested": "2026-10-30",
+   "lab": "Certified Testing and Data NY, LLC",
+   "batchTag": "1A4120300001E1B000000340",
+   "thc": 23.4,
+   "cbd": 0.0,
+   "terpenesTotal": 1.8953,
+   "terpenes": {
+    "BISABOLOL": 0.0752,
+    "CARYOPHYLLENE": 0.5339,
+    "FARNESENE": 0.0687,
+    "FENCHOL": 0.0364,
+    "GUAIOL": 0.0283,
+    "HUMULENE": 0.2166,
+    "LIMONENE": 0.3044,
+    "LINALOOL": 0.0457,
+    "MYRCENE": 0.1922,
+    "OCIMENE": 0.0322,
+    "PINENE_ALPHA": 0.1846,
+    "PINENE_BETA": 0.119,
+    "TERPINEOL": 0.0309,
+    "TERPINOLENE": 0.0272
+   },
+   "labLicense": "OCM-CPL-24-00009-L1",
+   "labDoc": 248229,
+   "coaFile": true,
+   "checked": "2026-12-28"
+  },
   "1A4120300001E1D000004236": {
    "found": true,
    "facility": "Jenny's Baked at Home Company, LLC",
@@ -89347,6 +90525,38 @@
    "labDoc": 248304,
    "coaFile": true,
    "checked": "2026-12-12"
+  },
+  "1A4120300001E1D000004302": {
+   "found": true,
+   "facility": "Jenny's Baked at Home Company, LLC",
+   "product": "Jenny's Jars-3.5g Maui Wowie",
+   "strain": "Maui Wowie",
+   "packaged": "2026-12-11",
+   "tested": "2026-12-10",
+   "harvested": "2026-10-15",
+   "lab": "Certified Testing and Data NY, LLC",
+   "batchTag": "1A4120300001E1B000000342",
+   "thc": 19.2,
+   "cbd": 0.0,
+   "terpenesTotal": 1.6351,
+   "terpenes": {
+    "CARYOPHYLLENE": 0.3105,
+    "FARNESENE": 0.0764,
+    "GUAIOL": 0.0237,
+    "HUMULENE": 0.1009,
+    "LIMONENE": 0.1282,
+    "LINALOOL": 0.0232,
+    "MYRCENE": 0.2193,
+    "OCIMENE": 0.1694,
+    "PINENE_ALPHA": 0.0457,
+    "PINENE_BETA": 0.0617,
+    "TERPINEOL": 0.026,
+    "TERPINOLENE": 0.4501
+   },
+   "labLicense": "OCM-CPL-24-00009-L1",
+   "labDoc": 248304,
+   "coaFile": true,
+   "checked": "2026-12-28"
   },
   "1A4120300001E1D000004312": {
    "found": true,
@@ -96879,6 +98089,18 @@
   "1A41203000023A2000052018": {
    "found": false,
    "checked": "2026-12-24"
+  },
+  "1A41203000023A2000052992": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A41203000023A2000052993": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
+  "1A41203000023A2000052994": {
+   "found": false,
+   "checked": "2026-12-28"
   },
   "1A41203000023A4000000104": {
    "found": false,
@@ -105228,6 +106450,10 @@
    "coaFile": true,
    "checked": "2026-11-09"
   },
+  "1A412030000C1F0000033119": {
+   "found": false,
+   "checked": "2026-12-28"
+  },
   "1A4220300000C1F000005327": {
    "found": false,
    "checked": "2026-12-23"
@@ -105292,7 +106518,6 @@
   "1A4120300000149000030836": "2026-12-17",
   "1A412030000014A000001229": "2026-11-18",
   "1A412030000014E000001265": "2026-11-04",
-  "1A412030000019E000113693": "2026-10-08",
   "1A412030000019E000121422": "2026-10-08",
   "1A412030000019E000141203": "2026-10-08",
   "1A412030000019E000151387": "2026-10-08",
@@ -105364,20 +106589,16 @@
   "1A4120300000216000050212": "2026-10-08",
   "1A4120300000216000050215": "2026-10-08",
   "1A4120300000216000072926": "2026-10-08",
-  "1A4120300000216000075858": "2026-11-08",
   "1A4120300000216000076820": "2026-10-08",
   "1A4120300000216000079568": "2026-10-08",
   "1A4120300000216000092227": "2026-11-24",
   "1A4120300000216000092325": "2026-10-08",
-  "1A4120300000216000092330": "2026-10-08",
-  "1A4120300000216000097871": "2026-11-18",
   "1A4120300000216000101420": "2026-10-08",
   "1A4120300000216000101426": "2026-10-08",
   "1A4120300000216000101569": "2026-11-23",
   "1A4120300000216000106178": "2026-12-09",
   "1A4120300000216000106181": "2026-12-09",
   "1A4120300000216000109242": "2026-12-09",
-  "1A4120300000216000110407": "2026-10-08",
   "1A4120300000216000111238": "2026-10-08",
   "1A4120300000216000111242": "2026-10-08",
   "1A4120300000216000111244": "2026-10-08",
@@ -105622,7 +106843,6 @@
   "1A412030000022C000009875": "2026-11-20",
   "1A412030000022C000009876": "2026-11-22",
   "1A412030000022C000009893": "2026-11-20",
-  "1A412030000022C000009897": "2026-11-24",
   "1A412030000022C000009931": "2026-11-22",
   "1A412030000022C000009932": "2026-11-21",
   "1A412030000022C000009946": "2026-11-24",
@@ -105634,7 +106854,6 @@
   "1A412030000022C000010982": "2026-11-24",
   "1A412030000022C000011034": "2026-12-23",
   "1A412030000022C000011101": "2026-12-11",
-  "1A412030000022C000011134": "2026-12-09",
   "1A412030000022C000011220": "2026-12-11",
   "1A412030000022C000011392": "2026-12-23",
   "1A412030000022C000011401": "2026-12-23",
@@ -105695,7 +106914,6 @@
   "1A4120300000268000063921": "2026-11-18",
   "1A4120300000268000063922": "2026-10-08",
   "1A4120300000268000064721": "2026-10-08",
-  "1A4120300000268000064723": "2026-10-08",
   "1A4120300000268000064724": "2026-10-08",
   "1A4120300000268000066278": "2026-11-12",
   "1A4120300000268000068947": "2026-11-08",
@@ -105717,7 +106935,6 @@
   "1A4120300000268000087125": "2026-11-12",
   "1A4120300000268000094545": "2026-12-08",
   "1A4120300000268000095951": "2026-12-08",
-  "1A4120300000268000095964": "2026-12-08",
   "1A412030000026B000000302": "2026-10-08",
   "1A412030000026B000000348": "2026-10-08",
   "1A412030000026B000000391": "2026-10-08",
@@ -105758,7 +106975,6 @@
   "1A412030000026D000014439": "2026-12-23",
   "1A412030000026D000014457": "2026-12-23",
   "1A412030000026D000022805": "2026-12-23",
-  "1A4120300000283000038488": "2026-11-24",
   "1A4120300000283000041545": "2026-11-23",
   "1A4120300000283000041840": "2026-10-08",
   "1A4120300000283000043860": "2026-10-08",
@@ -105851,19 +107067,6 @@
   "1A4120300000283000071240": "2026-12-17",
   "1A4120300000283000072000": "2026-12-23",
   "1A4120300000283000072402": "2026-12-23",
-  "1A4120300000283000072456": "2026-12-23",
-  "1A4120300000283000072670": "2026-12-23",
-  "1A4120300000283000072672": "2026-12-23",
-  "1A4120300000283000072710": "2026-12-23",
-  "1A4120300000283000072767": "2026-12-23",
-  "1A4120300000283000072936": "2026-12-23",
-  "1A4120300000283000072999": "2026-12-23",
-  "1A4120300000283000073033": "2026-12-23",
-  "1A4120300000283000073113": "2026-12-17",
-  "1A4120300000283000073160": "2026-12-23",
-  "1A4120300000283000073170": "2026-12-23",
-  "1A4120300000283000073304": "2026-12-23",
-  "1A4120300000283000073484": "2026-12-23",
   "1A4120300000283000073639": "2026-12-17",
   "1A4120300000294000000557": "2026-11-25",
   "1A4120300000294000001301": "2026-11-20",
@@ -105894,10 +107097,8 @@
   "1A41203000002C1000073740": "2026-11-19",
   "1A41203000002C1000073753": "2026-11-19",
   "1A41203000002C1000073754": "2026-10-29",
-  "1A41203000002C1000073757": "2026-10-29",
   "1A41203000002C1000075607": "2026-11-08",
   "1A41203000002C1000075608": "2026-11-08",
-  "1A41203000002C1000077061": "2026-11-13",
   "1A41203000002C1000077064": "2026-11-13",
   "1A41203000002C1000077065": "2026-11-13",
   "1A41203000002C1000077535": "2026-11-13",
@@ -106231,7 +107432,6 @@
   "1A4120300000529000064741": "2026-10-08",
   "1A4120300000529000064742": "2026-10-08",
   "1A4120300000529000064743": "2026-10-08",
-  "1A4120300000529000082883": "2026-11-05",
   "1A4120300000529000082891": "2026-11-05",
   "1A4120300000529000083026": "2026-11-08",
   "1A4120300000529000084641": "2026-10-29",
@@ -106274,7 +107474,6 @@
   "1A4120300000641000223877": "2026-10-08",
   "1A4120300000641000223880": "2026-10-08",
   "1A4120300000641000223881": "2026-10-08",
-  "1A4120300000641000223882": "2026-10-08",
   "1A4120300000641000231847": "2026-10-08",
   "1A4120300000641000231848": "2026-10-08",
   "1A4120300000641000240126": "2026-10-08",
@@ -106314,7 +107513,6 @@
   "1A4120300000641000354535": "2026-10-08",
   "1A4120300000641000385459": "2026-10-08",
   "1A4120300000641000399608": "2026-10-08",
-  "1A4120300000641000399612": "2026-10-08",
   "1A4120300000641000399613": "2026-10-08",
   "1A4120300000641000410943": "2026-10-08",
   "1A4120300000641000416073": "2026-10-08",
@@ -106339,7 +107537,6 @@
   "1A412030000070B000050279": "2026-10-08",
   "1A412030000070B000050281": "2026-10-08",
   "1A412030000070B000050283": "2026-10-08",
-  "1A412030000070B000070890": "2026-11-05",
   "1A412030000070B000071280": "2026-11-05",
   "1A412030000070B000075043": "2026-12-08",
   "1A412030000070B000075045": "2026-12-08",
@@ -106415,7 +107612,6 @@
   "1A4120300000C1E000141925": "2026-10-08",
   "1A4120300000C1E000141927": "2026-10-08",
   "1A4120300000C1E000141929": "2026-10-08",
-  "1A4120300000C1E000141931": "2026-10-08",
   "1A4120300000C1E000145996": "2026-12-08",
   "1A4120300000C1E000163090": "2026-12-08",
   "1A4120300000C1E000163091": "2026-12-08",
@@ -106428,7 +107624,6 @@
   "1A4120300000C1E000163113": "2026-12-08",
   "1A4120300000C1E000163115": "2026-12-08",
   "1A4120300000C1E000163116": "2026-12-08",
-  "1A4120300000C1E000163117": "2026-12-08",
   "1A4120300000C1E000163146": "2026-12-08",
   "1A4120300000C1E000163148": "2026-12-08",
   "1A4120300000C1E000163150": "2026-12-08",
@@ -106470,7 +107665,6 @@
   "1A4120300000D7F000013922": "2026-10-08",
   "1A4120300000D7F000018010": "2026-10-08",
   "1A4120300000D7F000022569": "2026-10-08",
-  "1A41203000012CA000028884": "2026-12-08",
   "1A41203000012CA000028886": "2026-12-08",
   "1A41203000012CA000028887": "2026-12-08",
   "1A412030000167F000000459": "2026-12-08",
@@ -106478,7 +107672,6 @@
   "1A412030000167F000000487": "2026-12-08",
   "1A412030000167F000000494": "2026-12-08",
   "1A412030000167F000000508": "2026-12-08",
-  "1A412030000167F000000584": "2026-12-08",
   "1A41203000016B4000007491": "2026-12-08",
   "1A41203000018B1000109951": "2026-12-08",
   "1A41203000018B1000109952": "2026-12-08",

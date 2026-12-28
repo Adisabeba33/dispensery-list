@@ -48535,6 +48535,24 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39896.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/39900.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-05-11",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "fb270a522ac77995d4fa58c83735c28329c9c70784fd4a61783536c1a2c11efa",
+   "docType": "lab-coa",
+   "sampleId": "2605SMNY0498.2046",
+   "batchTag": null,
+   "lotNumber": "7SIF-050726-121",
+   "metrcTag": "1A4120300000B68000000476",
+   "panel": null,
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39900.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/39901.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-02-24",
@@ -49115,6 +49133,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39955.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/39957.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-02-24",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "6f892ed96a244a132cf600d6cbf39d3645ea6a76367aca6d7056b12bab914f90",
+   "docType": "lab-coa",
+   "sampleId": "20260224-RIPR-013",
+   "batchTag": null,
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "R13 - Flower - Coconut Milk x Black Panther - 14g Each",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000003",
+    "thc": 22.92,
+    "totalTerpenes": 1.04,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.32,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.11,
+     "LIMONENE": 0.35,
+     "LINALOOL": 0.09,
+     "MYRCENE": 0.16,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39957.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/39958.pdf": {
    "lab": "Metrc",
    "sampled": "2026-05-11",
@@ -49131,6 +49187,24 @@
    "metrcTag": "1A4120300000B68000000473",
    "panel": null,
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39958.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/39960.pdf": {
+   "lab": "Metrc",
+   "sampled": "2026-05-11",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "14b75422b8929f190e8697c0229092a88101fd13eb8563a4a22ab7affced5866",
+   "docType": "lab-coa",
+   "sampleId": "2605SMNY0498.2048",
+   "batchTag": null,
+   "lotNumber": "7SIF-050726-123",
+   "metrcTag": "1A4120300000B68000000474",
+   "panel": null,
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/39960.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/39986.pdf": {
@@ -62110,6 +62184,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42514.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/42515.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-09-25",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "70dd77806186b7d943871dd468e0b75dd92d662b18402da7cea187e5632240f8",
+   "docType": "lab-coa",
+   "sampleId": "20260925-HBPL-003",
+   "batchTag": "FLR-35G-2609-LCG",
+   "lotNumber": "FLR-35G-2609-LCG",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "INDOOR FLOWER 3.5G - LEMON CHERRY GELTO",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000214",
+    "thc": 26.29,
+    "totalTerpenes": 2.56,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.07,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.24,
+     "FARNESENE": 0.1,
+     "HUMULENE": 0.07,
+     "LIMONENE": 0.48,
+     "LINALOOL": 0.69,
+     "MYRCENE": 0.71,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/42515.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/42519.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-11-12",
@@ -63782,6 +63894,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43078.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/43079.pdf": {
+   "lab": "DRS",
+   "sampled": "2026-09-03",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "849ec44a1bdddad709a253fbe2f711e536c7d50653c9b9f0dc2f7da30d724523",
+   "docType": "lab-coa",
+   "sampleId": "2609RLI0959-4842",
+   "batchTag": "JH13",
+   "lotNumber": null,
+   "metrcTag": null,
+   "panel": {
+    "lab": "DRS",
+    "name": "Jack Herer",
+    "matrix": "flower",
+    "licence": "OCM-MICR-24-000133",
+    "thc": 21.17,
+    "totalTerpenes": null,
+    "terpenes": {
+     "PINENE_ALPHA": 0.05,
+     "PINENE_BETA": 0.04,
+     "BISABOLOL": 0.09,
+     "CARYOPHYLLENE": 0.56,
+     "FARNESENE": 0.0,
+     "HUMULENE": 0.15,
+     "LIMONENE": 0.3,
+     "LINALOOL": 0.08,
+     "MYRCENE": 0.05,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43079.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/43080.pdf": {
    "lab": "DRS",
    "sampled": "2026-10-02",
@@ -64536,6 +64686,44 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43370.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/43371.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-05-21",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "b1a6e4bfcd4aab54d8f0d2a5d31cb502f7fdd6419aa03f438aa51067252a9197",
+   "docType": "lab-coa",
+   "sampleId": "20260521-ADON-003",
+   "batchTag": "WS-5-SRB",
+   "lotNumber": "WS-5-SRB",
+   "metrcTag": null,
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Woodstock - Sugar Breath - Flower - 5g",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000063",
+    "thc": 28.16,
+    "totalTerpenes": 1.64,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.68,
+     "FARNESENE": 0.1,
+     "HUMULENE": 0.27,
+     "LIMONENE": 0.24,
+     "LINALOOL": 0.12,
+     "MYRCENE": 0.23,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43371.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/43400.pdf": {
@@ -66590,6 +66778,44 @@
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43822.pdf",
    "sourceKind": "menu"
   },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/43824.pdf": {
+   "lab": "Green Analytics",
+   "sampled": "2026-09-16",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "5524e7cc3877dbd52592c602e151f30a731febd4c924e48601f0eb9870b570c1",
+   "docType": "lab-coa",
+   "sampleId": "20260916-HMOF-017",
+   "batchTag": "GR0273",
+   "lotNumber": "GR0273",
+   "metrcTag": "1A412030000022C000004007",
+   "panel": {
+    "lab": "Green Analytics",
+    "name": "Grocery | Mixed Light Flower | 28 Gram | Sour Diesel | Sativa",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000119",
+    "thc": 25.58,
+    "totalTerpenes": 1.16,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.37,
+     "FARNESENE": 0.15,
+     "HUMULENE": 0.11,
+     "LIMONENE": 0.35,
+     "LINALOOL": 0.18,
+     "MYRCENE": 0.0,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/43824.pdf",
+   "sourceKind": "menu"
+  },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/43825.pdf": {
    "lab": "Green Analytics",
    "sampled": "2026-10-08",
@@ -68070,6 +68296,82 @@
     }
    },
    "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44758.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44803.pdf": {
+   "lab": "Kaycha",
+   "sampled": "2026-07-22",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "03e36f6a79a7db994cc61040c1728663b8a171eabb18d3f309ea4f3f457ef977",
+   "docType": "lab-coa",
+   "sampleId": "AL60722009-001",
+   "batchTag": "GZ-3.5-BZA-004",
+   "lotNumber": "BWF26D01/BOR",
+   "metrcTag": "1A41203000018B7000000492",
+   "panel": {
+    "lab": "Kaycha",
+    "name": "Gelato Z",
+    "matrix": "flower",
+    "licence": "OCM-MICR-24-000122",
+    "thc": 29.93,
+    "totalTerpenes": 1.22,
+    "terpenes": {
+     "PINENE_ALPHA": 0.0,
+     "PINENE_BETA": 0.0,
+     "BISABOLOL": 0.0,
+     "CARYOPHYLLENE": 0.21,
+     "FARNESENE": 0.07,
+     "HUMULENE": 0.07,
+     "LIMONENE": 0.23,
+     "LINALOOL": 0.35,
+     "MYRCENE": 0.17,
+     "OCIMENE": 0.0,
+     "TERPINOLENE": 0.0
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44803.pdf",
+   "sourceKind": "menu"
+  },
+  "https://app.alleaves.com/api/inventory/batch/buddega/coa/44807.pdf": {
+   "lab": "Kaycha",
+   "sampled": "2026-03-02",
+   "sampledFrom": "sampled",
+   "packaged": null,
+   "packagedFrom": null,
+   "harvested": null,
+   "harvestedFrom": null,
+   "sha256": "aeb3dc907da2196415e9b84b755dc82d3b52ac6f04394ea7a6525ad139befc6d",
+   "docType": "lab-coa",
+   "sampleId": "AL60302004-008",
+   "batchTag": "MF25",
+   "lotNumber": "1A41203000005E1000000968",
+   "metrcTag": "1A41203000005E1000000969",
+   "panel": {
+    "lab": "Kaycha",
+    "name": "Mule Fuel",
+    "matrix": "flower",
+    "licence": "OCM-PROC-24-000186",
+    "thc": 26.51,
+    "totalTerpenes": 2.87,
+    "terpenes": {
+     "PINENE_ALPHA": 0.31,
+     "PINENE_BETA": 0.15,
+     "BISABOLOL": 0.11,
+     "CARYOPHYLLENE": 0.58,
+     "FARNESENE": 0.04,
+     "HUMULENE": 0.22,
+     "LIMONENE": 0.26,
+     "LINALOOL": 0.03,
+     "MYRCENE": 0.99,
+     "OCIMENE": 0.04,
+     "TERPINOLENE": 0.01
+    }
+   },
+   "documentUrl": "https://app.alleaves.com/api/inventory/batch/buddega/coa/44807.pdf",
    "sourceKind": "menu"
   },
   "https://app.alleaves.com/api/inventory/batch/buddega/coa/44844.pdf": {
@@ -213153,6 +213455,16 @@
    "documentUrl": "https://romanempirefarms.com/wp-content/uploads/2026/09/Beef-Sweet-Potato-CBD-Pet-Chews_260601S001.pdf",
    "sourceKind": "brand-page-unreviewed",
    "sourcePage": "https://romanempirefarms.com/lab-results/"
+  },
+  "https://s3.us-east-1.amazonaws.com/qbench-prod/ga-ny/110675/1/20261209-ROEM-001-The%20Drip%203.5g.pdf?response-content-type=application%2Fpdf&AWSAccessKeyId=ASIA2BEZCKNJTVYLQ4Z4&Signature=ZALuNr7kf4GAJUFzkFjOhaUD%2FHA%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEPb%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIDIfw5OgTfxygFnON%2BBBTUFemuKcBIKY9mbjh09iyNxzAiEA9M55nGESSkzpBW1p%2F5wMOhbrPagBSlzh8bWNnvo92tsqyAUIv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2ODk2NjMyNjc2NjciDM0I5JtNNI%2BVRe8raCqcBTxf7cU17AtJ4ox5bwr7sXKZIrst%2BXWVZu5QpZVlqSE8yOoGN%2BvYmfgLA5NUBZBHWEkIFfXTKFMQhVRRRDpiLi2rsbWiH7rE%2F7ueh4LzSgeNFSrLwjihV%2B8hGyMeEvNsNYyqAAU1RCOcspH0CKVJTLDKhGytbxr%2BG5zFug5uS4%2FujD4OddzinsfjR4hiOA8%2B1mKUDC%2BnTx2iksOBkicW5ipLQSOGDiVFAiyrQdNkaJ1n1NZCGubkrhzf8JwtT8HygGu1vdvTt4swNLhtGUjVJ%2FCopxikZz69wLjFoCq4k10AkoRurLzA8%2BEvX3Jonsfievsl86PvXUh6mvjzu6cXfeAY%2FOiNQYwzoG8VkERtnMQVYzZZAKUS46pDjVeNEpsHu2JkiE5LKPyDndxK0ruin964Gsjow%2FQWdH4BXG%2BHgz8gzHv1TmA2xEUfamKyYI7wjEvLsS3Bu9G6iFkjYhzCI3oAy%2BuwKVAkQcdphP0fjMbrPLGmeDeaimZ%2B8jCpP82s0tgkXuh0fIjI71oeW%2Bu4fYGkebW6W%2B7JX7dE5%2BZVXtqPC4r3c%2FSvnaOERyZK17%2BpEh%2BbspBAVRZZEEXTfKWGr41uluNzj54kI7cDDPokp88CcmuOM3%2F1PzHMUnFRJ6ZiJbbIf0%2Flt56yri9Q2%2BAgHqIrUFqaW7NXcwyZ7IXGMB8US9jVkb1L%2FE%2BN6Gw1mJHPQ7OXwJlpTewvy5m7lmKd158Db53I7t7iwKLA1Pmx5%2FE5OclYfF7lFCxb92ieigigXX9B2K61cIlfAu3KW3Hin53ga%2FXGHvdshXEHDHRvOq%2Fq1SWsNc4Xx5OpxO3fgMXqgleFzSB2MfSKbR%2FHbP27DpDCK8fLFzThdd4U5UUBzHFqRySKqh4oaFKS4CS%2FMNHSydkGOqIBMX5DRrn%2B4SCABVOLYPCEiZu%2BWPxikOBdQazL9jlz0IKAYjueLJ3Mbb6B497rMyWqIv%2BxgLkqauE%2FMFMzh0Fe%2FepRtovonrKfLFQM1NxaRH%2FJnFcoGl0PSk0pNH27Qpx9CASEvYJZaK5HzHamI7o8aWvRYT4XKCR3W09raN1Gxk4x7xdkoEYCwgAu4kq9dO5CyTm8jsiwFe1fJ8b35dLyvvuZ&Expires=1798469109": {
+   "lab": null,
+   "sampled": null,
+   "sampledFrom": null,
+   "packaged": null,
+   "harvested": null,
+   "unread": "http-403",
+   "sourceKind": "brand-page-unreviewed",
+   "sourcePage": "https://roemerfarms.com/"
   },
   "https://static1.squarespace.com/static/66d797e32bae803f6b247dd0/t/694189c65cdd1155cb91dd1c/1765902790531/COA+-+CHEEVO-CWF-14G+WHOLE+FLOWER-RS11.pdf": {
    "lab": "Kaycha",

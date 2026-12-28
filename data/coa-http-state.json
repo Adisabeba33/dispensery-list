@@ -129,7 +129,7 @@
     "errors": 0
   },
   "https://mcpikefarms.com": {
-    "errors": 0
+    "errors": 1
   },
   "https://battenkillbuds.com": {
     "errors": 0
@@ -198,8 +198,8 @@
     "errors": 0
   },
   "http://-content": {
-    "errors": 50,
-    "blockedUntil": "2026-12-28T17:08:15.742931+00:00"
+    "errors": 51,
+    "blockedUntil": "2026-12-29T20:55:50.354116+00:00"
   },
   "https://www.awalkinthepines.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 53,
-    "blockedUntil": "2026-12-28T17:06:20.249572+00:00"
+    "errors": 54,
+    "blockedUntil": "2026-12-29T20:53:54.852599+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 53,
-    "blockedUntil": "2026-12-28T17:06:49.932839+00:00"
+    "errors": 54,
+    "blockedUntil": "2026-12-29T20:54:24.403020+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
@@ -278,5 +278,8 @@
   },
   "http://www.labware.com": {
     "errors": 0
+  },
+  "https://s3.us-east-1.amazonaws.com": {
+    "errors": 1
   }
 }
