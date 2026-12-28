@@ -49,21 +49,22 @@
 | Ava Flower Co | New York | https://www.avaflowerco.com | страница вернула ноль товаров |
 | Up the River Cannabis Dispensary | Ossining | https://www.uptheriver914.com | robots.txt запрещает — **не трогать** |
 | 581 Realty CRD LLC | Springfield Gardens | https://cannabisonconduit.com | ссылку на меню не нашли |
+| Gaslight Dispensary | Staten Island | https://gaslightdispensary.com | страница вернула ноль товаров |
 | Gaz Station | Staten Island | https://www.gazstationny.com | страница вернула ноль товаров |
-| SUMMIT CANNABIS DISPENSARY | Staten Island | https://www.thesummitny.com/shop | ссылку на меню не нашли |
 | Mindset Cannabis Shop | Tarrytown | https://mindsettarrytown.com | ссылку на меню не нашли |
 | MECCA CANNABIS | Woodhaven | https://meccany.com | стена на странице меню (cloudflare-challenge) — **не трогать** |
 
 ✳️ — адрес в `menu-endpoints.json` уже есть, и всё равно пусто: значит записанный адрес больше не тот.
 
-## Полка читается не до конца — 2
+## Полка читается не до конца — 3
 
 Здесь адрес есть и меню отвечает, но отдаёт меньше, чем само объявляет. Листание таким не помогло — им нужен прямой адрес категории.
 
 | Магазин | Держим | Меню объявляет | Сайт |
 |---|---:|---:|---|
-| Leafy NYC II LLC | 18 | 264 | https://www.newamsterdam.nyc |
-| OZ Dispensary | 87 | 140 | https://ozdispensary.com/ |
+| SUMMIT CANNABIS DISPENSARY | 7 | 589 | https://www.thesummitny.com/shop |
+| Leafy NYC II LLC | 18 | 239 | https://www.newamsterdam.nyc |
+| OZ Dispensary | 87 | 139 | https://ozdispensary.com/ |
 
 ## Сюда не ходим
 
@@ -71,9 +72,9 @@
 - **0** магазинов держат меню на Leafly или Weedmaps. Это чужая витрина, а не витрина магазина, и читать её мы не будем — адрес такого меню в файл добавлять не нужно.
 - **9** магазинов не имеют сайта в реестре; см. `docs/MISSING_WEBSITES.md`. Найдётся сайт — магазин сам попадёт в обход.
 - **6** магазинов запретили обход в своём `robots.txt`. Мы спросили и получили отказ — это ответ, а не пробел, и искать им адрес меню не нужно. Отказ обычно приходит не от магазина, а от платформы, на которой стоит его витрина, и тогда уходит не один магазин, а все её. Список только растёт: сайт, который не отдал `robots.txt`, считается разрешившим, так что попасть сюда можно лишь по ясно объявленному запрету.
-  - High Tidez CI — Brooklyn, https://hightidezci.com
   - MZDZ Corp — Brooklyn, http://www.coneyislandcannabisny.com
   - Tiki Leaves LLC — Brooklyn, http://www.tikileaves.com
+  - Kushie — Forest Hills, https://kushieny.com
   - CannaBees — Maspeth, https://cannabeesdispensary.com
   - Good Company — New York, https://goodcompanyshop.com
   - Green Land Retail LLC — Staten Island, https://greenlandny.com
