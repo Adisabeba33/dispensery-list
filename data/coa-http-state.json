@@ -129,7 +129,7 @@
     "errors": 0
   },
   "https://mcpikefarms.com": {
-    "errors": 2
+    "errors": 3
   },
   "https://battenkillbuds.com": {
     "errors": 0
@@ -260,12 +260,12 @@
     "errors": 0
   },
   "https://v1": {
-    "errors": 54,
-    "blockedUntil": "2026-12-29T20:53:54.852599+00:00"
+    "errors": 55,
+    "blockedUntil": "2026-12-31T17:59:09.913356+00:00"
   },
   "https://czz.8a7.mytemp.website": {
-    "errors": 54,
-    "blockedUntil": "2026-12-29T20:54:24.403020+00:00"
+    "errors": 55,
+    "blockedUntil": "2026-12-31T18:00:19.395281+00:00"
   },
   "https://clearlyfaded.com": {
     "errors": 0
